@@ -79,7 +79,11 @@ a:visited { color: var(--visited); }
 a:hover { color: var(--link); }
 ::selection { background: var(--link); color: var(--bg); }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-img, picture, video, iframe { max-width: 100%; height: auto; }
+img, picture, video { max-width: 100%; height: auto; }
+/* Iframes keep their own height (Spotify embeds carry height=352/152;
+   the height:auto reset above distorted them into a white band). Video
+   facades and TikTok embeds get their height from aspect-ratio rules. */
+iframe { max-width: 100%; }
 img { display: block; }
 /* Slim header on every page: the site title links home, theme choice at right. */
 .site-header { display: flex; justify-content: space-between; align-items: baseline; }
