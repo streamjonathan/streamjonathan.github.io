@@ -3,6 +3,7 @@ title: "Quotes from C. S. Lewis"
 date: 2026-11-17
 slug: quotes-from-c-s-lewis
 draft: false
+description: "Lines from C. S. Lewis I keep coming back to — on God, heaven, and the heavens declaring his glory. From Out of the Silent Planet, Perelandra and more."
 original_url: https://jonamccallum.substack.com/p/quotes-from-c-s-lewis
 shareImage: /images/quotes-from-c-s-lewis.jpg
 ---

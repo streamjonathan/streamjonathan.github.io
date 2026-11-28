@@ -1,18 +1,19 @@
 ---
-title: "Not allegory, exactly"
+title: "C. S. Lewis: Narnia is a supposal, not an allegory"
 date: 2026-11-26
 slug: not-allegory-exactly
 draft: false
+description: "C. S. Lewis called Narnia a supposal, not an allegory. What he meant, in his own words from a 1958 letter — and what it says about Aslan, and who Jesus is."
 shareImage: /images/jono-not-allegory-gold.jpg
 ---
 
 <p class="poem-lang-link"><a href="https://jonathanmccallum-ja.pages.dev/2026/11/26/not-allegory-exactly/">日本語で読む →</a></p>
 
-<img src="/images/jono-not-allegory-gold.jpg" alt="Not allegory, exactly" loading="lazy">
+<img src="/images/jono-not-allegory-gold.jpg" alt="C. S. Lewis: Narnia is a supposal, not an allegory" loading="lazy">
 
-When the movie comes out, I'll be thinking about the book. Not the film — The Magician's Nephew itself, the original point and story. What does that say about me? I'm for sure going to be re-reading it, and discovering it anew, in all its beauty and power to guide us to Jesus, who is God. I hope to keep writing about Lewis's books too — the worlds within Narnia, the Space Trilogy, and The Great Divorce.
+When the movie comes out, I'll be thinking about the book. Not the film — [The Magician's Nephew](/2026/11/04/the-magicians-nephew-that-new-narnia-movie/) itself, the original point and story. What does that say about me? I'm for sure going to be re-reading it, and discovering it anew, in all its beauty and power to guide us to Jesus, who is God. Lewis called it a supposal, not an allegory. I hope to keep writing about Lewis's books too — the worlds within [Narnia](/2026/10/31/narnia-and-what-id-like-everyone-to-know/), the Space Trilogy, and The Great Divorce.
 
-Meryl Streep is going to voice Aslan. That is confirmed now, for Greta Gerwig's Narnia: The Magician's Nephew — in cinemas 12 February 2027, then on Netflix 2 April 2027.
+Meryl Streep is going to voice Aslan. That is confirmed now, for [Greta Gerwig's Narnia: The Magician's Nephew](/2026/11/18/the-new-narnia-movie-lewis-and-the-nature-of-god/) — in cinemas 12 February 2027, then on Netflix 2 April 2027.
 
 People are arguing about it. Some say Aslan should sound like a man, like a king. Some say a woman's voice is wrong for him. Some say the voice does not matter, because Aslan is not a man.
 

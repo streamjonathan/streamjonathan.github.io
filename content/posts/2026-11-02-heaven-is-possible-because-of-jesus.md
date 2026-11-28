@@ -3,6 +3,7 @@ title: "Heaven is Possible Because of Jesus"
 date: 2026-11-02
 slug: heaven-is-possible-because-of-jesus
 draft: false
+description: "Heaven is possible because of Jesus — a song I first heard at youth group, and the simple story that stayed with me about who Jesus is."
 shareImage: /images/heaven-is-possible-because-of-jesus.jpg
 source_video: https://www.youtube.com/watch?v=_PUk447Xda0
 source_transcript: transcripts/_PUk447Xda0.md
