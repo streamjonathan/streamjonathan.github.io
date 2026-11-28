@@ -78,6 +78,14 @@ I put some playlists together on Spotify. They are public, so you can follow the
 - **[Rich Mullins — Best of Rich Mullins](https://open.spotify.com/playlist/2l8uXYHWn2OytafAfcbOEX)** — His best songs, from "Awesome God" to "The Color Green".
 - **[Music and Faith — the English musicians, by category](https://open.spotify.com/playlist/1HQ9a4Z6CzpPgHQdL3NZxc)** — One song each from the musicians on the Music and Faith page — singer-songwriters and folk first, then worship, then rap and pop punk.
 
+## Featured artists
+
+### Timbreroots and Eve
+
+There is a song I keep coming back to this week. It is called "Reconcile", by Timbreroots and Eve. It is gentle, and it is about healing. They sang it on a mountain at 4am as the sun came up.
+
+[Read about "Reconcile"](/2026/11/27/reconcile-timbreroots-and-eve/)
+
 ## Playlists on Spotify
 
 Here are a few of the playlists I have put together — follow them on Spotify and they will keep growing. You can also [follow me on Spotify](https://open.spotify.com/user/125807565).
@@ -123,3 +131,4 @@ Songs about Jesus in Japanese — bilingual worship from Lifehouse Worship, Toky
 Gentle music for resting, reading and quiet evenings.
 
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/52JM8qTuwz2Rw9HEWiX1wD?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
