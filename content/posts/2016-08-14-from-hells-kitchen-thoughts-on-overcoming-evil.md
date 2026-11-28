@@ -6,7 +6,7 @@ original_url: http://www.jonathanmccallum.com/2016/08/14/from-hells-kitchen-thou
 wayback_url: https://web.archive.org/web/20170307230500/http://www.jonathanmccallum.com/2016/08/14/from-hells-kitchen-thoughts-on-overcoming-evil/
 wayback_timestamp: 20170307230500
 ---
-![](/images/2016-08-JonathanMcCallumBasqueView.jpg)
+![Jonathan sitting on a wall above red-tiled roofs, with a stone church bell tower behind him](/images/2016-08-JonathanMcCallumBasqueView.jpg)
 [![JonathanMcCallumHellsKitchenThoughts](/images/2016-08-JonathanMcCallumHellsKitchenThoughts.jpg)](http://aminoapps.com/page/cosplay/476845/imagination-of-reality)
 Click this image to see more from my Amino Cosplay post
 

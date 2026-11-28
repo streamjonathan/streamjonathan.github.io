@@ -38,7 +38,7 @@ i’m here
 
 -Jonathan McCallum 9th of Oct 2021
 
-![](/images/2021-10-c19c2171-7d12-417a-bd24-0b8c2adee57d-819x1024.jpg)
+![Jonathan McCallum in the Basque Country](/images/2021-10-c19c2171-7d12-417a-bd24-0b8c2adee57d-819x1024.jpg)
 
 *Basque Country*
 

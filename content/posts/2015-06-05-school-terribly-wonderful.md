@@ -7,7 +7,7 @@ wayback_url: https://web.archive.org/web/20150605073146/http://www.jonathanmccal
 wayback_timestamp: 20150605073146
 ---
 School Terribly Wonderful June 5, 2015 [Jonathan McCallum](http://www.jonathanmccallum.com/author/jonathanmccallum/) [Jonathan](http://www.jonathanmccallum.com/category/jonathan/) 0
-[![](/images/2015-06-SchoolTerriblyWonderful.jpg)](http://www.jonathanmccallum.com/2015/06/05/school-terribly-wonderful/schoolterriblywonderful/)
+[![Artwork by Jonathan McCallum for “School Terribly Wonderful”](/images/2015-06-SchoolTerriblyWonderful.jpg)](http://www.jonathanmccallum.com/2015/06/05/school-terribly-wonderful/schoolterriblywonderful/)
 Transparent blue liquid bubbles in a slim beaker gradually formed an electric azul crystal that I gently placed on my bedroom shelf.
 
 Ms. Papadopoulos taught history of the ancient Mediterranean—her ancestral backyard—passing it on through modern day stories from European cafes. 

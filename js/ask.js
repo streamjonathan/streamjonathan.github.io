@@ -161,17 +161,28 @@ function bootAsk() {
       overlay.hidden = false;
       if (overlayInput) overlayInput.focus();
     });
+    function trapTab(e) {
+      if (e.key !== "Tab" || overlay.hidden) return;
+      var focusables = overlay.querySelectorAll("button, input, a[href], [tabindex]:not([tabindex='-1'])");
+      focusables = Array.prototype.filter.call(focusables, function (el) { return !el.disabled && el.offsetParent !== null; });
+      if (!focusables.length) return;
+      var first = focusables[0], last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+    function closeOverlay() { overlay.hidden = true; if (fab) fab.focus(); }
+    overlay.addEventListener("keydown", trapTab);
     var closeBtn = document.getElementById("ask-close");
     if (closeBtn) {
       closeBtn.addEventListener("click", function () {
-        overlay.hidden = true;
+        closeOverlay();
       });
     }
     overlay.addEventListener("click", function (e) {
-      if (e.target === overlay) overlay.hidden = true;
+      if (e.target === overlay) closeOverlay();
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") overlay.hidden = true;
+      if (e.key === "Escape") closeOverlay();
     });
     wireAsk("ask-form-overlay", "ask-question-overlay", "ask-button-overlay", "ask-answer-overlay");
   }

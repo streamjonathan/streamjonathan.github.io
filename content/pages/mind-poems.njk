@@ -20,8 +20,8 @@ pageScript: /js/mind-poems.js?v=3
 <p class="mind-poems__intro">One small poem a day, written by hand in the boxes of a calendar.</p>
 <p class="poem-lang-link"><a href="https://jonathanmccallum-ja.pages.dev/mind-poems/">日本語で読む →</a></p>
 
-<section class="mind-poems__today" aria-label="Today's poem">
-  <p class="mind-poems__today-label" data-today-label data-default-label="{{ defaultLabel }}">{{ defaultLabel }}</p>
+<section class="mind-poems__today" aria-labelledby="mind-poems-today-label">
+  <p class="mind-poems__today-label" id="mind-poems-today-label" data-today-label data-default-label="{{ defaultLabel }}" aria-live="polite">{{ defaultLabel }}</p>
   {% for poem in mindPoems %}
   <article class="mind-poems__today-poem{% if poem.boxed %} mind-poems__today-poem--boxed{% endif %}" data-today-poem="{{ poem.day }}"{% if poem.day != defaultPoem.day %} hidden{% endif %}>
     <h2 class="mind-poems__today-day">{{ poem.day }} November 2026</h2>
@@ -42,7 +42,7 @@ pageScript: /js/mind-poems.js?v=3
 {% set poem = none %}
 {% for p in mindPoems %}{% if p.day == day %}{% set poem = p %}{% endif %}{% endfor %}
 {% if poem %}
-  <button type="button" class="mind-poems__day mind-poems__day--filled{% if poem.boxed %} mind-poems__day--boxed{% endif %}" data-poem="{{ poem.day }}" aria-label="{{ poem.day }} November 2026 poem — tap to read">
+  <button type="button" class="mind-poems__day mind-poems__day--filled{% if poem.boxed %} mind-poems__day--boxed{% endif %}" data-poem="{{ poem.day }}" aria-label="{{ poem.day }} November 2026 poem — read the poem">
     <span class="mind-poems__dot" aria-hidden="true"></span>
   </button>
 {% else %}
@@ -56,7 +56,7 @@ pageScript: /js/mind-poems.js?v=3
 {% set prev = mindPoems[loop.index0 - 1] if loop.index0 > 0 else none %}
 {% set next = mindPoems[loop.index0 + 1] if loop.index0 < (mindPoems | length) - 1 else none %}
 <dialog class="mind-poems__dialog" id="mind-poem-{{ poem.day }}" aria-labelledby="mind-poem-{{ poem.day }}-title">
-  <button type="button" class="mind-poems__close" data-close aria-label="Close">×</button>
+  <button type="button" class="mind-poems__close" data-close aria-label="Close poem">×</button>
   <h2 id="mind-poem-{{ poem.day }}-title">{{ poem.day }} November 2026</h2>
   <p class="mind-poems__poem">{% for line in poem.lines %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
   <p class="mind-poems__nav">

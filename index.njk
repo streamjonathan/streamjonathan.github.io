@@ -44,7 +44,7 @@ eleventyExcludeFromCollections: true
       <span class="featured-lead__read">Read <span aria-hidden="true">→</span></span>
     </span>
   </a>
-  <p class="featured-row__hint">More new writing — swipe for the next one <span aria-hidden="true">→</span></p>
+  <p class="featured-row__hint" aria-hidden="true">More new writing — swipe for the next one <span aria-hidden="true">→</span></p>
   <ul class="featured-row" data-auto-carousel>
   {% set shown = 0 %}
   {% for post in newestPosts %}
@@ -63,7 +63,7 @@ eleventyExcludeFromCollections: true
   </ul>
   <div class="featured-controls">
     <button type="button" class="featured-arrow" data-carousel-prev aria-label="Previous article">‹</button>
-    <div class="featured-dots" role="tablist" aria-label="Newest articles"></div>
+    <div class="featured-dots" role="group" aria-label="Newest articles"></div>
     <button type="button" class="featured-arrow" data-carousel-next aria-label="Next article">›</button>
   </div>
 </section>
@@ -71,11 +71,11 @@ eleventyExcludeFromCollections: true
 <section class="suggest-home" data-fade aria-labelledby="suggest-home-heading">
   <h2 id="suggest-home-heading">Who should I write about next?</h2>
   <p>Musicians and artists from all walks of life, including Jesus followers — tap a photo to suggest one.</p>
-  <p class="row-hint">Swipe for more artists <span aria-hidden="true">→</span></p>
-  <div class="suggest-carousel" role="list" aria-label="Musicians and artists you can suggest" data-progressive data-auto-carousel>
+  <p class="row-hint" aria-hidden="true">Swipe for more artists <span aria-hidden="true">→</span></p>
+  <div class="suggest-carousel" aria-label="Musicians and artists you can suggest" data-progressive data-auto-carousel>
   {% for artist in suggest_carousel %}
     {% if loop.index <= 30 %}
-    <button type="button" class="suggest-pick" role="listitem" data-artist="{{ artist.name }}" data-link="{{ artist.profile }}" title="Suggest {{ artist.name }}">
+    <button type="button" class="suggest-pick" data-artist="{{ artist.name }}" data-link="{{ artist.profile }}" title="Suggest {{ artist.name }}">
       <img src="{{ artist.img }}" alt="{{ artist.name }}" loading="lazy" width="150" height="150">
       <span class="suggest-pick__name">{{ artist.name }}</span>
       <span class="suggest-pick__note">{{ artist.note }}</span>
@@ -95,10 +95,10 @@ eleventyExcludeFromCollections: true
 <section class="lang-taster" data-fade aria-labelledby="lang-taster-heading">
   <h2 id="lang-taster-heading">Have a listen in another language</h2>
   <p>I am still learning about music — all kinds of it, from all over the world. Have a listen in another language.</p>
-  <p class="row-hint">Swipe for more languages <span aria-hidden="true">→</span></p>
-  <div class="lang-taster__row" role="list" aria-label="Languages to listen in" data-auto-carousel>
+  <p class="row-hint" aria-hidden="true">Swipe for more languages <span aria-hidden="true">→</span></p>
+  <div class="lang-taster__row" aria-label="Languages to listen in" data-auto-carousel>
   {% for lang in lang_taster %}
-    <a class="lang-taster__card" role="listitem" href="{{ lang.url }}">
+    <a class="lang-taster__card" href="{{ lang.url }}">
       {% if lang.img %}
       <img class="lang-taster__img" src="{{ lang.img }}" alt="{{ lang.artist }} — a {{ lang.name }} musician" loading="lazy" width="150" height="150">
       <span class="lang-taster__name">{{ lang.name }}</span>
@@ -120,7 +120,7 @@ eleventyExcludeFromCollections: true
 
 <section class="writing" data-fade aria-labelledby="writing-heading">
   <h2 id="writing-heading">Writing</h2>
-  <p class="row-hint">More writing — swipe for the next one <span aria-hidden="true">→</span></p>
+  <p class="row-hint" aria-hidden="true">More writing — swipe for the next one <span aria-hidden="true">→</span></p>
   <ul class="writing-row" data-auto-carousel>
   {% for post in collections.publishedPosts | reverse %}
     <li class="writing-card">
@@ -133,14 +133,14 @@ eleventyExcludeFromCollections: true
   </ul>
   <div class="featured-controls">
     <button type="button" class="featured-arrow" data-carousel-prev aria-label="Previous article">‹</button>
-    <div class="featured-dots" role="tablist" aria-label="All articles"></div>
+    <div class="featured-dots" role="group" aria-label="All articles"></div>
     <button type="button" class="featured-arrow" data-carousel-next aria-label="Next article">›</button>
   </div>
 </section>
 
 <section class="watch-section" data-fade aria-labelledby="watch-heading">
   <h2 id="watch-heading">Watch</h2>
-  <p class="row-hint">More videos — swipe for the next one <span aria-hidden="true">→</span></p>
+  <p class="row-hint" aria-hidden="true">More videos — swipe for the next one <span aria-hidden="true">→</span></p>
   <ul class="watch-row" data-auto-carousel>
   {% set shown = [] %}
   {% for post in collections.publishedPosts | reverse %}
@@ -155,7 +155,7 @@ eleventyExcludeFromCollections: true
   </ul>
   <div class="featured-controls">
     <button type="button" class="featured-arrow" data-carousel-prev aria-label="Previous video">‹</button>
-    <div class="featured-dots" role="tablist" aria-label="Videos"></div>
+    <div class="featured-dots" role="group" aria-label="Videos"></div>
     <button type="button" class="featured-arrow" data-carousel-next aria-label="Next video">›</button>
   </div>
 </section>

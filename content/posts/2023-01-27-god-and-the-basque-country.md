@@ -38,7 +38,7 @@ Wind starts to pick up speed and skip along a darkening sea,
 
 Hold strong and do not fear, many have passed these shores safely.
 
-![](/images/2023-01-Poem1-683x1024.png)
+![A lone figure standing beneath a great rock arch over the sea at sunset, a rainbow waterfall glowing behind](/images/2023-01-Poem1-683x1024.png)
 
 *Art from Midjourney*
 

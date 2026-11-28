@@ -20,7 +20,7 @@ Although this movie doesn’t explicitly tackle the concept of God in its narrat
 
 In a world of “valids” and “in-valids,” achieving his goals is almost impossible for Vincent. I appreciate how both his parents’ world-rocking decisions, his brother’s determination to see Vincent remain in his societal lane, and the strict law enforcement of a moralistic genetic code are all underscored by Vincent’s determination, his friendship with Jerome, his pursuit of meaning, and his decision to love despite the risk of being known (and the potential to lose everything).
 
-![](/images/2023-11-gat-1024x575.png)
+![A still from the film Gattaca](/images/2023-11-gat-1024x575.png)
 
 Vincent carries a depth of vulnerability with him that makes him all the more real, relatable and a good character to reflect upon. Maybe it is in his desire to belong that we see something unique in this film: *“It’s funny, you work so hard, you do everything you can to get away from a place, and when you finally get your chance to leave, you find a reason to stay,”.*
 
@@ -40,4 +40,4 @@ These are concepts to ponder and reflect upon. Here are some scriptures that may
 
 > “Then God said, ‘Let us make mankind in our image, in our likeness… [Embedded media](https://www.youtube.com/embed/6kaNjGTBr9g?feature=oembed) [YouTube video](https://www.youtube.com/watch?v=6kaNjGTBr9g)
 
-![](/images/2023-11-gat1.jpg)
+![A still from the film Gattaca](/images/2023-11-gat1.jpg)

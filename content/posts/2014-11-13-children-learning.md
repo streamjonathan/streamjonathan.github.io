@@ -7,7 +7,7 @@ wayback_url: https://web.archive.org/web/20141205002056/http://www.jonathanmccal
 wayback_timestamp: 20141205002056
 ---
 Children Learning November 13, 2014 [Jonathan McCallum](http://www.jonathanmccallum.com/author/jonathanmccallum/) [Jonathan](http://www.jonathanmccallum.com/category/jonathan/) 0
-[![](/images/2014-11-IMG_5380.jpg)](http://www.jonathanmccallum.com/?attachment_id=2962)
+[![Syrian refugee children playing at school in Lebanon](/images/2014-11-IMG_5380.jpg)](http://www.jonathanmccallum.com/?attachment_id=2962)
 I wept today. 
  Children my daughter’s age ran around me at play. 
  Syrian refugees in a school run by an NGO. 
@@ -33,7 +33,7 @@ I wept today
 
 > Lebanon has generously opened its arms to refugees, but the huge numbers of those finding a haven there is overwhelming an already stretched system. Yet somehow through the tears I began to see a glint of light, of an answer, a hope where education can provide a way forward, where forgiveness can conquer the violence and brutality of war.
 
-[![](/images/2014-11-coat-rack-girls.jpg)](/images/2014-11-coat-rack-girls.jpg)
+[![Syrian schoolgirls by a coat rack in Lebanon](/images/2014-11-coat-rack-girls.jpg)](/images/2014-11-coat-rack-girls.jpg)
 Grateful to meet these little Syrians in Lebanon, safe from war and with a chance to learn
 
 Words by Jonathan McCallum 

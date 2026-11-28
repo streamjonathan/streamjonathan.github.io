@@ -6,7 +6,7 @@ original_url: http://www.jonathanmccallum.com/2016/08/26/she-rescued-him/
 wayback_url: https://web.archive.org/web/20170308051850/http://www.jonathanmccallum.com/2016/08/26/she-rescued-him/
 wayback_timestamp: 20170308051850
 ---
-![](/images/2016-08-She-Rescued-Him.png)
+![The words “SHE RESCUED HIM”](/images/2016-08-She-Rescued-Him.png)
 He called for help. The alley was dimly lit from the strip club’s neon lights, and steam rose from the underground vents. On the main street his calls for help were dulled to a whisper as restaurants’ and clubs’ doors opened letting out sporadic music and chatter. On any other night these would have been familiar, if not pleasant sounds to him. As his blurred vision absorbed the light dancing upon the bloodied pavement, specks of mica in the street sparkled with his pain. In this alley he felt once again that pang of hopelessness. 
  
  Just before losing consciousness he called out again, and this time he heard soft feet land beside him. He feared it was the men who had left him here to die. Then a tender, powerful female voice spoke: “Are you ok?” 

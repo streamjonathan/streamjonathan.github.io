@@ -6,7 +6,7 @@ original_url: http://www.jonathanmccallum.com/2016/06/14/be-outraged/
 wayback_url: https://web.archive.org/web/20170308053845/http://www.jonathanmccallum.com/2016/06/14/be-outraged/
 wayback_timestamp: 20170308053845
 ---
-![](/images/2016-06-beoutraged.png)
+![The words “BE OUTRAGED”](/images/2016-06-beoutraged.png)
 **“I am waiting for the church to be as outraged about gun violence as much as we seem to be about who pees where in a Target bathroom.”** -Nelba Marquez-Greene (mother of a 6-year-old who was killed in the Sandy Hook Elementary school mass shooting)
 
 Congressman Jim Himes led the way in making a statement. While he expressed that he in no way wants to criticize moments of silence for the victims of mass shootings, he could not stand by as the government was silent on the issue of gun laws. He walked out of a moment of silence in Congress to draw attention to cost of the government’s persistent silence— **human life** .

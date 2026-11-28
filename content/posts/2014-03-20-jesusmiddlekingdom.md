@@ -16,6 +16,6 @@ That evening I walked away with some new friends to find some ice-cream, realizi
 By [Jonathan McCallum](http://www.jonathanmccallum.com/) 
  [@peoplepoesia](http://peoplepoesia.wordpress.com/) 
  [Poetry Blog](http://peoplepoesia.wordpress.com/) 
- [![](/images/2014-03-honeycombjesus.jpg)](/images/2014-03-honeycombjesus.jpg)
+ [![Artwork titled “Honeycomb Jesus”](/images/2014-03-honeycombjesus.jpg)](/images/2014-03-honeycombjesus.jpg)
 
 [ancient culture](http://www.jonathanmccallum.com/tag/ancient-culture/) , [china](http://www.jonathanmccallum.com/tag/china/) , [chinese](http://www.jonathanmccallum.com/tag/chinese/) , [han](http://www.jonathanmccallum.com/tag/han/) , [jesus](http://www.jonathanmccallum.com/tag/jesus/) , [joy](http://www.jonathanmccallum.com/tag/joy/) , [love](http://www.jonathanmccallum.com/tag/love/) , [middle kingdom](http://www.jonathanmccallum.com/tag/middle-kingdom/) , [spiritual life](http://www.jonathanmccallum.com/tag/spiritual-life/) , [tibetans](http://www.jonathanmccallum.com/tag/tibetans/) , [uyghurs](http://www.jonathanmccallum.com/tag/uyghurs/) , [vibrant](http://www.jonathanmccallum.com/tag/vibrant/)

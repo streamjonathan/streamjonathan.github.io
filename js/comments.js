@@ -77,14 +77,14 @@
     return time;
   }
 
-  function facadeEl(videoId) {
+  function facadeEl(videoId, name) {
     var holder = document.createElement("div");
     holder.className = "video-facade";
     var button = document.createElement("button");
     button.type = "button";
     button.className = "video-facade__button";
     button.setAttribute("data-video-id", videoId);
-    button.setAttribute("aria-label", "Play video on YouTube");
+    button.setAttribute("aria-label", "Play video reply from " + (name || "a reader") + " on YouTube");
     var img = document.createElement("img");
     img.className = "video-facade__thumb";
     img.src = "https://i.ytimg.com/vi/" + videoId + "/hqdefault.jpg";
@@ -188,7 +188,7 @@
       if (c.videoId) {
         var videoWrap = document.createElement("div");
         videoWrap.className = "comment__video";
-        videoWrap.appendChild(facadeEl(c.videoId));
+        videoWrap.appendChild(facadeEl(c.videoId, c.name));
         li.appendChild(videoWrap);
       }
 

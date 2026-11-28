@@ -6,17 +6,17 @@ original_url: https://www.jonathanmccallum.com/2023/11/23/moments-from-bill-and-
 wayback_url: https://web.archive.org/web/20240302035403/https://www.jonathanmccallum.com/2023/11/23/moments-from-bill-and-teds-excellent-adventure/
 wayback_timestamp: 20240302035403
 ---
-![](/images/2023-11-Screenshot-2023-11-23-at-09-32-45-Bill-Teds-Excellent-Adventure-1989-1024x436.png)
+![A still from Bill & Ted’s Excellent Adventure (1989)](/images/2023-11-Screenshot-2023-11-23-at-09-32-45-Bill-Teds-Excellent-Adventure-1989-1024x436.png)
 
-![](/images/2023-11-Screenshot-2023-11-23-at-09-31-49-Bill-Teds-Excellent-Adventure-1989-666x1024.png)
+![A still from Bill & Ted’s Excellent Adventure (1989)](/images/2023-11-Screenshot-2023-11-23-at-09-31-49-Bill-Teds-Excellent-Adventure-1989-666x1024.png)
 
 *Bill and Ted*
 
-![](/images/2023-11-Screenshot-2023-11-23-at-09-30-43-Bill-Teds-Excellent-Adventure-1989-1024x576.png)
+![A still from Bill & Ted’s Excellent Adventure (1989)](/images/2023-11-Screenshot-2023-11-23-at-09-30-43-Bill-Teds-Excellent-Adventure-1989-1024x576.png)
 
 *Be Excellent to one another!*
 
-![](/images/2023-11-Screenshot-2023-11-23-at-09-30-21-Bill-Teds-Excellent-Adventure-1989-1024x565.png)
+![A still from Bill & Ted’s Excellent Adventure (1989)](/images/2023-11-Screenshot-2023-11-23-at-09-30-21-Bill-Teds-Excellent-Adventure-1989-1024x565.png)
 
 *Party on Dude*
 

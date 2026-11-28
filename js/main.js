@@ -11,7 +11,11 @@
   }
   var themeColor = document.querySelector('meta[name="theme-color"]');
   function paint() {
-    if (button) button.textContent = effective() === "dark" ? "Light" : "Dark";
+    if (button) {
+      button.textContent = effective() === "dark" ? "Light" : "Dark";
+      button.setAttribute("aria-label", effective() === "dark"
+        ? "Switch to light theme" : "Switch to dark theme");
+    }
     if (themeColor) themeColor.setAttribute("content", effective() === "dark" ? "#121212" : "#faf9f6");
   }
   if (button) {
@@ -207,8 +211,11 @@ document.addEventListener("click", function (e) {
         var dot = document.createElement("button");
         dot.type = "button";
         dot.className = "featured-dot";
-        dot.setAttribute("role", "tab");
-        dot.setAttribute("aria-label", "Go to article " + (d + 1));
+        var titleEl = cards[d].querySelector(".featured-card__title");
+        var linkEl = cards[d].querySelector("a");
+        var name = titleEl ? titleEl.textContent.trim()
+          : (linkEl ? linkEl.textContent.trim().split("\n")[0].trim() : "");
+        dot.setAttribute("aria-label", "Go to article " + (d + 1) + (name ? ": " + name : ""));
         (function (i) {
           dot.addEventListener("click", function () { show(i); touch(); });
         })(d);
@@ -230,6 +237,12 @@ document.addEventListener("click", function (e) {
   window.addEventListener("pointercancel", function () { if (paused) touch(); });
   row.addEventListener("wheel", function () { touch(); }, { passive: true });
   row.addEventListener("touchend", function () { touch(); }, { passive: true });
+  // Keyboard and screen-reader users: hold the row still while focus is
+  // inside it, and start it again five seconds after focus leaves.
+  row.addEventListener("focusin", function () { paused = true; });
+  row.addEventListener("focusout", function (e) {
+    if (!row.contains(e.relatedTarget)) touch();
+  });
   if (prev) prev.addEventListener("click", function () { show(nearestIndex() - 1); touch(); });
   if (next) next.addEventListener("click", function () { show(nearestIndex() + 1); touch(); });
   var scrollTimer = null;

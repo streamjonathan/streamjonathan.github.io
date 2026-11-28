@@ -94,41 +94,41 @@ Here are a few of the playlists I have put together — follow them on Spotify a
 
 Gentle folk from the Dolomites — the band behind "Reconcile", the song Bene and Eve sang on a mountain at sunrise.
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1odNeV2ByvvCMeB3MFKC6Z?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" title="Spotify playlist: Timbreroots — Best of Timbreroots" src="https://open.spotify.com/embed/playlist/1odNeV2ByvvCMeB3MFKC6Z?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 ### Peaceful & Sacred — Pärt, Barber & Quiet Faith
 
 Quiet, prayerful music — Arvo Pärt, Barber's Adagio, Tavener and Vaughan Williams.
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6gDP4h9JLo6OSR0lhG86L8?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" title="Spotify playlist: Peaceful & Sacred — Pärt, Barber & Quiet Faith" src="https://open.spotify.com/embed/playlist/6gDP4h9JLo6OSR0lhG86L8?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 ### World Music: Pacific & Polynesian
 
 Israel Kamakawiwo'ole, Te Vaka and Tahitian voices — music from the Pacific.
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7k3MbSHCjdEvSBZeuKPkcO?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" title="Spotify playlist: World Music: Pacific & Polynesian" src="https://open.spotify.com/embed/playlist/7k3MbSHCjdEvSBZeuKPkcO?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 ### Basque Singer-Songwriters — Kantagileak
 
 Quiet Basque songs and storytellers — Eñaut Elorrieta, Esti Markez, Mikel Urdangarin and more.
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6Q1RLzHuDfaGc4ORx0QfUk?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" title="Spotify playlist: Basque Singer-Songwriters — Kantagileak" src="https://open.spotify.com/embed/playlist/6Q1RLzHuDfaGc4ORx0QfUk?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 ### Anime & Film Scores — Japan
 
 Joe Hisaishi's Studio Ghibli scores plus Ryuichi Sakamoto and Yoko Kanno — film music from Japan.
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6X8KmeFfKAhAtsBNKZTVWJ?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" title="Spotify playlist: Anime & Film Scores — Japan" src="https://open.spotify.com/embed/playlist/6X8KmeFfKAhAtsBNKZTVWJ?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 ### Japanese Worship — Songs about Jesus in Japanese
 
 Songs about Jesus in Japanese — bilingual worship from Lifehouse Worship, Tokyo.
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/28ddY1zAPrlK3W3LHCs5vx?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" title="Spotify playlist: Japanese Worship — Songs about Jesus in Japanese" src="https://open.spotify.com/embed/playlist/28ddY1zAPrlK3W3LHCs5vx?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 ### Relaxing — Gentle Music
 
 Gentle music for resting, reading and quiet evenings.
 
-<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/52JM8qTuwz2Rw9HEWiX1wD?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe style="border-radius:12px" title="Spotify playlist: Relaxing — Gentle Music" src="https://open.spotify.com/embed/playlist/52JM8qTuwz2Rw9HEWiX1wD?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 

@@ -6,6 +6,19 @@ function bootSearch() {
   var status = document.getElementById("search-status");
   var ui = new PagefindUI({ element: "#search", showSubResults: true });
 
+  // Pagefind's input has only a title attribute, which axe flags and a
+  // screen reader does not announce well. Give it a real (visually
+  // hidden) label — no visual change.
+  var searchInput = wrap.querySelector(".pagefind-ui__search-input");
+  if (searchInput) {
+    searchInput.setAttribute("id", "pagefind-search-input");
+    var searchLabel = document.createElement("label");
+    searchLabel.setAttribute("for", "pagefind-search-input");
+    searchLabel.className = "visually-hidden";
+    searchLabel.textContent = "Search the writing";
+    searchInput.parentNode.insertBefore(searchLabel, searchInput);
+  }
+
   // The first query used to show nothing for seconds while the index
   // loaded, which looks broken. Show "Searching…" from the first
   // keystroke (or linked query) until Pagefind renders anything.

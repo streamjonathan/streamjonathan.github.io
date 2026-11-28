@@ -6,7 +6,7 @@ original_url: http://www.jonathanmccallum.com/2016/08/20/risingabove/
 wayback_url: https://web.archive.org/web/20170308051842/http://www.jonathanmccallum.com/2016/08/20/risingabove/
 wayback_timestamp: 20170308051842
 ---
-![](/images/2016-08-WomenRisingAbove.png)
+![The words “RISING ABOVE”](/images/2016-08-WomenRisingAbove.png)
 When you think of Superheroines, who comes to mind? Diana Prince-Wonderwoman (played by Gal Gadot), Jessica Jones (Krysten Ritter), and Harley Quinn (Margot Robbie) are three of the more recent well-known movie heroines.
 
 > [#DianaPrince](https://twitter.com/hashtag/DianaPrince?src=hash) [#WonderWoman](https://twitter.com/hashtag/WonderWoman?src=hash) [#JusticeLeague](https://twitter.com/hashtag/JusticeLeague?src=hash) [pic.twitter.com/5bNitJbPaw](https://t.co/5bNitJbPaw) — Gal Gadot (@GalGadot) [August 16, 2016](https://twitter.com/GalGadot/status/765618395827941376)

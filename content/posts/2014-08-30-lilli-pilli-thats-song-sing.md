@@ -7,7 +7,7 @@ wayback_url: https://web.archive.org/web/20141013191458/http://www.jonathanmccal
 wayback_timestamp: 20141013191458
 ---
 Lilli Pilli, that’s the song we sing August 30, 2014 [Jonathan McCallum](http://www.jonathanmccallum.com/author/jonathanmccallum/) [Jonathan](http://www.jonathanmccallum.com/category/jonathan/) 0
-[![](/images/2014-08-LilliPilliSongJM.gif)](http://www.jonathanmccallum.com/2014/08/30/lilli-pilli-thats-song-sing/lillipillisongjm/)
+[![Artwork by Jonathan McCallum for the Lilli Pilli school song](/images/2014-08-LilliPilliSongJM.gif)](http://www.jonathanmccallum.com/2014/08/30/lilli-pilli-thats-song-sing/lillipillisongjm/)
 *Memories of Lilli Pilli Primary School*
 
 A brief two decades ago, in a coastal river town, we walked out beneath a forest of human hands, a farewell, off to high school.

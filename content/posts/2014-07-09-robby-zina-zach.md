@@ -7,7 +7,7 @@ wayback_url: https://web.archive.org/web/20141022083202/http://www.jonathanmccal
 wayback_timestamp: 20141022083202
 ---
 Short & Beautiful Lives of Zach, Zina and Robby July 9, 2014 [Jonathan McCallum](http://www.jonathanmccallum.com/author/jonathanmccallum/) [Jonathan](http://www.jonathanmccallum.com/category/jonathan/) 0
-[![](/images/2014-07-ZachZinaRobbybyJonathanMcCa.gif)](http://www.jonathanmccallum.com/2014/07/09/robby-zina-zach/zachzinarobbybyjonathanmcca/)
+[![Calm sea at sunset with the words “Zach, Zina & Robby”](/images/2014-07-ZachZinaRobbybyJonathanMcCa.gif)](http://www.jonathanmccallum.com/2014/07/09/robby-zina-zach/zachzinarobbybyjonathanmcca/)
 People who have taught me a lot about life.
 
 You might have heard Zach Sobiech’s song, Clouds. Before he passed away his song’s lyrics expressed his heart: “I’ll fly a little higher… Up here, my dear. It won’t be long now, it won’t be long now.”  Zach’s song touched beyond his closest friends and family; it impacted millions, as it looks beyond to an eternal place.  People were touched not just by his creative words and catchy tune, but his hope in a despairing situation—something that a lot of us need to hear.

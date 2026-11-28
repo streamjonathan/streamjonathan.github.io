@@ -7,7 +7,7 @@ wayback_url: https://web.archive.org/web/20150403182708/http://www.jonathanmccal
 wayback_timestamp: 20150403182708
 ---
 Life Unfolded December 10, 2014 [Jonathan McCallum](http://www.jonathanmccallum.com/author/jonathanmccallum/) [Jonathan](http://www.jonathanmccallum.com/category/jonathan/) 0
-[![](/images/2014-12-Lifeunfolded.jpg)](http://www.jonathanmccallum.com/2014/12/10/life-unfolded/lifeunfolded/)
+[![Two park benches covered in autumn leaves, with the words “LIFE UNFOLDED”](/images/2014-12-Lifeunfolded.jpg)](http://www.jonathanmccallum.com/2014/12/10/life-unfolded/lifeunfolded/)
 Beauty I hold 
  A child 
  Behold!

@@ -7,7 +7,7 @@ wayback_url: https://web.archive.org/web/20141014063546/http://www.jonathanmccal
 wayback_timestamp: 20141014063546
 ---
 Thanks, Dad September 7, 2014 [Jonathan McCallum](http://www.jonathanmccallum.com/author/jonathanmccallum/) [Jonathan](http://www.jonathanmccallum.com/category/jonathan/) 0
-[![](/images/2014-09-FathersDay.gif)](http://www.jonathanmccallum.com/2014/09/07/thanks-dad/fathersday/)
+[![Artwork by Jonathan McCallum for Father’s Day](/images/2014-09-FathersDay.gif)](http://www.jonathanmccallum.com/2014/09/07/thanks-dad/fathersday/)
 Today is Father’s Day in Australia. As the thunder drummed and lightening flashed, I decided to go surfing. The ocean was green, pristine, still.  The sky gray, dark, then almost neon green. I felt like I was flying along a silver emerald world I had never seen before.  I couldn’t stop smiling, even singing.  Back at home I wanted to express thankfulness to those around me, as well as those I have enjoyed this amazing world with who live across the sea.
 
 Thanks, Dad, for your laugh, how you listen, for teaching me to love the surf, how to box, and to love to read. You taught me to respect, to run from greed, to live life generously openly, like a friend. You just laughed when I shook up your beer and didn’t get angry when I accidentally flung that dart into your big toe, you just said: “Maybe no more darts for a while.”

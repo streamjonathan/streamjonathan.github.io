@@ -12,15 +12,15 @@ Hi, I’m Jonathan McCallum (insert Kevin Arnold’s voice or *actually* Daniel 
 
 How do I write as I speak? I tend to speak a lot on camera and mostly about a mix of significant and insignificant topics.
 
-![](/images/2023-03-HS-1024x683.jpg)
+![Atlantic waves and a salmon-rose surfboard](/images/2023-03-HS-1024x683.jpg)
 
-![](/images/2023-03-HS1-1024x683.jpg)
+![Atlantic waves and a salmon-rose surfboard](/images/2023-03-HS1-1024x683.jpg)
 
-![](/images/2023-03-HS2-683x1024.jpg)
+![Atlantic waves and a salmon-rose surfboard](/images/2023-03-HS2-683x1024.jpg)
 
-![](/images/2023-03-HS3-683x1024.jpg)
+![Atlantic waves and a salmon-rose surfboard](/images/2023-03-HS3-683x1024.jpg)
 
-![](/images/2023-03-HS4-683x1024.jpg)
+![Atlantic waves and a salmon-rose surfboard](/images/2023-03-HS4-683x1024.jpg)
 
 (some of my photos from this week)
 

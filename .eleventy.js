@@ -144,15 +144,17 @@ module.exports = function (eleventyConfig) {
     if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) {
       return content;
     }
-    const facade = (id, start) =>
-      `<div class="video-facade"><button type="button" class="video-facade__button" data-video-id="${id}"${start ? ` data-video-start="${start}"` : ""} aria-label="Play video on YouTube"><img class="video-facade__thumb" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="video-facade__play" aria-hidden="true">&#9654;</span></button></div>`;
+    const facade = (id, start, label) =>
+      `<div class="video-facade"><button type="button" class="video-facade__button" data-video-id="${id}"${start ? ` data-video-start="${start}"` : ""} aria-label="Play video on YouTube${label ? ": " + label : ""}"><img class="video-facade__thumb" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="video-facade__play" aria-hidden="true">&#9654;</span></button></div>`;
 
     // <a href="...youtube...">...</a> links
     content = content.replace(
       /<a\b[^>]*href="([^"]*(?:youtube\.com|youtu\.be)[^"]*)"[^>]*>.*?<\/a>/gs,
       (match, href) => {
         const id = youtubeId(href);
-        return id ? facade(id, youtubeStart(href)) : match;
+        if (!id) return match;
+        const label = match.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 80);
+        return facade(id, youtubeStart(href), label);
       }
     );
     // Raw <iframe> embeds pointing at YouTube (none in the archive today,

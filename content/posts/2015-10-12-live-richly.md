@@ -6,7 +6,7 @@ original_url: http://www.jonathanmccallum.com/2015/10/12/live-richly/
 wayback_url: https://web.archive.org/web/20170103054842/http://www.jonathanmccallum.com/2015/10/12/live-richly/
 wayback_timestamp: 20170103054842
 ---
-![](/images/2015-10-JonathanMcCallum-e1444649900435.jpg)
+![Jonathan talking with a man in red robes and two small children in a green field](/images/2015-10-JonathanMcCallum-e1444649900435.jpg)
 33 without a house, apartment or assets. Our only debt to the many friends who have by their hospitality and generosity welcomed us into cultures spanning from the suburbs of Madrid to the incense-laden streets of Nepal to a mega-city of China and now to a small town nestled between the Basque mountains and the sea.
 
 Though I grew up with an Australian middle-class edge on the world, I chose not to climb any ladders, but to learn about ladders.

@@ -6,7 +6,7 @@ original_url: http://www.jonathanmccallum.com/2016/08/24/out-of-control/
 wayback_url: https://web.archive.org/web/20170307202602/http://www.jonathanmccallum.com/2016/08/24/out-of-control/
 wayback_timestamp: 20170307202602
 ---
-![](/images/2016-08-outofcontrol.png)
+![The words “OUT OF CONTROL”](/images/2016-08-outofcontrol.png)
 She stepped into the large room that resonated with the voice of a round, sweaty, shirt-and-tie speaker. “The Lord”, “God sent Jesus”, “pre-ordained” boomed from up front of the half-filled room, repeated to redundancy above the heads of the slightly squirmy Sunday morning friends. “God is in control,” the speaker reiterated time and again, echoing the same religious jargon over and over.
 
 Linguistics class at university had converted her into a wordsmith, so after the barrage ended she approached the preacher and explained that she was confused by his words. His answer sounded defensive and didn’t satisfy her curiosity. Could she detect beyond the arrogance a trickle of condescension?

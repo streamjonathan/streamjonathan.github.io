@@ -7,7 +7,7 @@ wayback_url: https://web.archive.org/web/20141204135548/http://www.jonathanmccal
 wayback_timestamp: 20141204135548
 ---
 Inherited Land May 25, 2014 [Jonathan McCallum](http://www.jonathanmccallum.com/author/jonathanmccallum/) [Jonathan](http://www.jonathanmccallum.com/category/jonathan/) 0
-[![](/images/2014-05-InheritedLandbyJonathanMcCa.gif)](http://www.jonathanmccallum.com/2014/05/25/inherited-land/inheritedlandbyjonathanmcca/)
+[![Artwork by Jonathan McCallum for “Inherited Land”](/images/2014-05-InheritedLandbyJonathanMcCa.gif)](http://www.jonathanmccallum.com/2014/05/25/inherited-land/inheritedlandbyjonathanmcca/)
 *Jesus said, “Blessed are the gentle, the powerless, the meek, the poor, the humble for they shall inherit the earth.”*
 
 We travelled back to the Midwest of the USA a few weeks ago. Strolling through the afternoon warmth in the woods, we talked—Jesus, nature, people and earth’s land. Stepping under tangled vines, a soft breeze moved through the hardwoods, seeing something of this land’s past, its light-living people.
