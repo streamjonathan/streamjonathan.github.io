@@ -1,3 +1,9 @@
+# Instagram embeds (added 2026-11-28, branch music-hiromi-tom-and-jerry):
+# the Hiromi article embeds Scott Olson's Instagram post:
+# frame-src https://www.instagram.com (the post iframe), script-src +
+# connect-src https://www.instagram.com (embed.js and its data fetch),
+# img-src https://*.cdninstagram.com (the embed's photos), and style-src
+# 'unsafe-inline' (the embed's inline styles).
 # Security headers for Cloudflare Pages (applied to every page).
 #
 # The site is static HTML/CSS with small same-origin scripts
@@ -69,3 +75,4 @@
 # Pagefind's own files are unversioned, so one day, not immutable.
 /pagefind/*
   Cache-Control: public, max-age=86400
+
