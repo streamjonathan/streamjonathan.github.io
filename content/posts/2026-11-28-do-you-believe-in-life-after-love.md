@@ -24,6 +24,8 @@ Cher's "Believe" has been stuck in my head for years, and not for the reason you
 
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2goLsvvODILDzeeiT4dAoR?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
+<img src="/images/cher-chorus.gif" alt="Cher singing at the start of the chorus" loading="lazy">
+
 John 3:16 (NIV) says, "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life." Believing isn't just thinking something through. Belief moves when you live it, and love is the power behind it. Jesus calls himself the author and the sustainer of life. He is the bread of life, and the water of life. If we drink of him, we will never thirst again. That is the life after life the song keeps pointing me toward.
 
 C. S. Lewis does a great job of condensing big ideas into a story, and The Great Divorce is one of his best books, in my opinion. He talks about heaven not in terms of what it would look like, but in terms of the decisions we make each and every day. Heaven and hell are not two sides of a coin — that is a spatial and philosophical error. Hell is the free choice to be away from God. And heaven is so much bigger than hell, like the tip of a needle next to the whole universe. In John 14 Jesus says there are many rooms in his Father's house, and he is going to prepare a place for us. He goes to the cross, he dies, he rises again, and that shows us the way toward eternity with him.
@@ -35,6 +37,8 @@ C. S. Lewis does a great job of condensing big ideas into a story, and The Great
 But I know this is not an easy topic. I talk a fair amount about suffering, and about bad things happening to good people throughout history — and it is not easy to address. Some people feel they have very legitimate reasons not to believe in a loving God. Some people don't believe God is loving — even some Christians — and that can have a huge impact on how the world sees God. People hurt others so much, people of faith and people not in faith. And then there are natural disasters. I am aware of all of this, and I think about it a lot. I don't have a neat answer, and I don't think there is one. What I want to focus on instead is another angle, from The Great Divorce: that being with God is the cure for the pain of what we have been through, and what we may still go through in this life. When we try to explain suffering through any lens other than God being loving, and still giving us free will — and the consequences of the Fall — the answers don't hold. "God is sovereign" is true, and he is. But he has also given us the freedom to choose him, and a blanket answer like that, on its own, can be very problematic. Simple answers to suffering can do real harm.
 
 That is why I love stories like The Great Divorce: they give us space to consider this from many points of view, and they take us straight to Jesus — the creator of all, our healer and our friend — and to our own free will.
+
+<img src="/images/cher-singing.gif" alt="Cher singing in the Believe video" loading="lazy">
 
 <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4T9ohPhyjEcQLiG1dQUCRR?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
@@ -81,6 +85,8 @@ What I keep coming back to is this: "However, as it is written: ‘What no eye h
 Near the end Cher sings, "I don't need you anymore." We know she is singing about a relationship with a person — walking away from someone who hurt you. But what if we applied those words to God? Saying "I don't need you" to God is something I think we have all said or done at some point. And yet God always welcomes us to him. We just need to look again at who God is — three in one, and most tangibly before us in the scriptural account of who God is: Jesus. Lewis wrote that in the end there are only two kinds of people: those who say to God, "Thy will be done," and those to whom God says, in the end, "Thy will be done." I wonder which one I am saying most days. We always need the bringer of life. If everlasting life comes through believing in him — and that is what John 3:16 says — then needing him isn't a weakness, it is the whole point. I need him today, and I will need him forever.
 
 So, do you believe in life after love? I do. And I think the life after it never ends. What do you think?
+
+<img src="/images/cher-dancing.gif" alt="Cher dancing in the Believe video" loading="lazy">
 
 <img src="/images/2026-11-cher-believe-new-jerusalem.jpg" alt="The angel shows John the New Jerusalem" loading="lazy">
 
