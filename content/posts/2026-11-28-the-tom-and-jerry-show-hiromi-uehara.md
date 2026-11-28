@@ -10,9 +10,12 @@ shareImage: /images/2026-11-hiromi-childrens-games.jpg
 
 I don't normally listen to jazz. That's the first thing to say. But my friend Scott Olson — a jazz musician — writes about jazz with real joy, about how it teaches you about life, and about being flexible. Something in that stayed with me, and now here I am, listening to this on Spotify.
 
-Scott put it into words in a post on Instagram, on 10 September 2026: "But jazz teaches us something different. When the music changes, good musicians do not simply play louder or rush ahead. They listen more carefully. They notice the new rhythm. They help one another find their place inside it." You can read the whole post here: https://www.instagram.com/p/DdHidE8loBE/
+Scott put it into words in a post on Instagram: "But jazz teaches us something different. When the music changes, good musicians do not simply play louder or rush ahead. They listen more carefully. They notice the new rhythm. They help one another find their place inside it."
 
-The piece is "The Tom and Jerry Show", by Hiromi Uehara, from her first album *Another Mind* (2003). Hiromi was born in Hamamatsu, Japan, in 1979. That first album went gold in Japan and was named Jazz Album of the Year. She has been touring and appearing at jazz festivals ever since, and her latest album, *Out There*, came out in 2025. She also wrote the piano music for the film *Blue Giant* (2023).
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DdHidE8loBE/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DdHidE8loBE/">Scott Olson — "But jazz teaches us something different."</a></blockquote>
+<script async src="//www.instagram.com/embed.js"></script>
+
+The piece is "The Tom and Jerry Show", by Hiromi Uehara, from her first album *Another Mind*. Hiromi was born in Hamamatsu, Japan. That first album went gold in Japan and was named Jazz Album of the Year. She has been touring and appearing at jazz festivals ever since, and her latest album is *Out There*. She also wrote the piano music for the film *Blue Giant*.
 
 She has said this about her own music: "I don't want to put a name on my music. Other people can put a name on what I do. It's just the union of what I've been listening to and what I've been learning. It has some elements of classical music, it has some rock, it has some jazz, but I don't want to give it a name."
 
