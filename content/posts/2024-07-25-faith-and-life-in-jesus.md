@@ -10,11 +10,15 @@ source_transcript: transcripts/4xaWQtUBHFU.md
 
 As Jesus walks up to you, he invites you to follow. Repentance is a theological word, but sanctification might be even more helpful. From the point we take hold of what Jesus offers us, we are on a journey with him.
 
+![Feet on a rolling skateboard, gliding along a path](/images/faith-skateboard.gif)
+
 For those who may think repentance is a one-time experience, we know that many times the closest followers and friends of Jesus made many mistakes that brought them to a place of dryness, and they turned back to God. Repentance is an ongoing thing. It is not something we need to be afraid of, because the nature of God is so good and kind and loving that there is nothing to fear in God. Perfect love drives out all fear.
 
 ![Jonathan smiling in a car, holding a camera](/images/faith-and-life-in-jesus.jpg)
 
 I think of Jesus stepping out of that stream of life that he is himself, that sustains all things from the very creation of the universe and time, and will go on for all eternity. He steps out and still invites us in, your story and mine, to follow.
+
+![Jonathan walking across the park](/images/faith-walking.gif)
 
 One of the ways I have seen Jesus work in my own life is through dreams. People call that visions. Through scripture read out loud, through scripture meditated upon, through times of rest, and through times of great stress and anxiety, where God shows up in the most unlikely of circumstances. Through times of sadness, God is here.
 
