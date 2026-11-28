@@ -93,6 +93,10 @@ img { display: block; }
 /* Skip link: invisible until tabbed to, then it appears at the top. */
 .skip-link { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* Pagefind's own text colour (#393939) is near-black, so a hidden label
+   inside its form fails contrast on the site's dark background. The
+   label is never seen — give it the site text colour instead. */
+.pagefind-ui__form .visually-hidden { color: var(--text); }
 .skip-link:focus { position: absolute; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal; background: var(--bg); color: var(--link); padding: 0.75rem 1rem; z-index: 10; }
 .site-title { font-family: "Fraunces", Georgia, "Iowan Old Style", "Times New Roman", serif; font-weight: 600; font-size: 2rem; margin: 0.5rem 0 0; }
 .rule-gold { border: 0; border-top: 2px solid var(--link); width: 4rem; margin: 0.75rem 0 1rem; }
