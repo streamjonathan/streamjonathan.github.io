@@ -102,7 +102,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="site-header__title" href="/">Jonathan McCallum</a>
-  <button id="theme-toggle" type="button">Dark</button>
+  <button id="theme-toggle" type="button" data-pagefind-ignore>Dark</button>
 </header>
 <main id="main">
 {{ content | safe }}
@@ -148,7 +148,7 @@
 <script src="/js/consent.js?v=1" defer></script>
 <script src="/js/comments.js?v=6" defer></script>
 <script src="/js/contact.js?v=1" defer></script>
-<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookies" hidden>
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookies" data-pagefind-ignore hidden>
   <p><strong>Cookies.</strong> This site uses a few: one to keep you signed in, one to remember your light or dark theme, and one to remember this choice. If you accept, Google's sign-in button can load too. Nothing here tracks you. <a href="/privacy/">Read the privacy page</a>.</p>
   <p class="cookie-banner__buttons">
     <button id="cookie-accept" type="button">Accept</button>

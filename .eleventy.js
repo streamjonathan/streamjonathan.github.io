@@ -145,7 +145,7 @@ module.exports = function (eleventyConfig) {
       return content;
     }
     const facade = (id, start) =>
-      `<div class="video-facade"><button type="button" class="video-facade__button" data-video-id="${id}"${start ? ` data-video-start="${start}"` : ""} aria-label="Play video on YouTube"><img class="video-facade__thumb" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="video-facade__play" aria-hidden="true">&#9654;</span></button></div>`;
+      `<div class="video-facade"><button type="button" class="video-facade__button" data-video-id="${id}"${start ? ` data-video-start="${start}"` : ""} aria-label="Play video on YouTube"><img class="video-facade__thumb" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="video-facade__play" aria-hidden="true">&#9654;</span></button></div>`;
 
     // <a href="...youtube...">...</a> links
     content = content.replace(
