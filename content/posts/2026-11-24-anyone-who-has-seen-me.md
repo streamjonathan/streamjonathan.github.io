@@ -6,7 +6,7 @@ draft: false
 pillar: 1
 article_number: 11
 shareImage: /images/jesus-teachings/article-11-pantocrator.jpg
-description: "Philip asked to see the Father. Jesus said: look at Me."
+description: "Who is Jesus? Philip asked to see the Father. Jesus said: look at me — anyone who has seen me has seen the Father."
 ---
 
 <img src="/images/jesus-teachings/article-11-pantocrator.jpg" alt="Christ Pantocrator, Sinai" loading="lazy">
@@ -24,3 +24,5 @@ Jesus said: look at me. What I do, the Father does. What I say, the Father says.
 He did not tell them to look somewhere else. He told them to look at him.
 
 What do you think God is like? If you want to know, where would you look? And what have you seen in Jesus so far?
+
+More on who Jesus said he is: [Before Abraham Was, I Am](/2026/11/24/before-abraham-was-i-am/) and [I and the Father Are One](/2026/11/24/i-and-the-father-are-one/).

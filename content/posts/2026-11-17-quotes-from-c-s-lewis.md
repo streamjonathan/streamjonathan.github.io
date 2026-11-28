@@ -1,9 +1,9 @@
 ---
-title: "Quotes from C. S. Lewis"
+title: "What C. S. Lewis said about God: quotes I keep coming back to"
 date: 2026-11-17
 slug: quotes-from-c-s-lewis
 draft: false
-description: "Lines from C. S. Lewis I keep coming back to — on God, heaven, and the heavens declaring his glory. From Out of the Silent Planet, Perelandra and more."
+description: "What did C. S. Lewis say about God? Lines I keep coming back to — on God, heaven, and the heavens declaring his glory. From Out of the Silent Planet, Perelandra and more."
 original_url: https://jonamccallum.substack.com/p/quotes-from-c-s-lewis
 shareImage: /images/quotes-from-c-s-lewis.jpg
 ---
@@ -35,5 +35,7 @@ This one may seem pretty heavy? I want to know what you think though.
 ![Cover of The Great Divorce by C. S. Lewis](/images/quotes-from-c-s-lewis-the-great-divorce.jpg)
 
 If you have not read them, I would really recommend starting with one of these. What did you think of them?
+
+More on what Lewis said about God: [C. S. Lewis on knowing God](/2024/02/01/c-s-lewis-and-the-wonder-of-knowing-god/) and [what Lewis believed about heaven and hell](/2025/09/05/c-s-lewis-believed-in-heaven-and-hell/).
 
 Jonathan

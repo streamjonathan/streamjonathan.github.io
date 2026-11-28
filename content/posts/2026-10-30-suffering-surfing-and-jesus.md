@@ -1,8 +1,9 @@
 ---
-title: "Suffering, Surfing and Jesus"
+title: "Why does God allow suffering? Surfing, and Jesus"
 date: 2026-10-30
 slug: suffering-surfing-and-jesus
 draft: false
+description: "Why does God allow suffering? I do not have an answer — only a hard week, a morning of surfing, and Jesus. Good people suffer, and I do not know why."
 shareImage: /images/suffering-surfing-and-jesus.jpg
 source_video: https://www.youtube.com/watch?v=Ps3ZLzixWww
 source_transcript: transcripts/Ps3ZLzixWww.md
@@ -21,5 +22,7 @@ I am only going to give you a personal experience of my week, and I hope it crea
 God reaches out to each and every person, offering grace and mercy and forgiveness. Not stingily, but in great generosity. I see that in Jesus, in how he lives and walks. And I hope you would feel held and close to God in this very day, in this very moment.
 
 Watch the video: [Suffering, Surfing and Jesus on YouTube](https://www.youtube.com/watch?v=Ps3ZLzixWww)
+
+More on suffering and free will: [Free will and Jesus](/2026/10/14/free-will-and-jesus/).
 
 When has a hard week turned, even a little, toward light for you?

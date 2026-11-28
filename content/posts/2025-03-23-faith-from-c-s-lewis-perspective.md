@@ -1,8 +1,9 @@
 ---
-title: "Faith from C S Lewis Perspective"
+title: "What C. S. Lewis said about God: there are no ordinary people"
 date: 2025-03-23
 slug: faith-from-c-s-lewis-perspective
 draft: false
+description: "What C. S. Lewis said about God, from The Weight of Glory — there are no ordinary people, only immortals. His words, read out loud."
 shareImage: /images/faith-from-c-s-lewis-perspective.jpg
 source_video: https://www.youtube.com/watch?v=UxgZNuYSxh4
 source_transcript: transcripts/UxgZNuYSxh4.md
@@ -25,5 +26,7 @@ Next to the Blessed Sacrament itself, your neighbour is the holiest object prese
 The person in front of me is not ordinary, and how I treat them is part of how I follow Jesus.
 
 Watch the video: [Faith from C S Lewis Perspective on YouTube](https://www.youtube.com/watch?v=UxgZNuYSxh4)
+
+More on what Lewis said about God: [quotes I keep coming back to](/2026/11/17/quotes-from-c-s-lewis/).
 
 Who is one person you could treat as if they carried that weight of glory?

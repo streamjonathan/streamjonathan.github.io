@@ -6,7 +6,7 @@ draft: false
 pillar: 1
 article_number: 1
 shareImage: /images/jesus-teachings/article-01-burning-bush.jpg
-description: "Why Jesus's exact words in John 8 force a clear choice about who He is."
+description: "Is Jesus God? His exact words in John 8 — 'Before Abraham was, I am' — leave no room for 'just a good teacher'."
 ---
 
 <img src="/images/jesus-teachings/article-01-burning-bush.jpg" alt="Moses and the burning bush" loading="lazy">
@@ -24,3 +24,5 @@ The leaders understood exactly what he meant. They picked up stones to throw at 
 He did not back down. He did not explain it away. He said who he was, plainly.
 
 What do you think he meant? If Jesus is who he said he is, what does that change? And what do you do with his words?
+
+More on who Jesus said he is: [I and the Father Are One](/2026/11/24/i-and-the-father-are-one/) and [Anyone Who Has Seen Me Has Seen the Father](/2026/11/24/anyone-who-has-seen-me/).

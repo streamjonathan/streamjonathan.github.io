@@ -1,8 +1,9 @@
 ---
-title: "Free will and Jesus"
+title: "Why does God allow suffering? Free will, and Jesus"
 date: 2026-10-14
 slug: free-will-and-jesus
 draft: false
+description: "Good people suffer, and I do not know why. Free will, suffering, and Jesus — a personal reflection, not quick answers."
 shareImage: /images/free-will-and-jesus.jpg
 source_video: https://www.youtube.com/watch?v=2IbJ8CwQSQI
 source_transcript: transcripts/2IbJ8CwQSQI.md
@@ -23,5 +24,7 @@ I am not saying followers of Jesus escape suffering. God is holding us, and we a
 So my thought is this. Each day you wake up, you have an opportunity to walk in that love and that freedom you have in Christ. Jesus has set us free from the powers that would control us, and from sin and death.
 
 Watch the video: [Free will and Jesus on YouTube](https://www.youtube.com/watch?v=2IbJ8CwQSQI)
+
+More on suffering: [Suffering, Surfing and Jesus](/2026/10/30/suffering-surfing-and-jesus/).
 
 What does freedom look like for you on an ordinary morning?

@@ -3,7 +3,7 @@ title: "Heaven is Possible Because of Jesus"
 date: 2026-11-02
 slug: heaven-is-possible-because-of-jesus
 draft: false
-description: "Heaven is possible because of Jesus — a song I first heard at youth group, and the simple story that stayed with me about who Jesus is."
+description: "What happens after death? Heaven is possible because of Jesus — a song I first heard at youth group, and a simple story about who Jesus is."
 shareImage: /images/heaven-is-possible-because-of-jesus.jpg
 source_video: https://www.youtube.com/watch?v=_PUk447Xda0
 source_transcript: transcripts/_PUk447Xda0.md
@@ -26,5 +26,7 @@ That wisdom has stayed with me for the rest of my life. It is pretty helpful, es
 I try to remember how much that group loved Jesus. It had a huge impact on me. Especially the part in the song about being close to heaven because of a person. I wonder how many people realise that person is God, that person is Jesus, and that heaven is very much attainable because of him.
 
 Watch the video: [Heaven is Possible Because of Jesus on YouTube](https://www.youtube.com/watch?v=_PUk447Xda0)
+
+More on heaven: [what C. S. Lewis believed about heaven and hell](/2025/09/05/c-s-lewis-believed-in-heaven-and-hell/).
 
 What song still carries a moment of your life in it?

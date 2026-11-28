@@ -1,12 +1,12 @@
 ---
-title: "I and the Father Are One: The Claim That Started a Storm"
+title: "I and the Father Are One: Jesus said he is God"
 date: 2026-11-24
 slug: i-and-the-father-are-one
 draft: false
 pillar: 1
 article_number: 7
 shareImage: /images/jesus-teachings/article-07-transfiguration.jpg
-description: "They asked Him to tell them plainly. He did — and they reached for stones."
+description: "Is Jesus God? They asked him to tell them plainly. He said, 'I and the Father are one' — and they reached for stones."
 ---
 
 <img src="/images/jesus-teachings/article-07-transfiguration.jpg" alt="The Transfiguration, by Raphael" loading="lazy">
@@ -24,3 +24,5 @@ The leaders picked up stones again. They said he was blaspheming — making hims
 He said who he was, plainly. And they understood exactly what he meant.
 
 What do you make of that claim? If he and the Father are one, what does that change? And why do you think they reached for stones?
+
+More on who Jesus said he is: [Before Abraham Was, I Am](/2026/11/24/before-abraham-was-i-am/) and [Anyone Who Has Seen Me Has Seen the Father](/2026/11/24/anyone-who-has-seen-me/).

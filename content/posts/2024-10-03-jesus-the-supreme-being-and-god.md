@@ -1,8 +1,9 @@
 ---
-title: "Jesus The Supreme Being and God"
+title: "Who is Jesus? The supreme being and God"
 date: 2024-10-03
 slug: jesus-the-supreme-being-and-god
 draft: false
+description: "Who is Jesus? Christ is the visible image of the invisible God — he existed before anything was created, and he holds all creation together."
 shareImage: /images/jesus-the-supreme-being-and-god.jpg
 source_video: https://www.youtube.com/watch?v=YefAbng2k_I
 source_transcript: transcripts/YefAbng2k_I.md
@@ -19,5 +20,7 @@ Jesus has shown what this invisible God is like. He is loving and forgiving and 
 That is what stays with me. God is not far away and faceless. He has a face we can know, a voice we can hear, a life we can follow. Jesus ate with people, he wept with them, he forgave them. That is what God is like.
 
 Watch the video: [Jesus The Supreme Being and God on YouTube](https://www.youtube.com/watch?v=YefAbng2k_I)
+
+More on who Jesus is: [Before Abraham Was, I Am](/2026/11/24/before-abraham-was-i-am/) and [Anyone Who Has Seen Me Has Seen the Father](/2026/11/24/anyone-who-has-seen-me/).
 
 What does it change for you that God has a face we can know?

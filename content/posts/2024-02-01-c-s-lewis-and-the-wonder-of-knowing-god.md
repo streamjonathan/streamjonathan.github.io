@@ -3,7 +3,7 @@ title: "C. S. Lewis & The Wonder of Knowing God"
 date: 2024-02-01
 slug: c-s-lewis-and-the-wonder-of-knowing-god
 draft: false
-description: "C. S. Lewis and the wonder of knowing God — from The Last Battle, further up and further in, closer to Aslan, closer to Jesus."
+description: "What C. S. Lewis said about knowing God — from The Last Battle, further up and further in, closer to Aslan, closer to Jesus."
 shareImage: /images/c-s-lewis-and-the-wonder-of-knowing-god.jpg
 source_video: https://www.youtube.com/watch?v=6lj8L5rfrT4
 source_transcript: transcripts/6lj8L5rfrT4.md
@@ -26,5 +26,7 @@ And it is in tremendous running into love that happens in that last scene. They 
 My videos are very much unscripted and from my heart. I stumble over the words sometimes, especially at the end, because I am overwhelmed by how good God's plan is. For us now, we get a taste of heaven in the renewing of our life, and our imagination is captivated by Jesus himself.
 
 Watch the video: [C.S.Lewis & The Wonder of Knowing God on YouTube](https://www.youtube.com/watch?v=6lj8L5rfrT4)
+
+More from Lewis on God: [quotes I keep coming back to](/2026/11/17/quotes-from-c-s-lewis/) and [Narnia, a world where Jesus is a lion](/2026/11/04/the-magicians-nephew-that-new-narnia-movie/).
 
 What has helped you imagine what God has prepared?

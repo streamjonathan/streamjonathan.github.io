@@ -1,8 +1,9 @@
 ---
-title: "C S Lewis believed in Heaven & Hell. He condensed much Christian Theology into The Great Divorce"
+title: "What happens after death? What C. S. Lewis believed about heaven and hell"
 date: 2025-09-05
 slug: c-s-lewis-believed-in-heaven-and-hell
 draft: false
+description: "What happens after death? C. S. Lewis on heaven and hell, through The Great Divorce — and Jesus preparing a place for us."
 shareImage: /images/c-s-lewis-believed-in-heaven-and-hell.jpg
 source_video: https://www.youtube.com/watch?v=7kKnTs28fYo
 source_transcript: transcripts/7kKnTs28fYo.md
@@ -23,5 +24,7 @@ Turning to God, repentance, simply means turning and changing our mind. It has a
 Look at yourself in the light of what scripture teaches about who Jesus is. Look at the people around you whose lives overflow with joy and peace and patience and love and self-control. That fellowship we have inside the body of Christ helps us see our walk with God more clearly.
 
 Watch the video: [C S Lewis believed in Heaven & Hell. He condensed much Christian Theology into The Great Divorce on YouTube](https://www.youtube.com/watch?v=7kKnTs28fYo)
+
+More on heaven: [Heaven is possible because of Jesus](/2026/11/02/heaven-is-possible-because-of-jesus/).
 
 What does turning toward God look like for you today?

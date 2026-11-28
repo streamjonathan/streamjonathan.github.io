@@ -3,7 +3,7 @@ title: "Narnia and what I'd like everyone to know about Jesus"
 date: 2026-10-31
 slug: narnia-and-what-id-like-everyone-to-know
 draft: false
-description: "Narnia led me to Jesus. How C. S. Lewis's stories showed me who Jesus is — Aslan, the lion who is God in a world like Narnia."
+description: "Is Narnia about Jesus? Narnia led me to Jesus. How C. S. Lewis's stories showed me who Jesus is — Aslan, the lion who is God in a world like Narnia."
 shareImage: /images/narnia-what-id-like-everyone-to-know.jpg
 source_video: https://www.youtube.com/watch?v=U9BSyBTn6AY
 source_transcript: transcripts/U9BSyBTn6AY.md
