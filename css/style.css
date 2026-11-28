@@ -79,7 +79,11 @@ a:visited { color: var(--visited); }
 a:hover { color: var(--link); }
 ::selection { background: var(--link); color: var(--bg); }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-img, picture, video, iframe { max-width: 100%; height: auto; }
+img, picture, video { max-width: 100%; height: auto; }
+/* Iframes keep their own height (Spotify embeds carry height=352/152;
+   the height:auto reset above stretched them into a grey band). Video
+   facades and TikTok embeds get their height from aspect-ratio rules. */
+iframe { max-width: 100%; }
 img { display: block; }
 /* Slim header on every page: the site title links home, theme choice at right. */
 .site-header { display: flex; justify-content: space-between; align-items: baseline; }
@@ -751,3 +755,8 @@ button[type="submit"] {
   border-radius: 999px;
   text-decoration: none;
 }
+
+/* Say hi: social links as circles — one round gold-ring button per profile. */
+.social-circles { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0.5rem 0 1rem; padding: 0; list-style: none; }
+.social-circles a { display: inline-flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; border-radius: 50%; border: 1.5px solid var(--link); color: var(--link); text-decoration: none; font: 600 0.95rem Fraunces, Georgia, serif; }
+.social-circles a:hover, .social-circles a:focus-visible { background: var(--link); color: var(--bg); }
