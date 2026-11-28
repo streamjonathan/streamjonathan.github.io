@@ -1,0 +1,50 @@
+---
+title: "The Tom and Jerry Show — Hiromi Uehara"
+date: 2026-11-28
+slug: the-tom-and-jerry-show-hiromi-uehara
+draft: false
+shareImage: /images/2026-11-hiromi-childrens-games.jpg
+---
+
+<img src="/images/2026-11-hiromi-childrens-games.jpg" alt="Children playing games in a town square, from Pieter Bruegel the Elder's Children's Games (1560)" loading="lazy">
+
+I don't normally listen to jazz. That's the first thing to say. But my friend Scott Olson — a jazz musician — writes about jazz with real joy, about how it teaches you about life, and about being flexible. Something in that stayed with me, and now here I am, listening to this on Spotify.
+
+Scott put it into words in a post on Instagram, on 10 September 2026: "But jazz teaches us something different. When the music changes, good musicians do not simply play louder or rush ahead. They listen more carefully. They notice the new rhythm. They help one another find their place inside it." You can read the whole post here: https://www.instagram.com/p/DdHidE8loBE/
+
+The piece is "The Tom and Jerry Show", by Hiromi Uehara, from her first album *Another Mind* (2003). Hiromi was born in Hamamatsu, Japan, in 1979. That first album went gold in Japan and was named Jazz Album of the Year. She has been touring and appearing at jazz festivals ever since, and her latest album, *Out There*, came out in 2025. She also wrote the piano music for the film *Blue Giant* (2023).
+
+She has said this about her own music: "I don't want to put a name on my music. Other people can put a name on what I do. It's just the union of what I've been listening to and what I've been learning. It has some elements of classical music, it has some rock, it has some jazz, but I don't want to give it a name."
+
+The piece runs for just over six minutes, and it feels like a chase — fast, full of turns, never quite settling. That's the part that got me. Jazz asks the musician to bend, to answer what comes next instead of holding to a fixed plan. Scott was right: there is a lesson in that for the rest of life too.
+
+## What to listen for
+
+- The speed of the runs — it moves like a chase scene.
+- The sudden turns — the mood changes in a moment, and Hiromi goes with it.
+- The quiet parts in between — the chase pauses, and then starts again.
+- The way the two hands answer each other, like a conversation.
+
+## Listen
+
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/5Qo8ZGPVHkK94jEu45xCw3?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+[Listen on Spotify](https://open.spotify.com/track/5Qo8ZGPVHkK94jEu45xCw3)
+
+## Say hi
+
+- Hiromi on Instagram: https://www.instagram.com/hiromimusic/
+- Hiromi's website: https://www.hiromiuehara.com/
+- Hiromi on YouTube: Hiromi Official Channel
+- Hiromi on X: https://twitter.com/hiromispark
+- Hiromi on TikTok: @hiromimusic
+- Hiromi on Facebook: /hiromifan
+- Hiromi on Spotify: https://open.spotify.com/artist/7DeuppKQdCVhuWrzzCBBpc
+
+## More
+
+- "The Tom and Jerry Show" on Spotify: https://open.spotify.com/track/5Qo8ZGPVHkK94jEu45xCw3
+- Listen on YouTube: https://www.youtube.com/watch?v=5c8S-Jd0KhQ
+- Scott Olson on Instagram: https://www.instagram.com/scottolsonceo/
+
+I've done my best to keep this free of AI-made artists. These are real people, and I hope hearing about them is helpful and refreshing.
