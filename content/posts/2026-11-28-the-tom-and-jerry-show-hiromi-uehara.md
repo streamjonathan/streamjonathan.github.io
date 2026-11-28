@@ -3,10 +3,10 @@ title: "The Tom and Jerry Show — Hiromi Uehara"
 date: 2026-11-28
 slug: the-tom-and-jerry-show-hiromi-uehara
 draft: false
-shareImage: /images/2026-11-hiromi-childrens-games.jpg
+shareImage: /images/2026-11-hiromi-piano-keys.jpg
 ---
 
-<img src="/images/2026-11-hiromi-childrens-games.jpg" alt="Children playing games in a town square, from Pieter Bruegel the Elder's Children's Games (1560)" loading="lazy">
+<img src="/images/2026-11-hiromi-piano-keys.jpg" alt="Piano keys in dim light" loading="lazy">
 
 I don't normally listen to jazz. That's the first thing to say. But my friend Scott Olson — a jazz musician — writes about jazz with real joy, about how it teaches you about life, and about being flexible. Something in that stayed with me, and now here I am, listening to this on Spotify.
 
