@@ -15,7 +15,7 @@ Scott put it into words in a post on Instagram: "But jazz teaches us something d
 <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DdHidE8loBE/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DdHidE8loBE/">Scott Olson — "But jazz teaches us something different."</a></blockquote>
 <script async src="//www.instagram.com/embed.js"></script>
 
-The piece is "The Tom and Jerry Show", by Hiromi Uehara, from her first album *Another Mind*. Hiromi was born in Hamamatsu, Japan. That first album went gold in Japan and was named Jazz Album of the Year. She has been touring and appearing at jazz festivals ever since, and her latest album is *Out There*. She also wrote the piano music for the film *Blue Giant*.
+The piece is "The Tom and Jerry Show", by Hiromi Uehara, from her first album *Another Mind*. Hiromi is a Japanese jazz pianist. That first album went gold in Japan and was named Jazz Album of the Year. She has been touring and appearing at jazz festivals ever since, and her latest album is *Out There*. She also wrote the piano music for the film *Blue Giant*.
 
 She has said this about her own music: "I don't want to put a name on my music. Other people can put a name on what I do. It's just the union of what I've been listening to and what I've been learning. It has some elements of classical music, it has some rock, it has some jazz, but I don't want to give it a name."
 
@@ -34,20 +34,20 @@ The piece runs for just over six minutes, and it feels like a chase — fast, fu
 
 [Listen on Spotify](https://open.spotify.com/track/5Qo8ZGPVHkK94jEu45xCw3)
 
+Also on YouTube: [watch the official audio](https://www.youtube.com/watch?v=5c8S-Jd0KhQ).
+
 ## Say hi
 
-- Hiromi on Instagram: https://www.instagram.com/hiromimusic/
-- Hiromi's website: https://www.hiromiuehara.com/
-- Hiromi on YouTube: Hiromi Official Channel
-- Hiromi on X: https://twitter.com/hiromispark
-- Hiromi on TikTok: @hiromimusic
-- Hiromi on Facebook: /hiromifan
-- Hiromi on Spotify: https://open.spotify.com/artist/7DeuppKQdCVhuWrzzCBBpc
+<ul class="social-circles">
+<li><a href="https://www.instagram.com/hiromimusic/" aria-label="Hiromi on Instagram" title="Hiromi on Instagram">IG</a></li>
+<li><a href="https://www.hiromiuehara.com/" aria-label="Hiromi's website" title="Hiromi's website">Web</a></li>
+<li><a href="https://www.youtube.com/channel/UCVUy1IfJ2R7FOM6F45lnt6A" aria-label="Hiromi on YouTube" title="Hiromi on YouTube">YT</a></li>
+<li><a href="https://open.spotify.com/artist/7DeuppKQdCVhuWrzzCBBpc" aria-label="Hiromi on Spotify" title="Hiromi on Spotify">Sp</a></li>
+<li><a href="https://twitter.com/hiromispark" aria-label="Hiromi on X" title="Hiromi on X">X</a></li>
+<li><a href="https://www.tiktok.com/@hiromimusic" aria-label="Hiromi on TikTok" title="Hiromi on TikTok">TT</a></li>
+<li><a href="https://www.facebook.com/hiromifan" aria-label="Hiromi on Facebook" title="Hiromi on Facebook">f</a></li>
+</ul>
 
-## More
-
-- "The Tom and Jerry Show" on Spotify: https://open.spotify.com/track/5Qo8ZGPVHkK94jEu45xCw3
-- Listen on YouTube: https://www.youtube.com/watch?v=5c8S-Jd0KhQ
-- Scott Olson on Instagram: https://www.instagram.com/scottolsonceo/
+Scott Olson — [@scottolsonceo on Instagram](https://www.instagram.com/scottolsonceo/).
 
 I've done my best to keep this free of AI-made artists. These are real people, and I hope hearing about them is helpful and refreshing.
