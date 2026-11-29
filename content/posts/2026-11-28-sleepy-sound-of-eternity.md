@@ -14,8 +14,6 @@ Sleepy Sound of Eternity is 11 minutes of calm music. I played the piano parts l
 
 While I was recording, I used my own voice recordings as a guide. Those voice recordings are not in the final track.
 
-Then I wrote a calmer, more flowing piano part inspired by Bach: interwoven voices, flowing broken chords, an inverted melody, and a fade-out at the end.
-
 The piece is built from layers: soft kick and hi-hats, a warm bass, slowly rising strings, the live piano and a Wurlitzer electric piano melody. Each layer was lowered in volume, and a low-pass filter softened the tops so nothing sounds harsh. Reverb gives the layers one shared, dreamy space.
 
 The tempo is 115 BPM, and the harmony stays mostly in D dorian. The strings gradually brighten and rise, and that is where the piece feels most hopeful.
