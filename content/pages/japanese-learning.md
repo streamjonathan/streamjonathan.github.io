@@ -35,7 +35,7 @@ In Japanese, "I am" starts with 私は — *watashi wa*. Here are the first ten 
 
 A small picture for each phrase, to help it stick:
 
-<div class="img-row">
+<div class="img-row img-row--fixed">
 <figure><img src="/images/japanese-learning/i-am-01-nagasaki.png" alt="A woman standing by a torii gate" width="480" height="360" loading="lazy"><figcaption>I am a woman from Nagasaki.</figcaption></figure>
 <figure><img src="/images/japanese-learning/i-am-02-office.png" alt="A person working at a desk" width="480" height="360" loading="lazy"><figcaption>I am a person who works in an office.</figcaption></figure>
 <figure><img src="/images/japanese-learning/i-am-03-tall.png" alt="A tall person standing next to a shorter person" width="480" height="360" loading="lazy"><figcaption>I am a tall person.</figcaption></figure>
