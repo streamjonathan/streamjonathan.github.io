@@ -1,8 +1,9 @@
 ---
-title: "Learning DaVinci Resolve"
+title: "Learning DaVinci Resolve — Free Video Editing Course"
 date: 2026-11-30
 slug: learning-davinci-resolve
 draft: false
+description: "Learn DaVinci Resolve free — a free video editing course from Blackmagic Design. Introduction to Editing, Part 1, explained with screenshots, plus how to sign up free and download the free version of Resolve."
 shareImage: /images/davinci-learning/still-3800.jpg
 ---
 
@@ -12,7 +13,7 @@ I use Resolve Studio, the paid version. I cut my videos on the Edit page — Med
 
 ## How to sign up — it is free
 
-This training is free. You do not need to pay for it, and you do not need to sign in to watch it.
+This free DaVinci Resolve course is free to watch. You do not need to pay for it, and you do not need to sign in to watch it. The DaVinci Resolve training is free — no account, no payment.
 
 Here is how to start:
 
@@ -20,13 +21,13 @@ Here is how to start:
 2. Find "Introduction to Editing, Part 1" under DaVinci Resolve Edit. It is 1 hour and 9 minutes.
 3. Watch it there, or watch it on YouTube: [Introduction to Editing, Part 1](https://www.youtube.com/watch?v=fYlwId_z_yU)
 4. On the training page, each video has a "Download video" link and a project file, so you can follow along with the same media the trainer uses. Download the project file for Part 1, open it in Resolve, and edit along with him.
-5. If you do not have Resolve yet, download the free version from Blackmagic Design: [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) — there is a real free version of their video editing software, and it is enough to follow this whole course. You do not need the paid Studio version to learn from it.
+5. If you do not have Resolve yet, download the free version from Blackmagic Design: [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) — there is a real free video editing software, and it is enough to follow this whole course. You do not need the paid Studio version to learn from it.
 
 That is all there is to signing up. There is no account to create, no card to enter, and no code to wait for.
 
 Please do not pay anyone for this course, and do not fall for fake offers of it. If someone is selling you this training, or asking you to pay to download it, that is not Blackmagic Design. The only place to get it is from Blackmagic Design themselves, here: [DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training)
 
-I am sharing this because I really value this Australian company. Blackmagic Design is Australian, and I have found it is miles ahead of other companies for what most people need — a full video editor, and photo editing too, in one free program, with training that is also free. That is why I am suggesting it.
+I am sharing this because I really value this Australian company. Blackmagic Design is Australian, and I have found it is miles ahead of other companies for what most people need — a full video editor, and photo editing too, in one free program, and a free video editing course to go with it. That is why I am suggesting it.
 
 ## The video, in short
 
@@ -84,7 +85,7 @@ Chris says it plainly near the end: you make your best guess, then refine it lat
 
 That is how I want to edit my videos — quiet enough that the story can be heard. A clean cut, good sound, and light that feels warm.
 
-If you want to try it, start here: [DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training)
+If you want to learn video editing for free, start here: [DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training)
 
 Part 2 is next, 44 minutes: refining a rough cut, replacing shots, mixing audio, and adding effects, transitions and titles. I will write about that when I get to it.
 

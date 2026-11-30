@@ -7,7 +7,7 @@
 <script>try{var t=localStorage.getItem("theme");if(t==="light"){document.documentElement.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#faf9f6");}}catch(e){}</script>
 <title>{% if title and title != site.title %}{{ title }} — {% endif %}{{ site.title }}</title>
 {% set pageDescription = site.description %}
-{% if page.url != "/" %}{% set pageDescription = content | excerpt %}{% endif %}
+{% if description %}{% set pageDescription = description %}{% elif page.url != "/" %}{% set pageDescription = content | excerpt %}{% endif %}
 <meta name="description" content="{{ pageDescription }}">
 <meta name="author" content="{{ site.author }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
