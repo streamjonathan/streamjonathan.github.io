@@ -4,7 +4,7 @@ slug: basque-learning
 description: "Learning Basque by immersion — listening, repeating slowly, and living in the language. My notebook for Basque poetry, starting with two famous haikus."
 ---
 
-I am learning Basque by immersion. Not from a textbook first, but by listening, repeating slowly, and living in the language a little every day.
+I am learning Basque by immersion. (I'm learning [Japanese](/japanese-learning/) this way too.) Not from a textbook first, but by listening, repeating slowly, and living in the language a little every day.
 
 This page is my notebook for what I am learning. It starts with two short poems.
 

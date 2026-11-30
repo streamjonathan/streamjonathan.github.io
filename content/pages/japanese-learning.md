@@ -4,7 +4,7 @@ slug: japanese-learning
 description: "Learning Japanese by immersion — listening, repeating slowly, and living in the language. My notebook for the 'I am' phrases and two famous haikus."
 ---
 
-I am learning Japanese by immersion. Not from a textbook first, but by listening, repeating slowly, and living in the language a little every day.
+I am learning Japanese by immersion. (I'm learning [Basque](/basque-learning/) this way too.) Not from a textbook first, but by listening, repeating slowly, and living in the language a little every day.
 
 This page is my notebook for what I am learning. It starts with one small pattern: how to say "I am".
 
