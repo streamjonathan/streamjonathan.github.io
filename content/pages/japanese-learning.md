@@ -31,6 +31,23 @@ In Japanese, "I am" starts with 私は — *watashi wa*. Here are the first ten 
 | 私はお茶を飲みます。 | Watashi wa ocha o nomimasu. | I drink tea. |
 | 私は家族のことを思います。 | Watashi wa kazoku no koto o omoimasu. | I think about my family. |
 
+## Pictures for the phrases
+
+A small picture for each phrase, to help it stick:
+
+<div class="img-row">
+<figure><img src="/images/japanese-learning/i-am-01-nagasaki.png" alt="A woman standing by a torii gate" width="480" height="360" loading="lazy"><figcaption>I am a woman from Nagasaki.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-02-office.png" alt="A person working at a desk" width="480" height="360" loading="lazy"><figcaption>I am a person who works in an office.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-03-tall.png" alt="A tall person standing next to a shorter person" width="480" height="360" loading="lazy"><figcaption>I am a tall person.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-04-happy.png" alt="A happy person with arms raised under the sun" width="480" height="360" loading="lazy"><figcaption>I am a happy person.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-05-sea.png" alt="A person standing by the sea" width="480" height="360" loading="lazy"><figcaption>I like the sea.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-06-reading.png" alt="A person reading an open book" width="480" height="360" loading="lazy"><figcaption>I like reading books.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-07-music.png" alt="A person listening to music with headphones" width="480" height="360" loading="lazy"><figcaption>I listen to music.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-08-walking.png" alt="A person walking along a path" width="480" height="360" loading="lazy"><figcaption>I like walking.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-09-tea.png" alt="A person drinking a cup of tea" width="480" height="360" loading="lazy"><figcaption>I drink tea.</figcaption></figure>
+<figure><img src="/images/japanese-learning/i-am-10-family.png" alt="A family of three figures with a heart above" width="480" height="360" loading="lazy"><figcaption>I think about my family.</figcaption></figure>
+</div>
+
 ## New words
 
 The new words in these phrases, each one repeated five times while learning:
@@ -103,3 +120,14 @@ O snail — climb Mount Fuji — but slowly, slowly.
 Audio for listening practice will be added here later, with a short note on how to use it. For now, the phrases above are the lesson — read them slowly, say them out loud, and repeat each one five times.
 
 More phrases will be added here as I keep learning.
+
+## Connect with me
+
+I would love to hear from you. You can find me here:
+
+- Instagram — [@jonamccallum](https://www.instagram.com/jonamccallum)
+- YouTube — [@Jonathanmccallum1](https://www.youtube.com/@Jonathanmccallum1)
+- X — [@jonamccallum](https://x.com/jonamccallum)
+- TikTok — [@jonamccallum](https://www.tiktok.com/@jonamccallum)
+
+Say hello, and tell me what you are learning too.
