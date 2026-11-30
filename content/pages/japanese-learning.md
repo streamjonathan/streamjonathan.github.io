@@ -104,6 +104,8 @@ The audio is here now — press play on any phrase above, listen, repeat slowly.
 
 More phrases will be added here as I keep learning.
 
+I also wrote about [surfing politely in Japan](/2026/11/30/surfing-politely-in-japan/) — the manners of the water, and what I am learning about surfing there.
+
 ## Connect with me
 
 I would love to hear from you. You can find me here:
