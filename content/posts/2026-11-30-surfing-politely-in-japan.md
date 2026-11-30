@@ -94,4 +94,4 @@ That is what I have learned so far. I am still learning. If you surf in Japan an
 
 — Jonathan
 
-Sources: Nippon Surfing Association, "Basic Knowledge (Rules & Manners)" — via [Hokkaido Surf Prep](https://hokkaidosurfprep.com/en/hokkaido-surf-etiquette-before-you-paddle-out/); [Japan Typhoon Season Surf Guide](https://topologica.co/articles/japan-typhoon-season-surf-guide/); [SURF JAPAN 101 Etiquette Q&A](https://www.instagram.com/p/Deb-s24D6Th/).
+Sources: Nippon Surfing Association (日本サーフィン連盟), "Basic Knowledge (Rules & Manners)" ([nsa-surf.org](https://www.nsa-surf.org/basic/manners/)) and "Safety Measures" ([nsa-surf.org](https://www.nsa-surf.org/water-rescue/)) — via [Hokkaido Surf Prep](https://hokkaidosurfprep.com/en/hokkaido-surf-etiquette-before-you-paddle-out/), which re-arranges the NSA pages in English; [Japan Typhoon Season Surf Guide](https://topologica.co/articles/japan-typhoon-season-surf-guide/); [SURF JAPAN 101 Etiquette Q&A](https://www.instagram.com/p/Deb-s24D6Th/) by J-POP (@jpopsurf413).
