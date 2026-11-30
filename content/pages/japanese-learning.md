@@ -4,7 +4,7 @@ slug: japanese-learning
 description: "Learning Japanese by immersion — listening, repeating slowly, and living in the language. My notebook for the 'I am' phrases and two famous haikus."
 ---
 
-I am learning Japanese by immersion. Not from a textbook first, but by listening, repeating slowly, and living in the language a little every day.
+I am learning Japanese by immersion. (I'm learning [Basque](/basque-learning/) this way too.) Not from a textbook first, but by listening, repeating slowly, and living in the language a little every day.
 
 This page is my notebook for what I am learning. It starts with one small pattern: how to say "I am".
 
@@ -35,7 +35,7 @@ In Japanese, "I am" starts with 私は — *watashi wa*. Here are the first ten 
 
 A small picture for each phrase, to help it stick:
 
-<div class="img-row">
+<div class="img-row img-row--fixed">
 <figure><img src="/images/japanese-learning/i-am-01-nagasaki.png" alt="A woman standing by a torii gate" width="480" height="360" loading="lazy"><figcaption>I am a woman from Nagasaki.</figcaption></figure>
 <figure><img src="/images/japanese-learning/i-am-02-office.png" alt="A person working at a desk" width="480" height="360" loading="lazy"><figcaption>I am a person who works in an office.</figcaption></figure>
 <figure><img src="/images/japanese-learning/i-am-03-tall.png" alt="A tall person standing next to a shorter person" width="480" height="360" loading="lazy"><figcaption>I am a tall person.</figcaption></figure>
