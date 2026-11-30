@@ -13,7 +13,7 @@ shareImage: /images/share.jpg
 
 *The wave in this video is a real photo I took, made into a video with AI.*
 
-One thing first: I won't be talking about specific spots in this post, so rest at ease if you are in Japan reading this.
+One thing first: I won't be talking about or showing specific beaches in this post, so rest at ease if you are in Japan reading this.
 
 I have been to Japan twice, but I have not surfed there yet. I look forward to going back, and I am still learning how to surf there well. I am not an expert on Japan. I am learning Japanese by listening (I'm learning [Basque](/basque-learning/) this way too), and I am learning the manners of the water the same way — by watching, listening, and asking.
 
