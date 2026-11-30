@@ -16,7 +16,9 @@ I use Resolve Studio, the paid version. I cut my videos on the Edit page — Med
 Here is one I cut myself — learning through doing, not theory alone.
 
 <div class="video-narrow">
+
 [Watch it here](https://www.youtube.com/watch?v=o19eokf2aUg)
+
 </div>
 
 The course I am learning from is free, from Blackmagic Design, an Australian company. Introduction to Editing, Part 1 — the trainer builds a whole trailer from an empty project, start to finish, in 1 hour and 9 minutes. You can watch it on the [Blackmagic Design training page](https://www.blackmagicdesign.com/products/davinciresolve/training) or on [YouTube](https://www.youtube.com/watch?v=fYlwId_z_yU). You do not need to sign in, and you do not need to pay. The free version of Resolve is enough to follow the whole course.
