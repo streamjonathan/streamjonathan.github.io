@@ -133,6 +133,14 @@ module.exports = function (eleventyConfig) {
       .getFilteredByGlob("content/posts/*.md")
       .filter((post) => !post.data.draft)
   );
+  // PREVIEW-ONLY BRANCH (drafts-preview) — NEVER MERGE. The drafts
+  // collection powers the /drafts/ review index. Merging this branch
+  // would publish every draft post at once.
+  eleventyConfig.addCollection("draftPosts", (api) =>
+    api
+      .getFilteredByGlob("content/posts/*.md")
+      .filter((post) => post.data.draft)
+  );
 
   // ---------------------------------------------------------------------------
   // Transform 1: YouTube links and iframes become tap-to-load facades.
