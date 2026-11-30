@@ -18,10 +18,6 @@ On my side, in Hegoalde, the same tradition gives Idiazabal, made from Latxa ewe
 
 A simple day: start at the big Leclerc at Urrugne, and do the shopping first or last. The Château d'Urtubie is five minutes away, and the fishing port at Ciboure six. Then the old town, seven minutes, for Les Halles, the covered market, and Rue Gambetta, with the Maison Louis XIV and the church where Louis XIV married in 1660. Lunch in the old town, then the Grande Plage, nine minutes, and the Corniche Basque from Fort de Socoa, twelve minutes, along the cliffs to the Château d'Abbadia at Hendaia. Le Train de La Rhune at Sara is twenty minutes inland — it was shown as temporarily closed when I checked, so check before going.
 
-Before the day itself: I flew Dublin to Biarritz on Ryanair, and filmed this spoof safety announcement on the apron before the flight:
-
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dbk61RPN_Az/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Dbk61RPN_Az/">My Dublin-to-Biarritz flight reel on Instagram</a></blockquote>
-
 Here is my surfing reel:
 
 <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DW6U8YLjdOb/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DW6U8YLjdOb/">My surfing reel on Instagram</a></blockquote>
