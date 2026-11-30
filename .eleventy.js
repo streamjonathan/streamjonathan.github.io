@@ -240,6 +240,30 @@ module.exports = function (eleventyConfig) {
     return content;
   });
 
+  // ---------------------------------------------------------------------------
+  // Transform 3: local audio files referenced by <audio src="/audio/...">
+  // are copied through from content/audio into _site/audio, so lesson
+  // clips (and any future audio) are served. Missing files are logged
+  // and left as-is so the build never fails on a missing clip.
+  // ---------------------------------------------------------------------------
+  eleventyConfig.addTransform("copyAudio", function (content) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) {
+      return content;
+    }
+    const audioTags = [...content.matchAll(/<audio\b[^>]*src="(\/audio\/[^"]+)"[^>]*>/g)];
+    for (const [, src] of audioTags) {
+      const localPath = path.join(CONTENT_DIR, src.replace(/^\/+/, ""));
+      const dest = path.join(OUTPUT_DIR, src.replace(/^\/+/, ""));
+      if (!fs.existsSync(localPath)) {
+        console.log(`[audio] not found, leaving as-is: ${src}`);
+        continue;
+      }
+      fs.mkdirSync(path.dirname(dest), { recursive: true });
+      fs.copyFileSync(localPath, dest);
+    }
+    return content;
+  });
+
   return {
     dir: {
       input: ".",

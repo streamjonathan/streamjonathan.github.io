@@ -18,35 +18,18 @@ The idea is simple: hear the language, say it back, and use it. A few phrases, s
 
 In Japanese, "I am" starts with 私は — *watashi wa*. Here are the first ten phrases I have been practising.
 
-| Japanese | Romaji | English |
-| --- | --- | --- |
-| 私は長崎出身の女性です。 | Watashi wa Nagasaki shusshin no josei desu. | I am a woman from Nagasaki. |
-| 私はオフィスで働く人です。 | Watashi wa ofisu de hataraku hito desu. | I am a person who works in an office. |
-| 私は背が高いです。 | Watashi wa se ga takai desu. | I am a tall person. |
-| 私は幸せな人です。 | Watashi wa shiawase na hito desu. | I am a happy person. |
-| 私は海が好きです。 | Watashi wa umi ga suki desu. | I like the sea. |
-| 私は本を読むのが好きです。 | Watashi wa hon o yomu no ga suki desu. | I like reading books. |
-| 私は音楽を聞きます。 | Watashi wa ongaku o kikimasu. | I listen to music. |
-| 私は歩くのが好きです。 | Watashi wa aruku no ga suki desu. | I like walking. |
-| 私はお茶を飲みます。 | Watashi wa ocha o nomimasu. | I drink tea. |
-| 私は家族のことを思います。 | Watashi wa kazoku no koto o omoimasu. | I think about my family. |
-
-## Pictures for the phrases
-
-A small picture for each phrase, to help it stick:
-
-<div class="img-row img-row--fixed">
-<figure><img src="/images/japanese-learning/i-am-01-nagasaki.png" alt="A woman standing by a torii gate" width="480" height="360" loading="lazy"><figcaption>I am a woman from Nagasaki.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-02-office.png" alt="A person working at a desk" width="480" height="360" loading="lazy"><figcaption>I am a person who works in an office.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-03-tall.png" alt="A tall person standing next to a shorter person" width="480" height="360" loading="lazy"><figcaption>I am a tall person.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-04-happy.png" alt="A happy person with arms raised under the sun" width="480" height="360" loading="lazy"><figcaption>I am a happy person.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-05-sea.png" alt="A person standing by the sea" width="480" height="360" loading="lazy"><figcaption>I like the sea.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-06-reading.png" alt="A person reading an open book" width="480" height="360" loading="lazy"><figcaption>I like reading books.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-07-music.png" alt="A person listening to music with headphones" width="480" height="360" loading="lazy"><figcaption>I listen to music.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-08-walking.png" alt="A person walking along a path" width="480" height="360" loading="lazy"><figcaption>I like walking.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-09-tea.png" alt="A person drinking a cup of tea" width="480" height="360" loading="lazy"><figcaption>I drink tea.</figcaption></figure>
-<figure><img src="/images/japanese-learning/i-am-10-family.png" alt="A family of three figures with a heart above" width="480" height="360" loading="lazy"><figcaption>I think about my family.</figcaption></figure>
-</div>
+| Japanese | Romaji | English | Listen |
+| --- | --- | --- | --- |
+| 私は長崎出身の女性です。 | Watashi wa Nagasaki shusshin no josei desu. | I am a woman from Nagasaki. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-01-nagasaki.mp3"></audio> |
+| 私はオフィスで働く人です。 | Watashi wa ofisu de hataraku hito desu. | I am a person who works in an office. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-02-office.mp3"></audio> |
+| 私は背が高いです。 | Watashi wa se ga takai desu. | I am a tall person. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-03-tall.mp3"></audio> |
+| 私は幸せな人です。 | Watashi wa shiawase na hito desu. | I am a happy person. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-04-happy.mp3"></audio> |
+| 私は海が好きです。 | Watashi wa umi ga suki desu. | I like the sea. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-05-sea.mp3"></audio> |
+| 私は本を読むのが好きです。 | Watashi wa hon o yomu no ga suki desu. | I like reading books. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-06-reading.mp3"></audio> |
+| 私は音楽を聞きます。 | Watashi wa ongaku o kikimasu. | I listen to music. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-07-music.mp3"></audio> |
+| 私は歩くのが好きです。 | Watashi wa aruku no ga suki desu. | I like walking. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-08-walking.mp3"></audio> |
+| 私はお茶を飲みます。 | Watashi wa ocha o nomimasu. | I drink tea. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-09-tea.mp3"></audio> |
+| 私は家族のことを思います。 | Watashi wa kazoku no koto o omoimasu. | I think about my family. | <audio controls loop preload="none" src="/audio/japanese-learning/i-am-10-family.mp3"></audio> |
 
 ## New words
 
@@ -117,7 +100,7 @@ O snail — climb Mount Fuji — but slowly, slowly.
 
 ## Listening practice
 
-Audio for listening practice will be added here later, with a short note on how to use it. For now, the phrases above are the lesson — read them slowly, say them out loud, and repeat each one five times.
+The audio is here now — press play on any phrase above, listen, repeat slowly. Each clip says the phrase twice and loops, so you can hear it again and again.
 
 More phrases will be added here as I keep learning.
 
