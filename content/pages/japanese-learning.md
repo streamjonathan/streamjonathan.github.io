@@ -1,7 +1,7 @@
 ---
 title: "Learning Japanese"
 slug: japanese-learning
-description: "Learning Japanese by immersion — listening, repeating slowly, and living in the language. My notebook for the 'I am' phrases."
+description: "Learning Japanese by immersion — listening, repeating slowly, and living in the language. My notebook for the 'I am' phrases and two famous haikus."
 ---
 
 I am learning Japanese by immersion. Not from a textbook first, but by listening, repeating slowly, and living in the language a little every day.
@@ -63,6 +63,40 @@ And a question to ask back:
 *Anata wa dochira kara kimashita ka.*
 
 Where are you from?
+
+## Japanese poetry
+
+Two short poems I keep coming back to. They are famous haikus — seventeen sounds, one small moment each. I am learning them slowly, the same way: listen, repeat, and let them settle.
+
+### Basho — the old pond
+
+松尾芭蕉 — Matsuo Basho — wrote the most famous haiku in Japanese. An old pond, a frog, and the sound of water.
+
+古池や蛙飛び込む水の音
+
+*Furuike ya / kawazu tobikomu / mizu no oto.*
+
+An old silent pond — a frog jumps into the pond — splash! Silence again.
+
+### Issa — the snail
+
+小林一茶 — Kobayashi Issa — wrote about a snail climbing Mount Fuji. Slowly, slowly — that is the whole lesson.
+
+蝸牛そろそろ登れ富士の山
+
+*Katatsumuri / sorosoro nobore / Fuji no yama.*
+
+O snail — climb Mount Fuji — but slowly, slowly.
+
+### New words in the poems
+
+- 古池 — *furuike* — old pond
+- 蛙 — *kawazu* — frog
+- 水の音 — *mizu no oto* — the sound of water
+- 蝸牛 — *katatsumuri* — snail
+- 登れ — *nobore* — climb
+- そろそろ — *sorosoro* — slowly, slowly
+- 富士の山 — *Fuji no yama* — Mount Fuji
 
 ## Listening practice
 
