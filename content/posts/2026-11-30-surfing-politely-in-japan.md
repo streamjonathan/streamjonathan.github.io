@@ -11,9 +11,13 @@ shareImage: /images/share.jpg
 <source src="/videos/wave-animated.mp4" type="video/mp4">
 </video>
 
-I have been to Japan twice, and I am still learning how to surf there well. I am not an expert on Japan. I am learning Japanese by listening (I'm learning [Basque](/basque-learning/) this way too), and I am learning the manners of the water the same way — by watching, listening, and asking.
+*The wave in this video is a real photo I took, made into a video with AI.*
 
-This is what I have learned so far, from the Nippon Surfing Association and from surfers who know Japan well.
+One thing first: I won't be talking about specific spots in this post, so rest at ease if you are in Japan reading this.
+
+I have been to Japan twice, but I have not surfed there yet. I look forward to going back, and I am still learning how to surf there well. I am not an expert on Japan. I am learning Japanese by listening (I'm learning [Basque](/basque-learning/) this way too), and I am learning the manners of the water the same way — by watching, listening, and asking.
+
+This is what I have learned so far, from the [Nippon Surfing Association](https://www.nsa-surf.org/basic/manners/) and from surfers who know Japan well.
 
 日本では、マナーが大切です。
 *Nihon de wa, manā ga taisetsu desu.*
@@ -54,7 +58,7 @@ In Japan, respect and order matter more than anywhere else I know.
 - **Say thank you.** ありがとうございます — *Arigatō gozaimasu.*
 - **Keep it quiet.** No loud behaviour. Aggression or loudness stands out, and not in a good way.
 
-Localism in Japan is generally milder than in Hawaii, California or Australia. Most breaks welcome visitors who are respectful — especially if you try a little Japanese. But some places are more protected: Chiba Point has the strongest local feeling, so surf there respectfully and wait your turn. Rural breaks in Miyazaki are very welcoming.
+Localism in Japan is generally milder than in Hawaii, California or Australia. Most breaks welcome visitors who are respectful — especially if you try a little Japanese. But some places are more protected: in Chiba, some places have the strongest local feeling, so surf there respectfully and wait your turn. Rural breaks in Miyazaki are very welcoming.
 
 ## Japan's own rules
 
@@ -78,6 +82,22 @@ Surfing has brought life to places like Miyazaki, and I want to be part of that 
 - **Take all your trash home, and leave the beach cleaner than you found it.**
 
 Small and slow is the way I want to travel. Respect the place, and the people who keep it.
+
+## My surf videos
+
+These are my own videos — real surfing, in the Basque Country, not in Japan. My latest one is about surfing after fear, and the other is about suffering, surfing and Jesus.
+
+<div class="video-narrow">
+Suffering, Surfing and Jesus — my latest surf video.
+
+[Watch it here](https://www.youtube.com/watch?v=Ps3ZLzixWww)
+</div>
+
+<div class="video-narrow">
+Back to Surfing after Panic Attack in Ocean.
+
+[Watch it here](https://www.youtube.com/watch?v=lktNSXNzZGs)
+</div>
 
 ## Words to know
 
