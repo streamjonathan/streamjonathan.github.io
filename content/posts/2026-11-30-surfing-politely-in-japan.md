@@ -83,6 +83,15 @@ Surfing has brought life to places like Miyazaki, and I want to be part of that 
 
 Small and slow is the way I want to travel. Respect the place, and the people who keep it.
 
+## The general areas
+
+I am not naming beaches, so here are the wider areas only — the maps are zoomed right out:
+
+- [Chiba, Japan](https://www.google.com/maps/place/Chiba,+Japan/@35.603836,140.161368,9z/data=!4m6!3m5!1s0x60229ac1c8eec4df:0x689c0bdcac1d91e6!8m2!3d35.6074041!4d140.1065366!16zL20vMGdwNWM4)
+- [Shōnan, Kanagawa, Japan](https://www.google.com/maps/place/Sh%C5%8Dnan,+Kanagawa,+Japan/@35.3785161,139.3289973,9z/data=!4m6!3m5!1s0x601852deeaab1b59:0x44806a400802294f!8m2!3d35.3712428!4d139.3044253!16zL20vMDF2aGh2)
+- [Miyazaki, Japan](https://www.google.com/maps/place/Miyazaki,+Japan/@31.8934586,131.3467347,9z/data=!4m6!3m5!1s0x3538b5f6c768a27b:0xd4ce23b1878ee7d!8m2!3d31.9077285!4d131.4202196!16zL20vMGdwNzA5)
+- [Okinawa, Japan](https://www.google.com/maps/place/Okinawa,+Japan/@25.9657442,127.1328998,7z/data=!3m1!4b1!4m6!3m5!1s0x34f57062eeab5be7:0x35bb617286fdd1ef!8m2!3d26.1201911!4d127.7025012!16zL20vMDVta24)
+
 ## My surf videos
 
 These are my own videos — real surfing, in the Basque Country, not in Japan. My latest one is about surfing after fear, and the other is about suffering, surfing and Jesus.
