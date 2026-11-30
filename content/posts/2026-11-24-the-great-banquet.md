@@ -1,5 +1,5 @@
 ---
-title: "The Great Banquet: The Guests Who Would Not Come"
+title: "The Great Banquet"
 date: 2026-11-24
 slug: the-great-banquet
 draft: false

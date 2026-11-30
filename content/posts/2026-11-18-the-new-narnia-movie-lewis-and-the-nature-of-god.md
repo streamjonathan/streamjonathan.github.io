@@ -1,5 +1,5 @@
 ---
-title: "The New Narnia Movie, Lewis and the nature of God"
+title: "The New Narnia Movie, Lewis and God"
 date: 2026-11-18
 slug: the-new-narnia-movie-lewis-and-the-nature-of-god
 draft: false

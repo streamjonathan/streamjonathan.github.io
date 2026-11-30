@@ -1,5 +1,5 @@
 ---
-title: "The Woman Caught in Adultery: Neither Do I Condemn You"
+title: "The Woman Caught in Adultery"
 date: 2026-11-24
 slug: the-woman-caught-in-adultery
 draft: false

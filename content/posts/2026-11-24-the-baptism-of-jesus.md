@@ -1,5 +1,5 @@
 ---
-title: "The Baptism of Jesus: This Is My Beloved Son"
+title: "The Baptism of Jesus"
 date: 2026-11-24
 slug: the-baptism-of-jesus
 draft: false

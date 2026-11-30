@@ -1,5 +1,5 @@
 ---
-title: "The Man Born Blind: One Thing I Know, I Was Blind and Now I See"
+title: "The Man Born Blind"
 date: 2026-11-24
 slug: the-man-born-blind
 draft: false

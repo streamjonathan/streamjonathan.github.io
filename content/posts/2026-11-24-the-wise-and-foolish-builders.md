@@ -1,5 +1,5 @@
 ---
-title: "The Wise and Foolish Builders: Two Houses, One Storm"
+title: "The Wise and Foolish Builders"
 date: 2026-11-24
 slug: the-wise-and-foolish-builders
 draft: false

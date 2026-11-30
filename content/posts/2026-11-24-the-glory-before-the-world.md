@@ -1,5 +1,5 @@
 ---
-title: "The Glory He Had Before the World Began: A Prayer from Before Time"
+title: "The Glory Before the World"
 date: 2026-11-24
 slug: the-glory-before-the-world
 draft: false

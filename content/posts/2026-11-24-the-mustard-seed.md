@@ -1,5 +1,5 @@
 ---
-title: "The Mustard Seed: The Smallest Seed Grows Tall"
+title: "The Mustard Seed"
 date: 2026-11-24
 slug: the-mustard-seed
 draft: false

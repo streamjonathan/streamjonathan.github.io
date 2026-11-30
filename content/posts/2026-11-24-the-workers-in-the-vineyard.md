@@ -1,5 +1,5 @@
 ---
-title: "The Workers in the Vineyard: The Last Are Paid First"
+title: "The Workers in the Vineyard"
 date: 2026-11-24
 slug: the-workers-in-the-vineyard
 draft: false

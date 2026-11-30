@@ -1,5 +1,5 @@
 ---
-title: "I Am the Light of the World: The Light That Shows the Way"
+title: "I Am the Light of the World"
 date: 2026-11-24
 slug: light-of-the-world
 draft: false

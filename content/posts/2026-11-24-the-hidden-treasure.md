@@ -1,5 +1,5 @@
 ---
-title: "The Hidden Treasure: He Sold Everything He Had"
+title: "The Hidden Treasure"
 date: 2026-11-24
 slug: the-hidden-treasure
 draft: false

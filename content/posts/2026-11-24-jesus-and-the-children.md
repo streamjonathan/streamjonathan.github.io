@@ -1,5 +1,5 @@
 ---
-title: "Jesus and the Children: Let Them Come to Me"
+title: "Jesus and the Children"
 date: 2026-11-24
 slug: jesus-and-the-children
 draft: false

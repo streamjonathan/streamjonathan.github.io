@@ -1,5 +1,5 @@
 ---
-title: "The Good Samaritan: The Neighbour You Didn't Expect"
+title: "The Good Samaritan"
 date: 2026-11-24
 slug: the-good-samaritan
 draft: false

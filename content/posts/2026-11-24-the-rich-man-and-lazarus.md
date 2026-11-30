@@ -1,5 +1,5 @@
 ---
-title: "The Rich Man and Lazarus: The Man at the Gate"
+title: "The Rich Man and Lazarus"
 date: 2026-11-24
 slug: the-rich-man-and-lazarus
 draft: false

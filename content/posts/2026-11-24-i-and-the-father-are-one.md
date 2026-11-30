@@ -1,5 +1,5 @@
 ---
-title: "I and the Father Are One: The Claim That Started a Storm"
+title: "I and the Father Are One"
 date: 2026-11-24
 slug: i-and-the-father-are-one
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "The Beatitudes: Blessed Are the Poor in Spirit"
+title: "The Beatitudes"
 date: 2026-11-24
 slug: the-beatitudes
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "The Word Became Flesh: God Came to Live Among Us"
+title: "The Word Became Flesh"
 date: 2026-11-24
 slug: the-word-became-flesh
 draft: false

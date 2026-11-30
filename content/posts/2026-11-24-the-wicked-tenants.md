@@ -1,5 +1,5 @@
 ---
-title: "The Wicked Tenants: The Stone the Builders Rejected"
+title: "The Wicked Tenants"
 date: 2026-11-24
 slug: the-wicked-tenants
 draft: false

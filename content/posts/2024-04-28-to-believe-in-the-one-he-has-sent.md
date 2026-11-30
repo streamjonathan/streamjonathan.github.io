@@ -1,5 +1,5 @@
 ---
-title: "“To believe in the One He has sent.” Jesus and belief."
+title: "To Believe in the One He Has Sent"
 date: 2024-04-28
 slug: to-believe-in-the-one-he-has-sent
 draft: false

@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#121212">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"){document.documentElement.setAttribute("data-theme","light");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#faf9f6");}}catch(e){}</script>
 <title>{% if title and title != site.title %}{{ title }} — {% endif %}{{ site.title }}</title>
-{% set pageDescription = site.description %}
-{% if page.url != "/" %}{% set pageDescription = content | excerpt %}{% endif %}
+{% set pageDescription = description or site.description %}
+{% if page.url != "/" and not description %}{% set pageDescription = content | excerpt %}{% endif %}
 <meta name="description" content="{{ pageDescription }}">
 <meta name="author" content="{{ site.author }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -22,8 +22,8 @@
 {# A post can set shareImage in front matter to use its own photo; otherwise the wave photo. #}
 {% set pageShareImage = shareImage or "/images/share.jpg" %}
 <meta property="og:image" content="{{ site.url }}{{ pageShareImage }}">
-{% if not shareImage %}<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">{% endif %}
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{% if title and title != site.title %}{{ title }} — {% endif %}{{ site.title }}">
 <meta name="twitter:description" content="{{ pageDescription }}">

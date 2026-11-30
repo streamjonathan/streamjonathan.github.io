@@ -1,5 +1,5 @@
 ---
-title: "Bartimaeus: Son of David, Have Mercy on Me"
+title: "Bartimaeus"
 date: 2026-11-24
 slug: bartimaeus
 draft: false

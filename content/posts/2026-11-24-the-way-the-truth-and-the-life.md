@@ -1,5 +1,5 @@
 ---
-title: "I Am the Way, the Truth, and the Life: No Other Road"
+title: "I Am the Way, the Truth, and the Life"
 date: 2026-11-24
 slug: the-way-the-truth-and-the-life
 draft: false

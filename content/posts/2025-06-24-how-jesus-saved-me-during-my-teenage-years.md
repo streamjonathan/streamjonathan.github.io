@@ -1,5 +1,5 @@
 ---
-title: "How Jesus Saved Me During My Teenage Years / Ai Reality Check"
+title: "How Jesus Saved Me in My Teenage Years"
 date: 2025-06-24
 slug: how-jesus-saved-me-during-my-teenage-years
 draft: false

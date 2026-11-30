@@ -1,5 +1,5 @@
 ---
-title: "The Woman with the Bleeding: Your Faith Has Made You Well"
+title: "The Woman with the Bleeding"
 date: 2026-11-24
 slug: the-woman-with-the-bleeding
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "The Wheat and the Tares: Let Them Grow Together"
+title: "The Wheat and the Tares"
 date: 2026-11-24
 slug: the-wheat-and-the-tares
 draft: false

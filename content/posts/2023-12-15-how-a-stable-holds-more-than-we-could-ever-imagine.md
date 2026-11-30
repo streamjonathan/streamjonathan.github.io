@@ -1,5 +1,5 @@
 ---
-title: "How A Stable Holds More Than We Could Ever Imagine. Lewis and The Last Battle."
+title: "How a Stable Holds More Than We Imagine"
 date: 2023-12-15
 slug: how-a-stable-holds-more-than-we-could-ever-imagine
 draft: false

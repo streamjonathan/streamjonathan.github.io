@@ -1,5 +1,5 @@
 ---
-title: "Be Aware of How We Argue or Interact in Debates and Discussions as Followers of Jesus"
+title: "How We Argue as Followers of Jesus"
 date: 2025-12-26
 slug: be-aware-of-how-we-argue
 draft: false

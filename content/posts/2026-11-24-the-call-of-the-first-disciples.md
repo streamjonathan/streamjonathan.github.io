@@ -1,5 +1,5 @@
 ---
-title: "The Call of the First Disciples: Follow Me"
+title: "The Call of the First Disciples"
 date: 2026-11-24
 slug: the-call-of-the-first-disciples
 draft: false

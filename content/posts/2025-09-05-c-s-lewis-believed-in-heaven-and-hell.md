@@ -1,5 +1,5 @@
 ---
-title: "C S Lewis believed in Heaven & Hell. He condensed much Christian Theology into The Great Divorce"
+title: "C.S. Lewis, Heaven and Hell"
 date: 2025-09-05
 slug: c-s-lewis-believed-in-heaven-and-hell
 draft: false
