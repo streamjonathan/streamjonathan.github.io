@@ -1,54 +1,46 @@
 ---
 title: "Learning Basque"
 slug: basque-learning
-description: "Learning Basque by immersion — listening, repeating slowly, and living in the language. My notebook for Basque poetry, starting with two famous haikus."
+description: "Learning Basque by immersion — listening, repeating slowly, and living in the language. My notebook for Basque poetry, starting with Gabriel Aresti's 'Nire aitaren etxea'."
 ---
 
 I am learning Basque by immersion. (I'm learning [Japanese](/japanese-learning/) this way too.) Not from a textbook first, but by listening, repeating slowly, and living in the language a little every day.
 
-This page is my notebook for what I am learning. It starts with two short poems.
+This page is my notebook for what I am learning. It starts with one real Basque poem.
 
 ## Basque poetry
 
-Two short poems I keep coming back to. They are famous haikus — seventeen sounds, one small moment each. I am learning them slowly, the same way: listen, repeat, and let them settle.
+A real Basque poem now — not a haiku. Gabriel Aresti's "Nire aitaren etxea" — "My Father's House" — written in 1963. It is about home, and the word for home — *etxea* — is the word I keep coming back to. Aresti wrote it in 1963, when Basque was censored under Franco, and it became the best-known Basque poem of its time. *Etxea* — home — is also the name of the relaxing music I made.
 
-### Basho — the old pond
-
-Matsuo Basho wrote the most famous haiku in Japanese. An old pond, a frog, and the sound of water.
-
-| English | Basque |
+| Basque | English |
 | --- | --- |
-| An old silent pond — a frog jumps into the pond — splash! Silence again. | Putzu zahar bat — igel bat putzura jauzi egin da — uraren hotsa! Isiltasuna berriro. |
+| Nire aitaren etxea defendituko dut. Otsoen kontra, sikatearen kontra, lukurreriaren kontra, justiziaren kontra, defenditu eginen dut nire aitaren etxea. | I shall defend the house of my father. Against wolves, against drought, against usury, against the Justice, I shall defend the house of my father. |
+| Galduko ditut aziendak, soloak, pinudiak; galduko ditut korrituak, errentak, interesak, baina nire aitaren etxea defendituko dut. | I shall lose cattle, orchards, and pinewoods; I shall lose interests, income, and dividends, but I shall defend the house of my father. |
+| Harmak kenduko dizkidate, eta eskuarekin defendituko dut nire aitaren etxea; eskuak ebakiko dizkidate, eta besoarekin defendituko dut nire aitaren etxea; | They will take away my weapons and with my hands I shall defend the house of my father; they will cut off my hands and with my arms I shall defend the house of my father; |
+| besorik gabe, sorbaldik gabe, bularrik gabe utziko naute, eta arimarekin defendituko dut nire aitaren etxea. | They will leave me without arms, without shoulders, and without breasts, and with my soul I shall defend the house of my father. |
+| Ni hilen naiz, nire arima galduko da, nire askazia galduko da, baina nire aitaren etxeak iraunen du zutik. | I shall die, my soul will be lost, my descendence will be lost, but the house of my father will remain standing. |
 
-### Issa — the snail
-
-Kobayashi Issa wrote about a snail climbing Mount Fuji. Slowly, slowly — that is the whole lesson.
-
-| English | Basque |
-| --- | --- |
-| O snail — climb Mount Fuji — but slowly, slowly. | Barraskiloa — igo Fuji mendira — baina poliki, poliki. |
+Gabriel Aresti, 1963, from *Harri eta Herri* (1964). English translation by Toni Strubell, via [Euskal Poesiaren Ataria](https://www.basquepoetry.eus/?i=poemak-en&b=1427) (the Basque original: [Nire aitaren etxea](https://www.basquepoetry.eus/?i=poemak&b=262)).
 
 ## Listen and repeat
 
-Real Basque speakers, saying the words from the poems. Press play, listen, repeat slowly. Each clip loops, so you can hear a word again and again.
+A real Basque speaker, saying the words from the poem. Press play, listen, repeat slowly. Each clip loops, so you can hear a word again and again. The line to learn first is the one that comes back all through the poem: *defendituko dut nire aitaren etxea* — I shall defend the house of my father.
 
-- **zahar** — old — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-zahar.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-zahar.wav)
-- **zahar**, another voice — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/c/c9/LL-Q8752_%28eus%29-Aioramu-zahar.wav"></audio> — said by [Aioramu](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Aioramu-zahar.wav)
-- **igel** — frog — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-igel.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-igel.wav)
-- **igo** — climb — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/2/2e/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-igo.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-igo.wav)
-- **mendira** — to the mountain — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/e/e9/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-mendira.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-mendira.wav)
-- **hotsa** — sound — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-hotsa.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-hotsa.wav)
-- **ura** — water — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/7/72/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-ura.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-ura.wav)
-- **barraskilo** — snail — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/3/38/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-barraskilo.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-barraskilo.wav) (the poem says *barraskiloa* — the same word, with *a* at the end)
+- **etxea** — house, home — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/a/ac/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-etxea.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-etxea.wav)
+- **aita** — father — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/b/b2/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-aita.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-aita.wav)
+- **otso** — wolf — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/e/e2/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-otso.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-otso.wav)
+- **kontra** — against — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/5/5c/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-kontra.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-kontra.wav)
+- **justizia** — justice — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/a/a1/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-justizia.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-justizia.wav)
+- **galduko** — will lose — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/e/e7/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-galduko.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-galduko.wav)
+- **arma** — weapon (the poem says *harmak* — weapons) — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/c/cb/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-arma.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-arma.wav)
+- **esku** — hand — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-esku.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-esku.wav)
+- **beso** — arm — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/9/9a/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-beso.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-beso.wav)
+- **arima** — soul — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/6/6f/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-arima.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-arima.wav)
+- **zutik** — standing, on one's feet — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-zutik.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-zutik.wav)
 
-A whole sentence, in two voices — "Zahar eta gazte, denak nahaste" ("Old and young, all mixed up"):
+A few words have no recording yet — defendituko (will defend), nire (my), iraunen (will remain), hilen (I shall die). I'll add them when I find them.
 
-- <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/4/4d/LL-Q8752_%28eus%29-Erika_Santamaria_Alvarez-Zahar_eta_gazte%2C_denak_nahaste.wav"></audio> — said by [Erika Santamaria Alvarez](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Erika_Santamaria_Alvarez-Zahar_eta_gazte,_denak_nahaste.wav)
-- <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/LL-Q8752_%28eus%29-Salaverriaedurne-Zahar_eta_gazte%2C_denak_nahaste.wav"></audio> — said by [Salaverriaedurne](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Salaverriaedurne-Zahar_eta_gazte,_denak_nahaste.wav)
-
-A few words have no recording yet — putzu, isiltasuna, poliki. I'll add them when I find them.
-
-The word clips are recordings by real speakers on [Lingua Libre](https://lingualibre.org/), shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (the two sentence clips are CC0). Thank you to Xabier Cañas, Aioramu, Erika Santamaria Alvarez and Salaverriaedurne for lending their voices.
+The word clips are recordings by Xabier Cañas on [Lingua Libre](https://lingualibre.org/), shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Thank you to Xabier Cañas for lending his voice.
 
 **Longer listening**
 
@@ -56,6 +48,6 @@ EITB has a new show for learning Basque — Hitzerraz. Short everyday conversati
 
 ## Listening practice
 
-The clips above are the practice — press play, listen, repeat slowly, and let each word loop until it settles. For now, the poems above are the lesson — read them slowly, say them out loud, and repeat each one a few times.
+The clips above are the practice — press play, listen, repeat slowly, and let each word loop until it settles. For now, the poem above is the lesson — read it slowly, say it out loud, and repeat it a few times.
 
 More lessons and poems will be added here as I keep learning.
