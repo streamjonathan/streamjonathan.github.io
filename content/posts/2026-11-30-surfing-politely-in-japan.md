@@ -48,6 +48,14 @@ The Nippon Surfing Association (日本サーフィン連盟, NSA) sets out the b
 - Check your gear, especially your leash. A leash can break.
 - Beginners should not surf alone. Go in with an experienced surfer when you can.
 
+<img src="/images/nsa-junior-open-28-aerial.gif" alt="Yuma Nagasawa landing an aerial at the 28th Junior Open Surfing Championship" loading="lazy">
+
+*Clip: Nippon Surfing Association — Day 1 Highlights, 28th Junior Open Surfing Championship (2020). Source: [NSAsurf on YouTube](https://www.youtube.com/watch?v=KeZId9Jw-bo).*
+
+<img src="/images/nsa-all-japan-56-ride.gif" alt="A surfer riding along a wave at the 56th All Japan Surfing Championship 2022" loading="lazy">
+
+*Clip: Nippon Surfing Association — Day 7 Highlights, 56th All Japan Surfing Championship 2022. Source: [NSAsurf on YouTube](https://www.youtube.com/watch?v=4lXVPT6tGyE).*
+
 ## Polite in the water
 
 In Japan, respect and order matter more than anywhere else I know.
@@ -59,6 +67,14 @@ In Japan, respect and order matter more than anywhere else I know.
 - **Keep it quiet.** No loud behaviour. Aggression or loudness stands out, and not in a good way.
 
 Localism in Japan is generally milder than in Hawaii, California or Australia. Most breaks welcome visitors who are respectful — especially if you try a little Japanese. But some places are more protected: in Chiba, some places have the strongest local feeling, so surf there respectfully and wait your turn. Rural breaks in Miyazaki are very welcoming.
+
+<img src="/images/nsa-all-japan-56-turn.gif" alt="A surfer turning on a wave at the 56th All Japan Surfing Championship 2022" loading="lazy">
+
+*Clip: Nippon Surfing Association — Day 7 Highlights, 56th All Japan Surfing Championship 2022. Source: [NSAsurf on YouTube](https://www.youtube.com/watch?v=4lXVPT6tGyE).*
+
+<img src="/images/nsa-junior-open-31-ride.gif" alt="A junior surfer riding at the 31st Junior Open Surfing Championship 2023" loading="lazy">
+
+*Clip: Nippon Surfing Association — Day 2 Highlights, 31st Junior Open Surfing Championship 2023. Source: [NSAsurf on YouTube](https://www.youtube.com/watch?v=q1rFlmE88Ig).*
 
 ## Japan's own rules
 
@@ -86,6 +102,25 @@ Small and slow is the way I want to travel. Respect the place, and the people wh
 ## The general areas
 
 I am not naming beaches, so here are the wider areas only — the maps are zoomed right out:
+
+<div class="img-row">
+<figure>
+<img src="/images/surf-map-chiba.png" alt="Map of the Chiba area, Japan" loading="lazy">
+<figcaption><a href="https://www.google.com/maps/place/Chiba,+Japan/@35.603836,140.161368,9z/data=!4m6!3m5!1s0x60229ac1c8eec4df:0x689c0bdcac1d91e6!8m2!3d35.6074041!4d140.1065366!16zL20vMGdwNWM4">Chiba, Japan</a></figcaption>
+</figure>
+<figure>
+<img src="/images/surf-map-shonan.png" alt="Map of the Shōnan area, Kanagawa, Japan" loading="lazy">
+<figcaption><a href="https://www.google.com/maps/place/Sh%C5%8Dnan,+Kanagawa,+Japan/@35.3785161,139.3289973,9z/data=!4m6!3m5!1s0x601852deeaab1b59:0x44806a400802294f!8m2!3d35.3712428!4d139.3044253!16zL20vMDF2aGh2">Shōnan, Kanagawa, Japan</a></figcaption>
+</figure>
+<figure>
+<img src="/images/surf-map-miyazaki.png" alt="Map of the Miyazaki area, Japan" loading="lazy">
+<figcaption><a href="https://www.google.com/maps/place/Miyazaki,+Japan/@31.8934586,131.3467347,9z/data=!4m6!3m5!1s0x3538b5f6c768a27b:0xd4ce23b1878ee7d!8m2!3d31.9077285!4d131.4202196!16zL20vMGdwNzA5">Miyazaki, Japan</a></figcaption>
+</figure>
+<figure>
+<img src="/images/surf-map-okinawa.png" alt="Map of the Okinawa area, Japan" loading="lazy">
+<figcaption><a href="https://www.google.com/maps/place/Okinawa,+Japan/@25.9657442,127.1328998,7z/data=!3m1!4b1!4m6!3m5!1s0x34f57062eeab5be7:0x35bb617286fdd1ef!8m2!3d26.1201911!4d127.7025012!16zL20vMDVta24">Okinawa, Japan</a></figcaption>
+</figure>
+</div>
 
 - [Chiba, Japan](https://www.google.com/maps/place/Chiba,+Japan/@35.603836,140.161368,9z/data=!4m6!3m5!1s0x60229ac1c8eec4df:0x689c0bdcac1d91e6!8m2!3d35.6074041!4d140.1065366!16zL20vMGdwNWM4)
 - [Shōnan, Kanagawa, Japan](https://www.google.com/maps/place/Sh%C5%8Dnan,+Kanagawa,+Japan/@35.3785161,139.3289973,9z/data=!4m6!3m5!1s0x601852deeaab1b59:0x44806a400802294f!8m2!3d35.3712428!4d139.3044253!16zL20vMDF2aGh2)
