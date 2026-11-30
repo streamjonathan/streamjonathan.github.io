@@ -28,8 +28,34 @@ Kobayashi Issa wrote about a snail climbing Mount Fuji. Slowly, slowly — that 
 | --- | --- |
 | O snail — climb Mount Fuji — but slowly, slowly. | Barraskiloa — igo Fuji mendira — baina poliki, poliki. |
 
+## Listen and repeat
+
+Real Basque speakers, saying the words from the poems. Press play, listen, repeat slowly. Each clip loops, so you can hear a word again and again.
+
+- **zahar** — old — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/a/ae/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-zahar.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-zahar.wav)
+- **zahar**, another voice — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/c/c9/LL-Q8752_%28eus%29-Aioramu-zahar.wav"></audio> — said by [Aioramu](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Aioramu-zahar.wav)
+- **igel** — frog — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/4/4c/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-igel.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-igel.wav)
+- **igo** — climb — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/2/2e/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-igo.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-igo.wav)
+- **mendira** — to the mountain — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/e/e9/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-mendira.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-mendira.wav)
+- **hotsa** — sound — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-hotsa.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-hotsa.wav)
+- **ura** — water — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/7/72/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-ura.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-ura.wav)
+- **barraskilo** — snail — <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/3/38/LL-Q8752_%28eus%29-Xabier_Ca%C3%B1as-barraskilo.wav"></audio> — said by [Xabier Cañas](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Xabier_Ca%C3%B1as-barraskilo.wav) (the poem says *barraskiloa* — the same word, with *a* at the end)
+
+A whole sentence, in two voices — "Zahar eta gazte, denak nahaste" ("Old and young, all mixed up"):
+
+- <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/4/4d/LL-Q8752_%28eus%29-Erika_Santamaria_Alvarez-Zahar_eta_gazte%2C_denak_nahaste.wav"></audio> — said by [Erika Santamaria Alvarez](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Erika_Santamaria_Alvarez-Zahar_eta_gazte,_denak_nahaste.wav)
+- <audio controls loop preload="none" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/LL-Q8752_%28eus%29-Salaverriaedurne-Zahar_eta_gazte%2C_denak_nahaste.wav"></audio> — said by [Salaverriaedurne](https://commons.wikimedia.org/wiki/File:LL-Q8752_(eus)-Salaverriaedurne-Zahar_eta_gazte,_denak_nahaste.wav)
+
+A few words have no recording yet — putzu, isiltasuna, poliki. I'll add them when I find them.
+
+The word clips are recordings by real speakers on [Lingua Libre](https://lingualibre.org/), shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (the two sentence clips are CC0). Thank you to Xabier Cañas, Aioramu, Erika Santamaria Alvarez and Salaverriaedurne for lending their voices.
+
+**Longer listening**
+
+EITB has a new show for learning Basque — Hitzerraz. Short everyday conversations, 6–8 minutes each, for learners. Listen here: [Hitzerraz on GUAU (audio)](https://guau.eus/s/hitzerraz) · [videopodcast](https://guau.eus/s/hitzerraz-bideopodcasta) · [YouTube playlist](https://www.youtube.com/playlist?list=PLfPeJEOaMaBU). EITB's audio stays on EITB — I link to it, I don't copy it.
+
 ## Listening practice
 
-Audio for listening practice will be added here later. For now, the poems above are the lesson — read them slowly, say them out loud, and repeat each one a few times.
+The clips above are the practice — press play, listen, repeat slowly, and let each word loop until it settles. For now, the poems above are the lesson — read them slowly, say them out loud, and repeat each one a few times.
 
 More lessons and poems will be added here as I keep learning.
