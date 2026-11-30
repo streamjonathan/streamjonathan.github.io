@@ -7,7 +7,7 @@ description: "Surf etiquette in Japan — the rules that work everywhere, what t
 shareImage: /images/share.jpg
 ---
 
-<video controls loop muted playsinline preload="none" poster="/images/share.jpg" width="1232" height="640">
+<video controls autoplay loop muted playsinline preload="auto" poster="/images/share.jpg" width="1232" height="640">
 <source src="/videos/wave-animated.mp4" type="video/mp4">
 </video>
 
@@ -82,6 +82,7 @@ Small and slow is the way I want to travel. Respect the place, and the people wh
 ## Words to know
 
 | Japanese | Romaji | English |
+| --- | --- | --- |
 | すみません | Sumimasen | Excuse me / I'm sorry |
 | ありがとうございます | Arigatō gozaimasu | Thank you very much |
 | がんばって | Ganbatte | Good luck / do your best |
