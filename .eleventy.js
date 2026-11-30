@@ -88,6 +88,9 @@ module.exports = function (eleventyConfig) {
   // recovered images, and the GitHub Pages CNAME.
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("js");
+  // Local video files (e.g. the animated wave in the surf etiquette post):
+  // copied verbatim to _site/videos, served at /videos/<name>.mp4.
+  eleventyConfig.addPassthroughCopy("videos");
   // No passthrough for content/images: the 47 recovered originals
   // (~121 MB) are not referenced by any published page. The image
   // transform writes WebP/AVIF derivatives into _site/images itself,

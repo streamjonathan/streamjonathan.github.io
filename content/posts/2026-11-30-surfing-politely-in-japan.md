@@ -7,7 +7,9 @@ description: "Surf etiquette in Japan — the rules that work everywhere, what t
 shareImage: /images/share.jpg
 ---
 
-<img src="/images/share.jpg" alt="A green wave curling" loading="lazy">
+<video controls loop muted playsinline preload="none" poster="/images/share.jpg" width="1232" height="640">
+<source src="/videos/wave-animated.mp4" type="video/mp4">
+</video>
 
 I have been to Japan twice, and I am still learning how to surf there well. I am not an expert on Japan. I am learning Japanese by listening (I'm learning [Basque](/basque-learning/) this way too), and I am learning the manners of the water the same way — by watching, listening, and asking.
 
