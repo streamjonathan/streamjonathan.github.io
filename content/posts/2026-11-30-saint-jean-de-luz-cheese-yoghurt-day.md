@@ -1,6 +1,7 @@
 ---
 title: "A Day in Saint-Jean-de-Luz (Donibane Lohizune) — Cheese, Yoghurt and the Sea"
 date: 2026-11-30
+slug: saint-jean-de-luz-cheese-yoghurt-day
 description: "A day in Donibane Lohizune — Ossau-Iraty cheese, Basque mamia curd, and the places to see along the way."
 draft: false
 ---
