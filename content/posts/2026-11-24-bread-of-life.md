@@ -1,5 +1,5 @@
 ---
-title: "I Am the Bread of Life: The Hunger That Bread Cannot Fill"
+title: "I Am the Bread of Life"
 date: 2026-11-24
 slug: bread-of-life
 draft: false

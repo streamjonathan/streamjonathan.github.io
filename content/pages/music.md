@@ -1,6 +1,7 @@
 ---
 title: "Music"
 slug: music
+description: "Songs about Jesus, and the musicians who sing them — playlists, articles and the music I keep coming back to."
 shareImage: /images/friedrich-wanderer-sea-of-fog.jpg
 ---
 

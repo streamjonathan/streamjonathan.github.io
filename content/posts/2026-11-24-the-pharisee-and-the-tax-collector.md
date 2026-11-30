@@ -1,5 +1,5 @@
 ---
-title: "The Pharisee and the Tax Collector: Two Men Went Up to Pray"
+title: "The Pharisee and the Tax Collector"
 date: 2026-11-24
 slug: the-pharisee-and-the-tax-collector
 draft: false

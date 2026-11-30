@@ -1,5 +1,5 @@
 ---
-title: "The Sheep and the Goats: When Did We See You?"
+title: "The Sheep and the Goats"
 date: 2026-11-24
 slug: the-sheep-and-the-goats
 draft: false

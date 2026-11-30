@@ -1,5 +1,5 @@
 ---
-title: "The Canaanite Woman: Even the Dogs Eat the Crumbs"
+title: "The Canaanite Woman"
 date: 2026-11-24
 slug: the-canaanite-woman
 draft: false

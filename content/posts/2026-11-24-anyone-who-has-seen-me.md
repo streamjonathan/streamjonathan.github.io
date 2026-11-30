@@ -1,5 +1,5 @@
 ---
-title: "Anyone Who Has Seen Me Has Seen the Father: Look at Jesus"
+title: "Anyone Who Has Seen Me"
 date: 2026-11-24
 slug: anyone-who-has-seen-me
 draft: false

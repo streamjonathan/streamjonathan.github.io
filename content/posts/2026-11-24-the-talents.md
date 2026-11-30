@@ -1,5 +1,5 @@
 ---
-title: "The Talents: What Will You Do with What You Were Given?"
+title: "The Talents"
 date: 2026-11-24
 slug: the-talents
 draft: false

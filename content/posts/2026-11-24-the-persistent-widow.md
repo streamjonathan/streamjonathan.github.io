@@ -1,5 +1,5 @@
 ---
-title: "The Persistent Widow: She Would Not Stop Asking"
+title: "The Persistent Widow"
 date: 2026-11-24
 slug: the-persistent-widow
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "Paul, 90s, Modern Music, Poetry and Philosophy To Share Jesus"
+title: "Paul and 90s Music to Share Jesus"
 date: 2026-10-30
 slug: paul-90s-modern-music-poetry-and-philosophy-to-share-jesus
 draft: false

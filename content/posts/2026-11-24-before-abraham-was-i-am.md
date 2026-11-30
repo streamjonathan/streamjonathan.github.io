@@ -1,5 +1,5 @@
 ---
-title: "Before Abraham Was, I Am: Why Jesus Left No Room for 'Just a Good Teacher'"
+title: "Before Abraham Was, I Am"
 date: 2026-11-24
 slug: before-abraham-was-i-am
 draft: false

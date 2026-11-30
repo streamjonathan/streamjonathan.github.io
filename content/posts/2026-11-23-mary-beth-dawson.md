@@ -1,5 +1,5 @@
 ---
-title: "Mary Beth Dawson and the Lullaby That Says You Are Mine"
+title: "Mary Beth Dawson — Adoration Lullaby"
 date: 2026-11-23
 slug: mary-beth-dawson
 draft: false

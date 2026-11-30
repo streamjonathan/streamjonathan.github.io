@@ -1,5 +1,5 @@
 ---
-title: "Grace Graber and the Song That Said You're Not Alone"
+title: "Grace Graber — You're Not Alone"
 date: 2026-11-23
 slug: grace-graber
 draft: false

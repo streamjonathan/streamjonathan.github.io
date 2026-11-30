@@ -1,5 +1,5 @@
 ---
-title: "The Centurion's Servant: Just Say the Word"
+title: "The Centurion's Servant"
 date: 2026-11-24
 slug: the-centurions-servant
 draft: false

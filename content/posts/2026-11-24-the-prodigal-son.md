@@ -1,5 +1,5 @@
 ---
-title: "The Prodigal Son: The Father Who Ran to Meet Him"
+title: "The Prodigal Son"
 date: 2026-11-24
 slug: the-prodigal-son
 draft: false

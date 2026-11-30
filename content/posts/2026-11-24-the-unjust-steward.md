@@ -1,5 +1,5 @@
 ---
-title: "The Unjust Steward: A Strange Story About Money"
+title: "The Unjust Steward"
 date: 2026-11-24
 slug: the-unjust-steward
 draft: false

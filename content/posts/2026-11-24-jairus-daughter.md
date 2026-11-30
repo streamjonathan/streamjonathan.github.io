@@ -1,5 +1,5 @@
 ---
-title: "Jairus' Daughter: Do Not Fear, Only Believe"
+title: "Jairus' Daughter"
 date: 2026-11-24
 slug: jairus-daughter
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "The Advocate: Another Helper Who Will Be with You"
+title: "The Advocate"
 date: 2026-11-24
 slug: the-advocate
 draft: false

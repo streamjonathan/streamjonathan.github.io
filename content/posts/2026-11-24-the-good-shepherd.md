@@ -1,5 +1,5 @@
 ---
-title: "I Am the Good Shepherd: He Knows His Sheep by Name"
+title: "I Am the Good Shepherd"
 date: 2026-11-24
 slug: the-good-shepherd
 draft: false

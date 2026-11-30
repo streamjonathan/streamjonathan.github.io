@@ -1,5 +1,5 @@
 ---
-title: "The Unforgiving Servant: Forgiven Much, Forgiving Little"
+title: "The Unforgiving Servant"
 date: 2026-11-24
 slug: the-unforgiving-servant
 draft: false

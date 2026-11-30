@@ -1,5 +1,5 @@
 ---
-title: "The Temptation in the Wilderness: Man Shall Not Live by Bread Alone"
+title: "The Temptation in the Wilderness"
 date: 2026-11-24
 slug: the-temptation-in-the-wilderness
 draft: false

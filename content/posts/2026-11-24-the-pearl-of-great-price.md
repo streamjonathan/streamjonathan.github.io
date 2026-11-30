@@ -1,5 +1,5 @@
 ---
-title: "The Pearl of Great Price: One Pearl Worth Everything"
+title: "The Pearl of Great Price"
 date: 2026-11-24
 slug: the-pearl-of-great-price
 draft: false

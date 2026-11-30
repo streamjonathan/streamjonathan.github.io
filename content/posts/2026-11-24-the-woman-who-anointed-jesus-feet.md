@@ -1,5 +1,5 @@
 ---
-title: "The Woman Who Anointed Jesus' Feet: Her Many Sins Are Forgiven"
+title: "The Woman Who Anointed Jesus' Feet"
 date: 2026-11-24
 slug: the-woman-who-anointed-jesus-feet
 draft: false

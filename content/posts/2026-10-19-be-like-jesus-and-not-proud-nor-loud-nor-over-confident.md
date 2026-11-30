@@ -1,5 +1,5 @@
 ---
-title: "Be Like Jesus and Not Proud, Nor Loud Nor Over Confident"
+title: "Be Like Jesus, Not Proud or Loud"
 date: 2026-10-19
 slug: be-like-jesus-and-not-proud-nor-loud-nor-over-confident
 draft: false

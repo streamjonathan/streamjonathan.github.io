@@ -1,5 +1,5 @@
 ---
-title: "The Paralysed Man Through the Roof: They Lowered Him Down"
+title: "The Paralysed Man Through the Roof"
 date: 2026-11-24
 slug: the-paralysed-man-through-the-roof
 draft: false

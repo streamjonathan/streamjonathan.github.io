@@ -1,5 +1,5 @@
 ---
-title: "The Ten Virgins: Five Were Ready, Five Were Not"
+title: "The Ten Virgins"
 date: 2026-11-24
 slug: the-ten-virgins
 draft: false

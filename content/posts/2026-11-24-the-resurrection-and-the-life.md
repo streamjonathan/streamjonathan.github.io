@@ -1,5 +1,5 @@
 ---
-title: "I Am the Resurrection and the Life: Said at a Grave"
+title: "I Am the Resurrection and the Life"
 date: 2026-11-24
 slug: the-resurrection-and-the-life
 draft: false

@@ -1,5 +1,5 @@
 ---
-title: "The Widow's Son at Nain: Young Man, I Say to You, Arise"
+title: "The Widow's Son at Nain"
 date: 2026-11-24
 slug: the-widows-son-at-nain
 draft: false
