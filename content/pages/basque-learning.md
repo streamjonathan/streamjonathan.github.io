@@ -1,6 +1,7 @@
 ---
 title: "Learning Basque"
 slug: basque-learning
+shareImage: /images/surf-invite-poster.jpg
 description: "Learning Basque by immersion — listening, repeating slowly, and living in the language. My notebook for Basque poetry, starting with Gabriel Aresti's 'Nire aitaren etxea'."
 ---
 

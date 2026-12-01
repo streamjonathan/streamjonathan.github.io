@@ -1,6 +1,7 @@
 ---
 title: "Learning Japanese"
 slug: japanese-learning
+shareImage: /images/surf-invite-poster.jpg
 description: "Learning Japanese by immersion — listening, repeating slowly, and living in the language. My notebook for the 'I am' phrases and two famous haikus."
 ---
 
