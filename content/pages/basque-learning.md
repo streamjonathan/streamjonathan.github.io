@@ -1,6 +1,7 @@
 ---
 title: "Learning Basque"
 slug: basque-learning
+shareImage: /images/surf-invite-poster.jpg
 description: "Learning Basque by immersion — listening, repeating slowly, and living in the language. My notebook for Basque poetry, starting with Gabriel Aresti's 'Nire aitaren etxea'."
 ---
 
@@ -51,3 +52,21 @@ EITB has a new show for learning Basque — Hitzerraz. Short everyday conversati
 The clips above are the practice — press play, listen, repeat slowly, and let each word loop until it settles. For now, the poem above is the lesson — read it slowly, say it out loud, and repeat it a few times.
 
 More lessons and poems will be added here as I keep learning.
+
+## Practising together
+
+<div class="video-narrow">
+
+<video controls playsinline preload="metadata" poster="/images/surf-invite-poster.jpg" width="720" height="1280">
+<source src="/videos/surf-invite-final.mp4" type="video/mp4">
+</video>
+
+</div>
+
+こんにちは、ジョナサンです。英語を一緒に練習しませんか。日本について教えてください。バスク語も勉強しています。
+
+Kaixo, Jonathan naiz. Ingelesa zurekin praktikatu nahi dut. Euskara ikasten lagunduko didazu?
+
+Hello, I'm Jonathan. Shall we practise English together? I'm learning Basque too.
+
+I wrote about this invitation here: [Shall we practise English together](/2026/12/01/shall-we-practise-english-together/).
