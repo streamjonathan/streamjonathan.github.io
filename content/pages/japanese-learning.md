@@ -106,6 +106,24 @@ More phrases will be added here as I keep learning.
 
 I also wrote about [surfing politely in Japan](/2026/11/30/surfing-politely-in-japan/) — the manners of the water, and what I am learning about surfing there.
 
+## Practising together
+
+<div class="video-narrow">
+
+<video controls playsinline preload="metadata" poster="/images/surf-invite-poster.jpg" width="720" height="1280">
+<source src="/videos/surf-invite-final.mp4" type="video/mp4">
+</video>
+
+</div>
+
+こんにちは、ジョナサンです。英語を一緒に練習しませんか。日本について教えてください。バスク語も勉強しています。
+
+Kaixo, Jonathan naiz. Ingelesa zurekin praktikatu nahi dut. Euskara ikasten lagunduko didazu?
+
+Hello, I'm Jonathan. Shall we practise English together? I'm learning Basque too.
+
+I wrote about this invitation here: [Shall we practise English together](/2026/12/01/shall-we-practise-english-together/).
+
 ## Connect with me
 
 I would love to hear from you. You can find me here:
