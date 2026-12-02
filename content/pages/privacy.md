@@ -4,7 +4,7 @@ slug: privacy
 original_url: https://jonathanmccallum.com/privacy/
 ---
 
-This site is run by Jonathan McCallum, who lives in the Basque Country. It is a small personal site: writing, and a chat that answers from that writing. There are no accounts to create here, no tracking, no advertising, and nothing for sale. It follows European privacy law (GDPR) for all visitors, wherever they are in the world.
+This site is run by Jonathan McCallum, who lives in the Basque Country. It is a small personal site: writing, and a chat that answers from that writing. There are no accounts to create here, no advertising, and nothing for sale. Anonymous visit counts are described below, under Analytics. It follows European privacy law (GDPR) for all visitors, wherever they are in the world.
 
 If you need to ask about anything on this page, or about your personal data, write to Jonathan at <a href="#" data-contact-email data-contact-email-text>Email me</a>. You can also message him on [Instagram](https://www.instagram.com/jonamccallum) or [Threads](https://www.threads.com/@jonamccallum).
 
@@ -58,6 +58,10 @@ Search runs entirely on your own device. Nothing you search for is sent anywhere
 ### Videos
 
 A YouTube video only loads if you tap play on it. Until then, no video is loaded and nothing is sent to YouTube.
+
+### Analytics
+
+This site uses Google Analytics (GA4) to count anonymous visits and see which pages people read. It does not identify you. You can opt out with Google's opt-out add-on, or by refusing cookies in the cookie settings below.
 
 ## Cookies
 
@@ -113,4 +117,4 @@ This is a personal website. Everything here is Jonathan's own writing and his ow
 
 ## Changes
 
-This page will be updated if anything about the site changes. Last updated 23 November 2026.
+This page will be updated if anything about the site changes. Last updated 2 December 2026.

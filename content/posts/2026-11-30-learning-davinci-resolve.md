@@ -36,4 +36,23 @@ If you have learned to edit video, what helped you most when you started? I woul
 
 — Jonathan
 
+Keep reading:
+
+- [Shall We Practise English Together?](https://jonathanmccallum.com/2026/12/01/shall-we-practise-english-together/)
+- [He Ran to Him](https://jonathanmccallum.com/2026/12/02/he-ran-to-him/)
+- [Surfing Politely in Japan](https://jonathanmccallum.com/2026/11/30/surfing-politely-in-japan/)
+
 If anyone from Blackmagic Design or DaVinci Resolve sees this and would prefer I did not have this summary on my site, please let me know, and I will take it down. I am grateful to be able to use DaVinci, by far my favourite way to edit videos.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Learning DaVinci Resolve \u2014 Free Video Editing Course",
+  "description": "I am learning DaVinci Resolve \u2014 a free video editing course from Blackmagic Design, and how I cut my videos.",
+  "thumbnailUrl": "https://i.ytimg.com/vi/o19eokf2aUg/maxresdefault.jpg",
+  "uploadDate": "2026-11-30",
+  "contentUrl": "https://www.youtube.com/watch?v=o19eokf2aUg",
+  "embedUrl": "https://www.youtube.com/embed/o19eokf2aUg"
+}
+</script>

@@ -102,4 +102,10 @@ So, do you believe in life after love? I do. And I think the life after it never
 - Rich Mullins — official site: https://www.richmullins.com/
 - Read this on Substack: https://jonamccallum.substack.com/p/do-you-believe-in-life-after-love
 
+Keep reading:
+
+- [He Ran to Him](https://jonathanmccallum.com/2026/12/02/he-ran-to-him/)
+- [Heaven is Possible Because of Jesus](https://jonathanmccallum.com/2026/11/02/heaven-is-possible-because-of-jesus/)
+- [Narnia and What I'd Like Everyone To Know](https://jonathanmccallum.com/2026/10/31/narnia-and-what-id-like-everyone-to-know/)
+
 My home on the web is [jonathanmccallum.com](https://jonathanmccallum.com/).
