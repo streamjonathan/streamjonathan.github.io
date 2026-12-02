@@ -13,9 +13,7 @@ shareImage: /images/prodigal-son-cover.jpg
 
 <div class="video-narrow">
 
-<video controls playsinline preload="metadata" poster="/images/prodigal-son-cover.jpg" width="720" height="1280">
-<source src="/videos/he-ran-to-him.mp4" type="video/mp4">
-</video>
+[Watch it here](https://www.youtube.com/watch?v=tm4ySX7fZ-k)
 
 </div>
 
