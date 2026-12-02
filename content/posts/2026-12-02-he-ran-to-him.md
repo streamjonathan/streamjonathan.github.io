@@ -35,6 +35,6 @@ Read the passages here:
 - Luke 15 (The Message): https://www.biblegateway.com/passage/?search=luke+15&version=MSG%3BSBLGNT%3BESV
 - John 4 (The Message): https://www.biblegateway.com/passage/?search=John%204&version=MSG;ESV;KJV;NKJV
 
-Read this in [Japanese](/2026/12/02/he-ran-to-him-ja/), [Basque](/2026/12/02/he-ran-to-him-eu/), or [Spanish](/2026/12/02/he-ran-to-him-es/).
+Read this in [Japanese](/2026/12/02/he-ran-to-him-ja/), [Basque](/2026/12/02/he-ran-to-him-eu/), [Spanish](/2026/12/02/he-ran-to-him-es/), or [French](/2026/12/02/he-ran-to-him-fr/).
 
 Scripture quotations are from The Message, Copyright © 1993, 1994, 1995, 1996, 2000, 2001, 2002 by Eugene H. Peterson.
