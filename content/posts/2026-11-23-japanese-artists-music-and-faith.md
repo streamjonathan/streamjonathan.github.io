@@ -6,7 +6,7 @@ draft: false
 shareImage: /images/japanese-artists/kenta_dedachi.jpg
 ---
 
-I keep coming back to Japanese musicians on Instagram. I find a new song most weeks, and it stays with me. These are the people I have been listening to lately.
+I keep coming back to Japanese musicians on Instagram. I find a new song most weeks, and it keeps coming back to me. These are the people I have been listening to lately.
 
 <div class="ig-grid">
 <a class="ig-card" href="https://www.instagram.com/reel/Df1qtokoyBh/" target="_blank" rel="noopener">
