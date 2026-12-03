@@ -23,19 +23,31 @@ Badakigu nolakoa den maite dugun norbaitentzat laguntza eskatzea.
 
 Kapernaumen, zenturioi bat Jesusengana etorri zen. Haren zerbitzaria etxean zegoen, paralizatuta, oso gaizki.
 
-Jesusek esan zuen: "Joango al naiz eta sendatuko dut?"
+Jesusek esan zuen: <span class="jesus-words">"Joango al naiz eta sendatuko dut?"</span>
 
-Zenturioiak esan zuen: "Jauna, ez dut merezi nire etxera etortzea. Baina esan hitz bat besterik ez, eta nire zerbitzaria sendatuko da."
+Zenturioiak esan zuen: <span class="other-words">"Jauna, ez dut merezi nire etxera etortzea. Baina esan hitz bat besterik ez, eta nire zerbitzaria sendatuko da."</span>
 
-Jesusek harritu egin zen. Esan zuen: "Benetan diotsuet, ez dut inor aurkitu Israelen fede hain handia duenik." (Mateo 8:10)
+Jesusek harritu egin zen. Esan zuen:
 
-Gero Jesusek esan zion zenturioiari: "Zoaz! Egin bedi zuk sinetsi duzun bezala." (Mateo 8:13)
+<blockquote class="scripture">
+<p>"Benetan diotsuet, ez dut inor aurkitu Israelen fede hain handia duenik." (Mateo 8:10)</p>
+</blockquote>
+
+<p class="jonathan-comment">Ez al da harrigarria Jesusek goraipatzen dituen pertsonak hain harrigarriak izatea, erlijioak normalean nola funtzionatzen duen kontuan hartuta?</p>
+
+Gero Jesusek esan zion zenturioiari:
+
+<blockquote class="scripture">
+<p>"Zoaz! Egin bedi zuk sinetsi duzun bezala." (Mateo 8:13)</p>
+</blockquote>
 
 Eta zerbitzaria une horretan sendatu zen.
 
 Zer esan nahiko luke "esan hitz bat besterik ez" horrek gaur zure bizitzan?
 
 Irakurri Mateo 8:5-13 eta Lukas 7:1-10.
+
+<p class="jonathan-comment">Zer iruditzen zaizu honi buruz? Esadazu.</p>
 
 Jarraitu irakurtzen:
 

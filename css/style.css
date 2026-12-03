@@ -165,6 +165,10 @@ blockquote { border-left: 3px solid var(--link); margin-left: 0; padding-left: 1
 .post-body > p.dc-gold::first-letter { color: var(--link); }
 .post-body > p.dc-silver::first-letter { color: #b9b9b9; }
 .post-body > p.dc-bronze::first-letter { color: #b08d57; }
+/* Colour code: Jesus's words gold, Jonathan's comments silver, other people's words bronze. */
+.jesus-words { color: var(--link); }
+.other-words { color: #b08d57; }
+.jonathan-comment { color: var(--muted); font-style: italic; }
 code { font-size: 0.9em; }
 pre { overflow-x: auto; background: var(--code-bg); padding: 0.75rem; }
 /* The chat is the entrance: big box, one clear button, try-it chips. */
