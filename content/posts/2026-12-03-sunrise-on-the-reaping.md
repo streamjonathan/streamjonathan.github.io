@@ -18,23 +18,22 @@ translations:
 
 This week I went to see a new film in Donostia, at the Garbera cinema, in English, with a family member. I grabbed some snacks and ran a few errands first, then sat down for two and a half hours in Panem.
 
-The film is *The Hunger Games: Sunrise on the Reaping*, from Suzanne Collins' novel. It goes back 24 years before Katniss, to the 50th Hunger Games — the Second Quarter Quell. Twice as many tributes. And it follows one of them: Haymitch Abernathy, sixteen years old, on the morning of the reaping, on his birthday.
+<p class="dc-silver">The film is <em>The Hunger Games: Sunrise on the Reaping</em>, from Suzanne Collins' novel. It goes back 24 years before Katniss, to the 50th Hunger Games — the Second Quarter Quell. Twice as many tributes. And it follows one of them: Haymitch Abernathy, sixteen years old, on the morning of the reaping, on his birthday.</p>
 
 <img src="/images/sunrise-frame-cornucopia.jpg" alt="The arena cornucopia in a green valley" loading="lazy">
 
-I had the book with me. This is my copy, and the back cover asks the question the whole story turns on:
+<p class="dc-bronze">This is our copy of the book, and the back cover asks the question the whole story turns on:</p>
 
 "When you've been set up to lose everything you love, what is there left to fight for?"
 
 <img src="/images/sunrise-book-back-cover.jpg" alt="The back cover of Sunrise on the Reaping" loading="lazy">
 
-Haymitch is set up to lose. The Capitol has rigged the Games against him from the start. The film does not look away from that. It shows a system that turns children into entertainment, and calls it a celebration.
+<p class="dc-gold">Haymitch is set up to lose. The Capitol has rigged the Games against him from the start. The film does not look away from that. It shows a system that turns children into entertainment, and calls it a celebration.</p>
 
-<img src="/images/sunrise-frame-fire-wall.jpg" alt="Two tributes walking toward a wall of fire" loading="lazy">
 
 <img src="/images/sunrise-gif-arena-fire.gif" alt="Walking toward the fire wall" loading="lazy">
 
-The book opens with two short quotes, and I kept thinking about them through the whole film. The first is from George Orwell:
+<p class="dc-silver">The book opens with two short quotes, and I kept thinking about them through the whole film. The first is from George Orwell:</p>
 
 "All propaganda is lies, even when one is telling the truth. I don't think this matters so long as one knows what one is doing, and why."
 
@@ -44,19 +43,17 @@ The second is from William Blake:
 
 <img src="/images/sunrise-book-epigraph.jpg" alt="The epigraph page of the book — the Orwell and Blake quotes" loading="lazy">
 
-That is the Capitol. It tells the truth with bad intent — it shows the Games on every screen, and uses them to keep everyone afraid and obedient. The tributes are real people, and their deaths are real, but the story the Capitol tells about them is a lie. The film lets you see both at once: the show, and what the show is hiding.
+<p class="dc-bronze">That is the Capitol. It tells the truth with bad intent — it shows the Games on every screen, and uses them to keep everyone afraid and obedient. The tributes are real people, and their deaths are real, but the story the Capitol tells about them is a lie. The film lets you see both at once: the show, and what the show is hiding.</p>
 
-<img src="/images/sunrise-frame-chariot.jpg" alt="The Capitol chariot parade" loading="lazy">
 
 <img src="/images/sunrise-gif-chariot-parade.gif" alt="The chariot parade" loading="lazy">
 
-What moved me most was not the arena. It was the people Haymitch refuses to let go of — his family, his friends, the girl he hopes to come home to. The film is about what happens when everything is set up to be taken from you, and you still choose to stand by the people who matter to you.
+<p class="dc-gold">What moved me most was not the arena. It was the people Haymitch refuses to let go of — his family, his friends, the girl he hopes to come home to. The film is about what happens when everything is set up to be taken from you, and you still choose to stand by the people who matter to you.</p>
 
-<img src="/images/sunrise-frame-salute.jpg" alt="Haymitch giving the three-finger salute in the woods" loading="lazy">
 
 <img src="/images/sunrise-gif-salute.gif" alt="The three-finger salute" loading="lazy">
 
-That is where my mind went to Jesus. The back cover asks what is left to fight for when you have been set up to lose everything. For me, the answer is a person, not a prize. Jesus stepped into a world like this one — a world run by power and fear — and he did not watch from far away. He came close. He stood with people who had nothing. And the hope he gives does not depend on winning. It holds because the relationship with him holds, now and for ever.
+<p class="dc-silver">That is where my mind went to Jesus. The back cover asks what is left to fight for when you have been set up to lose everything. For me, the answer is a person, not a prize. Jesus stepped into a world like this one — a world run by power and fear — and he did not watch from far away. He came close. He stood with people who had nothing. And the hope he gives does not depend on winning. It holds because the relationship with him holds, now and for ever.</p>
 
 <blockquote class="scripture">
 <p>"For I am convinced that neither death nor life, neither angels nor demons, neither the present nor the future, nor any powers, neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God that is in Christ Jesus our Lord." (Romans 8:38-39, NIV)</p>
@@ -66,9 +63,9 @@ That is where my mind went to Jesus. The back cover asks what is left to fight f
 
 <img src="/images/sunrise-frame-goodbye.jpg" alt="Haymitch saying goodbye, holding his family close" loading="lazy">
 
-That is the hope I carry. Haymitch fights for the people he refuses to lose. I have hope because I cannot lose the One who refuses to lose me.
+<p class="dc-bronze">That is the hope I carry. Haymitch fights for the people he refuses to lose. I have hope because I cannot lose the One who refuses to lose me.</p>
 
-If you have seen the film, or read the book, I would like to hear what stood out to you. And if you have not — have you ever asked yourself what you would still fight for, if everything was set up to be taken from you?
+<p class="dc-gold">If you have seen the film, or read the book, I would like to hear what stood out to you. And if you have not — have you ever asked yourself what you would still fight for, if everything was set up to be taken from you?</p>
 
 Read this in Spanish · Japanese: [Amanecer en la cosecha — ¿por qué seguir luchando?](https://jonathanmccallum.com/2026/12/03/sunrise-on-the-reaping-es/) · [サンライズ・オン・ザ・リーピング ― 何のために戦うのか](https://jonathanmccallum.com/2026/12/03/sunrise-on-the-reaping-ja/)
 

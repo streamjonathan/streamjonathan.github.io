@@ -22,23 +22,22 @@ Read this in English: [Sunrise on the Reaping — what is left to fight for?](ht
 
 Esta semana fui a ver una película nueva en Donostia, en el cine de Garbera, en inglés, con un familiar. Primero compré algo para picar e hice algunos recados, y luego pasé dos horas y media en Panem.
 
-La película es *Los Juegos del Hambre: Amanecer en la cosecha*, basada en la novela de Suzanne Collins. Vuelve 24 años antes de Katniss, a los 50.º Juegos del Hambre, el Segundo Vasallaje de los Veinticinco. El doble de tributos. Y sigue a uno de ellos: Haymitch Abernathy, de dieciséis años, la mañana de la cosecha, el día de su cumpleaños.
+<p class="dc-silver">La película es <em>Los Juegos del Hambre: Amanecer en la cosecha</em>, basada en la novela de Suzanne Collins. Vuelve 24 años antes de Katniss, a los 50.º Juegos del Hambre, el Segundo Vasallaje de los Veinticinco. El doble de tributos. Y sigue a uno de ellos: Haymitch Abernathy, de dieciséis años, la mañana de la cosecha, el día de su cumpleaños.</p>
 
 <img src="/images/sunrise-frame-cornucopia.jpg" alt="La cornucopia de la arena en un valle verde" loading="lazy">
 
-Llevaba el libro conmigo. Este es mi ejemplar, y en la contraportada está la pregunta sobre la que gira toda la historia:
+<p class="dc-bronze">Este es nuestro ejemplar, y en la contraportada está la pregunta sobre la que gira toda la historia:</p>
 
 "Cuando te han preparado para perder todo lo que amas, ¿qué queda por lo que luchar?"
 
 <img src="/images/sunrise-book-back-cover.jpg" alt="La contraportada de Amanecer en la cosecha" loading="lazy">
 
-Haymitch está preparado para perder. El Capitolio ha amañado los Juegos en su contra desde el principio. La película no aparta la vista. Muestra un sistema que convierte a los niños en espectáculo, y lo llama celebración.
+<p class="dc-gold">Haymitch está preparado para perder. El Capitolio ha amañado los Juegos en su contra desde el principio. La película no aparta la vista. Muestra un sistema que convierte a los niños en espectáculo, y lo llama celebración.</p>
 
-<img src="/images/sunrise-frame-fire-wall.jpg" alt="Dos tributos caminando hacia un muro de fuego" loading="lazy">
 
 <img src="/images/sunrise-gif-arena-fire.gif" alt="Caminando hacia el muro de fuego" loading="lazy">
 
-El libro se abre con dos citas cortas, y me acompañaron durante toda la película. La primera es de George Orwell:
+<p class="dc-silver">El libro se abre con dos citas cortas, y me acompañaron durante toda la película. La primera es de George Orwell:</p>
 
 "All propaganda is lies, even when one is telling the truth. I don't think this matters so long as one knows what one is doing, and why."
 ("Toda propaganda es mentira, incluso cuando se dice la verdad. No creo que esto importe, siempre que uno sepa lo que está haciendo, y por qué.")
@@ -50,19 +49,17 @@ La segunda es de William Blake:
 
 <img src="/images/sunrise-book-epigraph.jpg" alt="La página del epígrafe del libro — las citas de Orwell y Blake" loading="lazy">
 
-Ese es el Capitolio. Dice la verdad con mala intención: muestra los Juegos en cada pantalla y los usa para mantener a todos con miedo y obedientes. Los tributos son personas reales, y sus muertes son reales, pero la historia que el Capitolio cuenta sobre ellos es mentira. La película te deja ver las dos cosas a la vez: el espectáculo, y lo que el espectáculo esconde.
+<p class="dc-bronze">Ese es el Capitolio. Dice la verdad con mala intención: muestra los Juegos en cada pantalla y los usa para mantener a todos con miedo y obedientes. Los tributos son personas reales, y sus muertes son reales, pero la historia que el Capitolio cuenta sobre ellos es mentira. La película te deja ver las dos cosas a la vez: el espectáculo, y lo que el espectáculo esconde.</p>
 
-<img src="/images/sunrise-frame-chariot.jpg" alt="El desfile de carros del Capitolio" loading="lazy">
 
 <img src="/images/sunrise-gif-chariot-parade.gif" alt="El desfile de carros" loading="lazy">
 
-Lo que más me marcó no fue la arena. Fueron las personas a las que Haymitch se niega a soltar: su familia, sus amigos, la chica con la que espera volver a casa. La película trata de lo que pasa cuando todo está preparado para quitarte lo que tienes, y aun así eliges quedarte junto a las personas que te importan.
+<p class="dc-gold">Lo que más me marcó no fue la arena. Fueron las personas a las que Haymitch se niega a soltar: su familia, sus amigos, la chica con la que espera volver a casa. La película trata de lo que pasa cuando todo está preparado para quitarte lo que tienes, y aun así eliges quedarte junto a las personas que te importan.</p>
 
-<img src="/images/sunrise-frame-salute.jpg" alt="Haymitch haciendo el saludo de tres dedos en el bosque" loading="lazy">
 
 <img src="/images/sunrise-gif-salute.gif" alt="El saludo de tres dedos" loading="lazy">
 
-Ahí es donde mi mente fue a Jesús. La contraportada pregunta qué queda por lo que luchar cuando te han preparado para perderlo todo. Para mí, la respuesta es una persona, no un premio. Jesús entró en un mundo como este, un mundo gobernado por el poder y el miedo, y no miró desde lejos. Se acercó. Se puso junto a las personas que no tenían nada. Y la esperanza que él da no depende de ganar. Se sostiene porque la relación con él se sostiene, ahora y para siempre.
+<p class="dc-silver">Ahí es donde mi mente fue a Jesús. La contraportada pregunta qué queda por lo que luchar cuando te han preparado para perderlo todo. Para mí, la respuesta es una persona, no un premio. Jesús entró en un mundo como este, un mundo gobernado por el poder y el miedo, y no miró desde lejos. Se acercó. Se puso junto a las personas que no tenían nada. Y la esperanza que él da no depende de ganar. Se sostiene porque la relación con él se sostiene, ahora y para siempre.</p>
 
 <blockquote class="scripture">
 <p>"Pues estoy convencido de que ni la muerte ni la vida, ni los ángeles ni los demonios, ni lo presente ni lo por venir, ni los poderes, ni lo alto ni lo profundo, ni cosa alguna en toda la creación podrá apartarnos del amor que Dios nos ha manifestado en Cristo Jesús nuestro Señor." (Romanos 8:38-39, NVI)</p>
@@ -72,9 +69,9 @@ Ahí es donde mi mente fue a Jesús. La contraportada pregunta qué queda por lo
 
 <img src="/images/sunrise-frame-goodbye.jpg" alt="Haymitch despidiéndose, abrazando a su familia" loading="lazy">
 
-Esa es la esperanza que llevo conmigo. Haymitch lucha por las personas que se niega a perder. Yo tengo esperanza porque no puedo perder a Aquel que se niega a perderme.
+<p class="dc-bronze">Esa es la esperanza que llevo conmigo. Haymitch lucha por las personas que se niega a perder. Yo tengo esperanza porque no puedo perder a Aquel que se niega a perderme.</p>
 
-Si has visto la película, o has leído el libro, me gustaría saber qué te llamó la atención. Y si no — ¿te has preguntado alguna vez por qué seguirías luchando, si todo estuviera preparado para quitarte lo que tienes?
+<p class="dc-gold">Si has visto la película, o has leído el libro, me gustaría saber qué te llamó la atención. Y si no — ¿te has preguntado alguna vez por qué seguirías luchando, si todo estuviera preparado para quitarte lo que tienes?</p>
 
 Sigue leyendo:
 
