@@ -51,8 +51,8 @@ Keep reading:
 
 Read the passages here:
 
-- Luke 15 (The Message): https://www.biblegateway.com/passage/?search=luke+15&version=MSG%3BSBLGNT%3BESV
-- John 4 (The Message): https://www.biblegateway.com/passage/?search=John%204&version=MSG;ESV;KJV;NKJV
+- [Luke 15 (The Message)](https://www.biblegateway.com/passage/?search=Luke%2015&version=MSG)
+- [John 4 (The Message)](https://www.biblegateway.com/passage/?search=John%204&version=MSG)
 
 Read this in [Japanese](/2026/12/02/he-ran-to-him-ja/), [Basque](/2026/12/02/he-ran-to-him-eu/), [Spanish](/2026/12/02/he-ran-to-him-es/), [French](/2026/12/02/he-ran-to-him-fr/), [Hindi](/2026/12/02/he-ran-to-him-hi/), or [Arabic](/2026/12/02/he-ran-to-him-ar/).
 

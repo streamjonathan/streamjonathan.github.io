@@ -53,8 +53,8 @@ translations:
 
 聖書の箇所はこちら：
 
-- ルカの福音書 15 (JLB): https://www.biblegateway.com/passage/?search=%E3%83%AB%E3%82%AB%E3%81%AE%E7%A6%8F%E9%9F%B3%E6%9B%B8+15&version=JLB%3BNKJV
-- ヨハネの福音書 4 (JLB): https://www.biblegateway.com/passage/?search=%E3%83%A8%E3%83%8F%E3%83%8D%E3%81%AE%E7%A6%8F%E9%9F%B3%E6%9B%B8+4&version=JLB;NRT;JERV;CARST
+- [ルカの福音書 15 (JLB)](https://www.biblegateway.com/passage/?search=%E3%83%AB%E3%82%AB%E3%81%AE%E7%A6%8F%E9%9F%B3%E6%9B%B8+15&version=JLB)
+- [ヨハネの福音書 4 (JLB)](https://www.biblegateway.com/passage/?search=%E3%83%A8%E3%83%8F%E3%83%8D%E3%81%AE%E7%A6%8F%E9%9F%B3%E6%9B%B8+4&version=JLB)
 - 記事：https://jonathanmccallum.com/2026/12/02/he-ran-to-him/
 
 この記事を他の言語で読む：[English](/2026/12/02/he-ran-to-him/) · [Basque](/2026/12/02/he-ran-to-him-eu/) · [Spanish](/2026/12/02/he-ran-to-him-es/) · [French](/2026/12/02/he-ran-to-him-fr/) · [Hindi](/2026/12/02/he-ran-to-him-hi/) · [Arabic](/2026/12/02/he-ran-to-him-ar/)

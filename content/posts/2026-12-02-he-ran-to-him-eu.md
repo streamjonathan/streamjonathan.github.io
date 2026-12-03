@@ -53,8 +53,8 @@ Jarraitu irakurtzen:
 
 Pasarteak hemen:
 
-- Lukas 15 (NIV): https://www.biblegateway.com/passage/?search=Luke%2015%3A11-15%3A32&version=NIV;NASB;ESV
-- Joan 4 (NIV): https://www.biblegateway.com/passage/?search=John+4&version=NIV%3BNIRV%3BNET%3BKJV%3BNKJV&resource=vines-complete-expository-dictionary&tab=study&interface=print
+- [Lukas 15 (NIV)](https://www.biblegateway.com/passage/?search=Luke%2015%3A11-15%3A32&version=NIV)
+- [Joan 4 (NIV)](https://www.biblegateway.com/passage/?search=John+4&version=NIV)
 - Artikulua: https://jonathanmccallum.com/2026/12/02/he-ran-to-him/
 
 Irakurri hau beste hizkuntza batzuetan: [English](/2026/12/02/he-ran-to-him/) · [Japanese](/2026/12/02/he-ran-to-him-ja/) · [Spanish](/2026/12/02/he-ran-to-him-es/) · [French](/2026/12/02/he-ran-to-him-fr/) · [Hindi](/2026/12/02/he-ran-to-him-hi/) · [Arabic](/2026/12/02/he-ran-to-him-ar/)

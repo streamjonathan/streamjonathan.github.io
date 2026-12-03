@@ -53,8 +53,8 @@ Sigue leyendo:
 
 Los pasajes aquí:
 
-- Lucas 15 (NVI): https://classic.biblegateway.com/passage/?search=Lucas%2015%3A20-32&version=NVI;DHH;TLA;RVR1995
-- Juan 4 (NVI): https://www.biblegateway.com/passage/?search=Juan%204%3A1-14&version=NVI
+- [Lucas 15 (NVI)](https://www.biblegateway.com/passage/?search=Lucas%2015%3A20-32&version=NVI)
+- [Juan 4 (NVI)](https://www.biblegateway.com/passage/?search=Juan%204%3A1-14&version=NVI)
 - Artículo: https://jonathanmccallum.com/2026/12/02/he-ran-to-him/
 
 Lee esto en: [English](/2026/12/02/he-ran-to-him/) · [Japanese](/2026/12/02/he-ran-to-him-ja/) · [Basque](/2026/12/02/he-ran-to-him-eu/) · [French](/2026/12/02/he-ran-to-him-fr/) · [Hindi](/2026/12/02/he-ran-to-him-hi/) · [Arabic](/2026/12/02/he-ran-to-him-ar/)
