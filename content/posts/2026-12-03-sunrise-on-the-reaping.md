@@ -34,7 +34,7 @@ Haymitch is set up to lose. The Capitol has rigged the Games against him from th
 
 <img src="/images/sunrise-gif-arena-fire.gif" alt="Walking toward the fire wall" loading="lazy">
 
-The book opens with two short quotes, and they stayed with me through the whole film. The first is from George Orwell:
+The book opens with two short quotes, and I kept thinking about them through the whole film. The first is from George Orwell:
 
 "All propaganda is lies, even when one is telling the truth. I don't think this matters so long as one knows what one is doing, and why."
 
@@ -50,7 +50,7 @@ That is the Capitol. It tells the truth with bad intent — it shows the Games o
 
 <img src="/images/sunrise-gif-chariot-parade.gif" alt="The chariot parade" loading="lazy">
 
-What stayed with me most was not the arena. It was the people Haymitch refuses to let go of — his family, his friends, the girl he hopes to come home to. The film is about what happens when everything is set up to be taken from you, and you still choose to stand by the people who matter to you.
+What moved me most was not the arena. It was the people Haymitch refuses to let go of — his family, his friends, the girl he hopes to come home to. The film is about what happens when everything is set up to be taken from you, and you still choose to stand by the people who matter to you.
 
 <img src="/images/sunrise-frame-salute.jpg" alt="Haymitch giving the three-finger salute in the woods" loading="lazy">
 
@@ -68,7 +68,7 @@ That is where my mind went to Jesus. The back cover asks what is left to fight f
 
 That is the hope I carry. Haymitch fights for the people he refuses to lose. I have hope because I cannot lose the One who refuses to lose me.
 
-If you have seen the film, or read the book, I would like to hear what stayed with you. And if you have not — have you ever asked yourself what you would still fight for, if everything was set up to be taken from you?
+If you have seen the film, or read the book, I would like to hear what stood out to you. And if you have not — have you ever asked yourself what you would still fight for, if everything was set up to be taken from you?
 
 Read this in Spanish · Japanese: [Amanecer en la cosecha — ¿por qué seguir luchando?](https://jonathanmccallum.com/2026/12/03/sunrise-on-the-reaping-es/) · [サンライズ・オン・ザ・リーピング ― 何のために戦うのか](https://jonathanmccallum.com/2026/12/03/sunrise-on-the-reaping-ja/)
 
