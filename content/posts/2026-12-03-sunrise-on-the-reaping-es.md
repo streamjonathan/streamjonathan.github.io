@@ -56,7 +56,7 @@ Ese es el Capitolio. Dice la verdad con mala intención: muestra los Juegos en c
 
 <img src="/images/sunrise-gif-chariot-parade.gif" alt="El desfile de carros" loading="lazy">
 
-Lo que más se me quedó no fue la arena. Fueron las personas a las que Haymitch se niega a soltar: su familia, sus amigos, la chica con la que espera volver a casa. La película trata de lo que pasa cuando todo está preparado para quitarte lo que tienes, y aun así eliges quedarte junto a las personas que te importan.
+Lo que más me marcó no fue la arena. Fueron las personas a las que Haymitch se niega a soltar: su familia, sus amigos, la chica con la que espera volver a casa. La película trata de lo que pasa cuando todo está preparado para quitarte lo que tienes, y aun así eliges quedarte junto a las personas que te importan.
 
 <img src="/images/sunrise-frame-salute.jpg" alt="Haymitch haciendo el saludo de tres dedos en el bosque" loading="lazy">
 
@@ -74,7 +74,7 @@ Ahí es donde mi mente fue a Jesús. La contraportada pregunta qué queda por lo
 
 Esa es la esperanza que llevo conmigo. Haymitch lucha por las personas que se niega a perder. Yo tengo esperanza porque no puedo perder a Aquel que se niega a perderme.
 
-Si has visto la película, o has leído el libro, me gustaría saber qué se te quedó. Y si no — ¿te has preguntado alguna vez por qué seguirías luchando, si todo estuviera preparado para quitarte lo que tienes?
+Si has visto la película, o has leído el libro, me gustaría saber qué te llamó la atención. Y si no — ¿te has preguntado alguna vez por qué seguirías luchando, si todo estuviera preparado para quitarte lo que tienes?
 
 Sigue leyendo:
 
