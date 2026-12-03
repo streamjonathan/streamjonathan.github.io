@@ -16,7 +16,7 @@ There are spiritual realms that we do not see, and we are part of that. In our m
 
 Jesus has shown what this invisible God is like. He is loving and forgiving and merciful and kind, and he desires people to walk with him. He is much more than a set of beliefs. He is the visible image of the invisible God.
 
-That is what stays with me. God is not far away and faceless. He has a face we can know, a voice we can hear, a life we can follow. Jesus ate with people, he wept with them, he forgave them. That is what God is like.
+That is what I keep coming back to. God is not far away and faceless. He has a face we can know, a voice we can hear, a life we can follow. Jesus ate with people, he wept with them, he forgave them. That is what God is like.
 
 Watch the video: [Jesus The Supreme Being and God on YouTube](https://www.youtube.com/watch?v=YefAbng2k_I)
 
