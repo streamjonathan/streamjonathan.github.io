@@ -16,15 +16,15 @@ description: "The centurion's servant was healed when Jesus said the word. Matth
 
 We all know what it feels like to ask for help for someone we love. This is the story of Jesus healing a centurion's servant in Capernaum.
 
-When Jesus entered Capernaum, a centurion came to him, asking for help. "Lord," he said, "my servant lies at home paralysed, suffering terribly."
+When Jesus entered Capernaum, a centurion came to him, asking for help. <span class="other-words">"Lord,"</span> he said, <span class="other-words">"my servant lies at home paralysed, suffering terribly."</span>
 
-Jesus said, "Shall I come and heal him?"
+Jesus said, <span class="jesus-words">"Shall I come and heal him?"</span>
 
-The centurion replied, "Lord, I do not deserve to have you come under my roof. But just say the word, and my servant will be healed. For I myself am a man under authority, with soldiers under me. I tell this one, 'Go,' and he goes; and that one, 'Come,' and he comes."
+The centurion replied, <span class="other-words">"Lord, I do not deserve to have you come under my roof. But just say the word, and my servant will be healed. For I myself am a man under authority, with soldiers under me. I tell this one, 'Go,' and he goes; and that one, 'Come,' and he comes."</span>
 
-When Jesus heard this, he was amazed. "Truly I tell you, I have not found anyone in Israel with such great faith," he said. "Many will come from the east and the west, and will take their places at the feast with Abraham, Isaac and Jacob in the kingdom of heaven."
+When Jesus heard this, he was amazed. <span class="jesus-words">"Truly I tell you, I have not found anyone in Israel with such great faith,"</span> he said. <span class="jesus-words">"Many will come from the east and the west, and will take their places at the feast with Abraham, Isaac and Jacob in the kingdom of heaven."</span>
 
-Then Jesus said to the centurion, "Go! Let it be done just as you believed it would." And his servant was healed at that moment.
+Then Jesus said to the centurion, <span class="jesus-words">"Go! Let it be done just as you believed it would."</span> And his servant was healed at that moment.
 
 This story is told in Matthew 8:5-13 and in Luke 7:1-10.
 

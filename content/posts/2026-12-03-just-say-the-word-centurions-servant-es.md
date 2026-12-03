@@ -23,19 +23,31 @@ Todos sabemos lo que es pedir ayuda por alguien que nos importa.
 
 Un centurión fue a Jesús en Capernaúm. Su siervo estaba en casa, paralizado, sufriendo mucho.
 
-Jesús dijo: "¿Voy y lo sano?"
+Jesús dijo: <span class="jesus-words">"¿Voy y lo sano?"</span>
 
-El centurión dijo: "Señor, no merezco que entres en mi casa. Pero solo di la palabra, y mi siervo sanará."
+El centurión dijo: <span class="other-words">"Señor, no merezco que entres en mi casa. Pero solo di la palabra, y mi siervo sanará."</span>
 
-Jesús se quedó asombrado. Dijo: «Les aseguro que no he encontrado en Israel a nadie que tenga tanta fe.» (Mateo 8:10, NVI)
+Jesús se quedó asombrado. Dijo:
 
-Entonces Jesús dijo al centurión: «¡Ve! Que todo suceda tal como has creído.» (Mateo 8:13, NVI)
+<blockquote class="scripture">
+<p>«Les aseguro que no he encontrado en Israel a nadie que tenga tanta fe.» (Mateo 8:10, NVI)</p>
+</blockquote>
+
+<p class="jonathan-comment">¿No es increíble que las personas a las que Jesús alaba sean tan sorprendentes, si pensamos en cómo funciona normalmente la religión?</p>
+
+Entonces Jesús dijo al centurión:
+
+<blockquote class="scripture">
+<p>«¡Ve! Que todo suceda tal como has creído.» (Mateo 8:13, NVI)</p>
+</blockquote>
 
 Y su siervo sanó en ese momento.
 
 ¿Qué sería "solo di la palabra" en tu vida hoy?
 
 Léelo en Mateo 8:5-13 y Lucas 7:1-10.
+
+<p class="jonathan-comment">¿Qué piensas de esto? Cuéntame.</p>
 
 Sigue leyendo:
 
