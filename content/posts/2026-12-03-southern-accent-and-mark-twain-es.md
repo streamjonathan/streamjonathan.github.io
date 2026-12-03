@@ -19,6 +19,10 @@ translations:
 
 He estado aprendiendo cómo hablaba la gente en el sur de Estados Unidos en los años cincuenta — en Luisiana, Alabama y Georgia — y cómo hablaba y escribía Mark Twain, mucho antes. Lo que encontré me sorprendió. El acento sureño estaba entonces en su punto más fuerte. Y Twain, que escribió sobre el sur cien años antes, dejó la guía más clara que he encontrado para contar bien una historia: decirlo con sencillez, decirlo con seriedad, y parar.
 
+<img src="/images/southern-accent-twain-portrait.jpg" alt="Mark Twain, fotografiado en Nueva York en 1907" loading="lazy">
+
+*Mark Twain, fotografiado por A. F. Bradley en Nueva York, 1907. Dominio público, vía Wikimedia Commons / Biblioteca del Congreso.*
+
 ## El sonido
 
 El acento no es solo hablar despacio. Es un trabajo con las vocales. Las vocales cortas se alargan y se parten en dos tiempos: *pet* suena casi como *pay-it*, *ride* pierde su deslizamiento y se vuelve *rahd*, *time* se vuelve *tahm*. La *g* final cae — *singin'*, *lookin'*. En los años cincuenta, las personas mayores todavía dejaban caer la *r* después de una vocal — *far* dicho *fah* — pero los más jóvenes conservaban su *r*. El acento era más fuerte entre las personas nacidas antes de 1960, y desde entonces se ha ido debilitando en las ciudades.
@@ -57,9 +61,17 @@ El comienzo de *Las aventuras de Huckleberry Finn* es la voz sencilla de Twain e
 
 > «No sabes nada de mí si no has leído un libro que se llama *Las aventuras de Tom Sawyer*; pero eso no importa. Ese libro lo hizo el señor Mark Twain, y dijo la verdad, en lo esencial.»
 
+<img src="/images/southern-accent-huck-finn-first-edition.jpg" alt="Primera edición de Las aventuras de Huckleberry Finn, 1884" loading="lazy">
+
+*Primera edición de Las aventuras de Huckleberry Finn, 1884 (Charles L. Webster & Co.), tela verde con la H y la F en postes de valla. Foto: Whitmore Rare Books.*
+
 De *Las aventuras de Tom Sawyer*, sobre el trabajo y el juego:
 
 > «El trabajo consiste en todo lo que uno está obligado a hacer, y el juego consiste en todo lo que uno no está obligado a hacer.»
+
+<img src="/images/southern-accent-tom-sawyer-first-edition.jpg" alt="Primera edición de Las aventuras de Tom Sawyer, 1876" loading="lazy">
+
+*Primera edición de Las aventuras de Tom Sawyer, 1876, tela azul con estrellas doradas. Foto: Whitmore Rare Books (vía vialibri).*
 
 De *Vida en el Misisipi*, sobre la ciencia:
 

@@ -19,6 +19,10 @@ translations:
 
 J'ai cherché comment les gens parlaient dans le Sud des États-Unis dans les années 1950 — en Louisiane, en Alabama et en Géorgie — et comment Mark Twain parlait et écrivait, bien avant cela. Ce que j'ai trouvé m'a surpris. L'accent du Sud était alors à son plus fort. Et Twain, qui a écrit sur le Sud cent ans plus tôt, a laissé le guide le plus clair que j'aie trouvé pour bien raconter une histoire : le dire simplement, le dire gravement, et s'arrêter.
 
+<img src="/images/southern-accent-twain-portrait.jpg" alt="Mark Twain, photographié à New York en 1907" loading="lazy">
+
+*Mark Twain, photographié par A. F. Bradley à New York, 1907. Domaine public, via Wikimedia Commons / Bibliothèque du Congrès.*
+
 ## Le son
 
 L'accent n'est pas seulement une façon lente de parler. C'est un travail sur les voyelles. Les voyelles courtes s'allongent et se brisent en deux temps : *pet* ressemble à *pay-it*, *ride* perd son glissement et devient *rahd*, *time* devient *tahm*. Le *g* final tombe — *singin'*, *lookin'*. Dans les années 1950, les personnes âgées laissaient encore tomber le *r* après une voyelle — *far* dit *fah* — mais les plus jeunes gardaient leur *r*. L'accent était le plus fort chez les personnes nées avant 1960, et il s'affaiblit dans les villes depuis.
@@ -57,9 +61,17 @@ Le début des *Aventures de Huckleberry Finn* est la voix simple de Twain à son
 
 > « Vous ne savez rien de moi sans avoir lu un livre qui s'appelle *Les Aventures de Tom Sawyer* ; mais ça n'a pas d'importance. Ce livre a été fait par M. Mark Twain, et il a dit la vérité, pour l'essentiel. »
 
+<img src="/images/southern-accent-huck-finn-first-edition.jpg" alt="Première édition des Aventures de Huckleberry Finn, 1884" loading="lazy">
+
+*Première édition des Aventures de Huckleberry Finn, 1884 (Charles L. Webster & Co.), toile verte avec le H et le F en poteaux de clôture. Photo : Whitmore Rare Books.*
+
 Des *Aventures de Tom Sawyer*, sur le travail et le jeu :
 
 > « Le travail, c'est tout ce qu'un corps est obligé de faire, et le jeu, c'est tout ce qu'un corps n'est pas obligé de faire. »
+
+<img src="/images/southern-accent-tom-sawyer-first-edition.jpg" alt="Première édition des Aventures de Tom Sawyer, 1876" loading="lazy">
+
+*Première édition des Aventures de Tom Sawyer, 1876, toile bleue aux étoiles dorées. Photo : Whitmore Rare Books (via vialibri).*
 
 De *La Vie sur le Mississippi*, sur la science :
 

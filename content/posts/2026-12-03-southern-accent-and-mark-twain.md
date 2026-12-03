@@ -17,6 +17,10 @@ translations:
 
 I have been learning how people spoke in the American South in the 1950s — in Louisiana, Alabama and Georgia — and how Mark Twain spoke and wrote, long before that. What I found surprised me. The Southern drawl was at its height then. And Twain, who wrote about the South a hundred years earlier, left the clearest guide I have found for telling a story well: say it plainly, say it gravely, and stop.
 
+<img src="/images/southern-accent-twain-portrait.jpg" alt="Mark Twain, photographed in New York in 1907" loading="lazy">
+
+*Mark Twain, photographed by A. F. Bradley in New York, 1907. Public domain, via Wikimedia Commons / Library of Congress.*
+
 ## The sound
 
 The drawl is not just slow talking. It is vowel work. Short vowels stretch and break into two beats, so *pet* sounds close to *pay-it*, and *ride* loses its glide and becomes *rahd*. *Time* becomes *tahm*. Final *g*'s drop away — *singin'*, *lookin'*. In the 1950s, older speakers still dropped the *r* after a vowel — *far* said as *fah* — though younger speakers were keeping their *r*'s. The accent was strongest among people born before 1960, and it has been fading in the cities since.
@@ -55,9 +59,17 @@ The opening of *Adventures of Huckleberry Finn* is Twain's plain voice at its be
 
 > "You don't know about me without you have read a book by the name of *The Adventures of Tom Sawyer*; but that ain't no matter. That book was made by Mr. Mark Twain, and he told the truth, mainly."
 
+<img src="/images/southern-accent-huck-finn-first-edition.jpg" alt="First edition of Adventures of Huckleberry Finn, 1884" loading="lazy">
+
+*First edition of Adventures of Huckleberry Finn, 1884 (Charles L. Webster & Co.), green cloth with the fence-post H and F. Photo: Whitmore Rare Books.*
+
 From *The Adventures of Tom Sawyer*, on work and play:
 
 > "Work consists of whatever a body is obliged to do, and that Play consists of whatever a body is not obliged to do."
+
+<img src="/images/southern-accent-tom-sawyer-first-edition.jpg" alt="First edition of The Adventures of Tom Sawyer, 1876" loading="lazy">
+
+*First edition of The Adventures of Tom Sawyer, 1876, blue cloth with gold stars. Photo: Whitmore Rare Books (via vialibri).*
 
 From *Life on the Mississippi*, on science:
 
