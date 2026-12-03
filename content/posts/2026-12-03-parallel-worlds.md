@@ -31,7 +31,7 @@ Paul writes the same thing about Jesus:
 
 <blockquote class="scripture">"For in him all things were created... all things have been created through him and for him. He is before all things, and in him all things hold together." — Colossians 1:16-17 (NIV)</blockquote>
 
-If there are other worlds, that does not make this one smaller. It makes the Maker bigger. And the part that stays with me is this: the Maker did not stay far away. He stepped into this world, into our history, as Jesus. He came to find us here.
+If there are other worlds, that does not make this one smaller. It makes the Maker bigger. Here is the heart of it: the Maker did not stay far away. He stepped into this world, into our history, as Jesus. He came to find us here.
 
 That is the question the book left me with. Not how many worlds there are, but who made them — and whether the One who made them knows my name. I believe he does, because he came here to show it.
 
