@@ -122,6 +122,12 @@ Back to Surfing after Panic Attack in Ocean.
 
 That is what I have learned so far. I am still learning. If you surf in Japan and I have got something wrong, please tell me — I would like to know.
 
+Keep reading:
+
+- [Shall We Practise English Together?](https://jonathanmccallum.com/2026/12/01/shall-we-practise-english-together/)
+- [Suffering, Surfing and Jesus](https://jonathanmccallum.com/2026/10/30/suffering-surfing-and-jesus/)
+- [He Ran to Him](https://jonathanmccallum.com/2026/12/02/he-ran-to-him/)
+
 — Jonathan
 
 Sources: Nippon Surfing Association (日本サーフィン連盟), "Basic Knowledge (Rules & Manners)" ([nsa-surf.org](https://www.nsa-surf.org/basic/manners/)) and "Safety Measures" ([nsa-surf.org](https://www.nsa-surf.org/water-rescue/)) — via [Hokkaido Surf Prep](https://hokkaidosurfprep.com/en/hokkaido-surf-etiquette-before-you-paddle-out/), which re-arranges the NSA pages in English; [Japan Typhoon Season Surf Guide](https://topologica.co/articles/japan-typhoon-season-surf-guide/); [SURF JAPAN 101 Etiquette Q&A](https://www.instagram.com/p/Deb-s24D6Th/) by J-POP (@jpopsurf413).

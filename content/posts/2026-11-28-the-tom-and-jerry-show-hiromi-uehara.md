@@ -50,4 +50,10 @@ Also on YouTube: [watch the official audio](https://www.youtube.com/watch?v=5c8S
 
 Scott Olson — [@scottolsonceo on Instagram](https://www.instagram.com/scottolsonceo/).
 
+Keep reading:
+
+- [Do You Believe in Life After Love?](https://jonathanmccallum.com/2026/11/28/do-you-believe-in-life-after-love/)
+- [Reconcile — Timbreroots and Eve](https://jonathanmccallum.com/2026/11/27/reconcile-timbreroots-and-eve/)
+- [Red Rising — a book I have been reading](https://jonathanmccallum.com/2026/11/28/red-rising-a-book-i-have-been-reading/)
+
 I've done my best to keep this free of AI-made artists. These are real people, and I hope hearing about them is helpful and refreshing.

@@ -13,6 +13,12 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% if translations %}
+{% for t in translations %}
+<link rel="alternate" hreflang="{{ t.lang }}" href="{{ site.url }}{{ t.url }}">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ translations[0].url }}">
+{% endif %}
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{% if title and title != site.title %}{{ title }} — {% endif %}{{ site.title }}">
 <meta property="og:description" content="{{ pageDescription }}">
