@@ -53,8 +53,8 @@ Continuer la lecture :
 
 Les passages ici :
 
-- Luc 15 (SG21): https://www.biblegateway.com/passage/?search=Luc+15&version=SG21
-- Jean 4 (SG21): https://www.biblegateway.com/passage/?search=Jean+4&version=SG21
+- [Luc 15 (SG21)](https://www.biblegateway.com/passage/?search=Luc+15&version=SG21)
+- [Jean 4 (SG21)](https://www.biblegateway.com/passage/?search=Jean+4&version=SG21)
 - Article : https://jonathanmccallum.com/2026/12/02/he-ran-to-him/
 
 Lire cet article en : [English](/2026/12/02/he-ran-to-him/) · [Japanese](/2026/12/02/he-ran-to-him-ja/) · [Basque](/2026/12/02/he-ran-to-him-eu/) · [Spanish](/2026/12/02/he-ran-to-him-es/) · [Hindi](/2026/12/02/he-ran-to-him-hi/) · [Arabic](/2026/12/02/he-ran-to-him-ar/)

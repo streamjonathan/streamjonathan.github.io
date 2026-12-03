@@ -53,8 +53,8 @@ translations:
 
 المقاطع هنا:
 
-- لوقا 15 (ERV-AR): https://www.biblegateway.com/passage/?search=Luke%2015&version=ERV-AR
-- يوحنا 4 (ERV-AR): https://www.biblegateway.com/passage/?search=John%204&version=ERV-AR
+- [لوقا 15 (ERV-AR)](https://www.biblegateway.com/passage/?search=Luke%2015&version=ERV-AR)
+- [يوحنا 4 (ERV-AR)](https://www.biblegateway.com/passage/?search=John%204&version=ERV-AR)
 - المقال: https://jonathanmccallum.com/2026/12/02/he-ran-to-him/
 
 اقرأ هذا بلغات أخرى: [English](/2026/12/02/he-ran-to-him/) · [Japanese](/2026/12/02/he-ran-to-him-ja/) · [Basque](/2026/12/02/he-ran-to-him-eu/) · [Spanish](/2026/12/02/he-ran-to-him-es/) · [French](/2026/12/02/he-ran-to-him-fr/) · [Hindi](/2026/12/02/he-ran-to-him-hi/)

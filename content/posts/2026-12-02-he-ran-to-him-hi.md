@@ -53,8 +53,8 @@ translations:
 
 पद यहाँ:
 
-- लूका 15 (ERV-HI): https://www.biblegateway.com/passage/?search=Luke%2015&version=ERV-HI
-- यूहन्ना 4 (ERV-HI): https://www.biblegateway.com/passage/?search=John%204&version=ERV-HI
+- [लूका 15 (ERV-HI)](https://www.biblegateway.com/passage/?search=Luke%2015&version=ERV-HI)
+- [यूहन्ना 4 (ERV-HI)](https://www.biblegateway.com/passage/?search=John%204&version=ERV-HI)
 - लेख: https://jonathanmccallum.com/2026/12/02/he-ran-to-him/
 
 इसे अन्य भाषाओं में पढ़ें: [English](/2026/12/02/he-ran-to-him/) · [Japanese](/2026/12/02/he-ran-to-him-ja/) · [Basque](/2026/12/02/he-ran-to-him-eu/) · [Spanish](/2026/12/02/he-ran-to-him-es/) · [French](/2026/12/02/he-ran-to-him-fr/) · [Arabic](/2026/12/02/he-ran-to-him-ar/)
