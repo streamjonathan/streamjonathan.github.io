@@ -1,5 +1,5 @@
 ---
-title: "The Centurion's Servant"
+title: "The Centurion's Servant: Just Say the Word — Matthew 8:5-13"
 date: 2026-11-24
 slug: the-centurions-servant
 draft: false
@@ -7,14 +7,14 @@ pillar: 2
 article_number: 48
 passage: "Matthew 8:5-13"
 shareImage: /images/jesus-teachings/article-48-the-centurions-servant.jpg
-description: "A Roman soldier who never set foot in Jesus' house had greater faith than anyone Jesus had found in Israel."
+description: "The centurion's servant was healed when Jesus said the word. Matthew 8:5-13 and Luke 7:1-10 — what Jesus said about great faith, in Capernaum."
 ---
 
 <img src="/images/jesus-teachings/article-48-the-centurions-servant.jpg" alt="The Centurion of Capernaum Begs Jesus to Heal His Servant, by Johannes Ykens" loading="lazy">
 
 *The Centurion of Capernaum Begs Jesus to Heal His Servant, Johannes Ykens (17th century), public domain.*
 
-We all know what it feels like to ask for help for someone we love.
+We all know what it feels like to ask for help for someone we love. This is the story of Jesus healing a centurion's servant in Capernaum.
 
 When Jesus entered Capernaum, a centurion came to him, asking for help. "Lord," he said, "my servant lies at home paralysed, suffering terribly."
 
@@ -26,6 +26,16 @@ When Jesus heard this, he was amazed. "Truly I tell you, I have not found anyone
 
 Then Jesus said to the centurion, "Go! Let it be done just as you believed it would." And his servant was healed at that moment.
 
+This story is told in Matthew 8:5-13 and in Luke 7:1-10.
+
 What did the centurion understand about authority? Why was Jesus amazed? And what would "just say the word" look like in your life?
 
 If you're reading this, would you mind taking a moment to say hello to Jonathan?
+
+Keep reading:
+
+- [The Canaanite Woman](https://jonathanmccallum.com/2026/11/24/the-canaanite-woman/)
+- [The Servant King](https://jonathanmccallum.com/2026/11/24/the-servant-king/)
+- [The Unforgiving Servant](https://jonathanmccallum.com/2026/11/24/the-unforgiving-servant/)
+- [The Paralysed Man Through the Roof](https://jonathanmccallum.com/2026/11/24/the-paralysed-man-through-the-roof/)
+- [The Leper Healed](https://jonathanmccallum.com/2026/11/24/the-leper-healed/)
