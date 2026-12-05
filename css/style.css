@@ -160,6 +160,13 @@ img { display: block; }
 .contact-dropdown__list a:hover { background: var(--chip-bg); }
 .contact-dropdown__note { color: var(--muted); font-size: 0.9rem; }
 .contact-dropdown__legal { margin: 0.5rem 1rem 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+/* Footer: the same Contact menu at the bottom of every page. It opens
+   upward, so the list stays on screen instead of dropping past the end
+   of the page, and the chevron points up while it is shut. */
+.contact-dropdown--footer { display: inline-block; margin: 0.75rem 0; }
+.contact-dropdown--footer .contact-dropdown__body { top: auto; right: auto; bottom: calc(100% + 0.5rem); left: 0; }
+.contact-dropdown--footer .contact-dropdown__chevron { transform: rotate(180deg); }
+.contact-dropdown--footer[open] .contact-dropdown__chevron { transform: rotate(0deg); }
 main ul { padding-left: 1.25rem; }
 main li { margin: 0.4rem 0; }
 main li a { padding: 0.15rem 0; }
