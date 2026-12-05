@@ -28,8 +28,10 @@ He had done everything right. He had stayed. He had worked. And he was standing 
 
 But the father went out to him too. The same father who ran down the road to the younger son now walked out into the field to the older one.
 
+<blockquote class="scripture">
 "My son," the father said, "you are always with me, and everything I have is yours. But we had to celebrate and be glad, because this brother of yours was dead and is alive again; he was lost and is found."
 — Luke 15:31-32 (NIV)
+</blockquote>
 
 That is how the story ends. Jesus never tells us whether the older brother went in.
 
