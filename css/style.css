@@ -126,6 +126,40 @@ img { display: block; }
 }
 .social-dropdown__list a { display: block; padding: 0.6rem 1rem; text-decoration: none; }
 .social-dropdown__list a:hover { background: var(--chip-bg); }
+
+/* Contact: one glowing dropdown in the header for every way to reach
+   Jonathan — email, note, suggest, story, interviews, comments. Plain
+   <details>, so it works with no JavaScript; the script only shuts it
+   on a tap outside or Escape. The email link is built by contact.js,
+   so the address never appears in the page source. */
+.site-header__actions { display: flex; gap: 0.5rem; align-items: center; }
+.contact-dropdown { position: relative; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 1rem; }
+.contact-dropdown__button {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.5rem 0.75rem; min-height: 2.75rem;
+  border: 1px solid var(--link); border-radius: 0.75rem;
+  background: var(--field-bg); color: var(--text); cursor: pointer;
+  font: 600 0.95rem system-ui, -apple-system, "Segoe UI", sans-serif;
+  box-shadow: var(--glow-soft);
+  list-style: none;
+}
+.contact-dropdown__button::-webkit-details-marker { display: none; }
+.contact-dropdown__button:hover, .contact-dropdown__button:focus-visible { box-shadow: var(--glow-strong); }
+.contact-dropdown__chevron { display: inline-block; color: var(--link); transition: transform .2s ease; }
+.contact-dropdown[open] .contact-dropdown__chevron { transform: rotate(180deg); }
+.contact-dropdown__body {
+  position: absolute; right: 0; top: calc(100% + 0.5rem); z-index: 30;
+  width: min(22rem, calc(100vw - 2rem));
+  background: var(--bg);
+  border: 1px solid var(--link); border-radius: 0.75rem;
+  box-shadow: var(--glow-soft);
+  padding: 0.5rem 0;
+}
+.contact-dropdown__list { margin: 0; padding: 0; list-style: none; }
+.contact-dropdown__list a { display: block; padding: 0.6rem 1rem; text-decoration: none; }
+.contact-dropdown__list a:hover { background: var(--chip-bg); }
+.contact-dropdown__note { color: var(--muted); font-size: 0.9rem; }
+.contact-dropdown__legal { margin: 0.5rem 1rem 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
 main ul { padding-left: 1.25rem; }
 main li { margin: 0.4rem 0; }
 main li a { padding: 0.15rem 0; }
@@ -169,6 +203,7 @@ blockquote { border-left: 3px solid var(--link); margin-left: 0; padding-left: 1
 .jesus-words { color: var(--link); }
 .other-words { color: #b08d57; }
 .jonathan-comment { color: var(--muted); font-style: italic; }
+.scripture-inline { color: var(--link); }
 code { font-size: 0.9em; }
 pre { overflow-x: auto; background: var(--code-bg); padding: 0.75rem; }
 /* The chat is the entrance: big box, one clear button, try-it chips. */
@@ -671,7 +706,7 @@ button[type="submit"] {
 .js-fade [data-fade].is-visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .js-fade [data-fade] { opacity: 1; transform: none; transition: none; }
-  .social-dropdown__chevron, .comments-dropdown__chevron { transition: none; }
+  .social-dropdown__chevron, .comments-dropdown__chevron, .contact-dropdown__chevron { transition: none; }
 }
 /* Instagram musician cards (music-and-faith): a plain link with a small
    local photo — no Instagram embed, no third-party script, nothing loads

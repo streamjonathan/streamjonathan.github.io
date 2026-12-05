@@ -4,7 +4,7 @@ slug: privacy
 original_url: https://jonathanmccallum.com/privacy/
 ---
 
-This site is run by Jonathan McCallum, who lives in the Basque Country. It is a small personal site: writing, and a chat that answers from that writing. There are no accounts to create here, no advertising, and nothing for sale. Anonymous visit counts are described below, under Analytics. It follows European privacy law (GDPR) for all visitors, wherever they are in the world.
+This site is run by Jonathan McCallum, who lives in the Basque Country. It is a small personal site: writing, and a chat that answers from that writing. There are no accounts to create here, no advertising, and nothing for sale. This site uses no analytics at all — it does not count visits or see which pages people read. It follows European privacy law (GDPR) for all visitors, wherever they are in the world.
 
 If you need to ask about anything on this page, or about your personal data, write to Jonathan at <a href="#" data-contact-email data-contact-email-text>Email me</a>. You can also message him on [Instagram](https://www.instagram.com/jonamccallum) or [Threads](https://www.threads.com/@jonamccallum).
 
@@ -59,9 +59,11 @@ Search runs entirely on your own device. Nothing you search for is sent anywhere
 
 A YouTube video only loads if you tap play on it. Until then, no video is loaded and nothing is sent to YouTube.
 
+A few pages carry players from other services, which load when you open the page: Spotify players on the music articles and the Music page, a Vimeo player on the Discovering the Maker article, and Instagram posts on two articles. Those players come from Spotify, Vimeo and Instagram, and those companies may set their own cookies. See their privacy policies: [Spotify](https://www.spotify.com/legal/privacy-policy/), [Vimeo](https://vimeo.com/privacy), [Instagram](https://privacycenter.instagram.com/policy/).
+
 ### Analytics
 
-This site uses Google Analytics (GA4) to count anonymous visits and see which pages people read. It does not identify you. You can opt out with Google's opt-out add-on, or by refusing cookies in the cookie settings below.
+This site uses no analytics. It does not count visits, it does not see which pages people read, and it does not use Google Analytics or any other visitor tracking.
 
 ## Cookies
 
@@ -117,4 +119,4 @@ This is a personal website. Everything here is Jonathan's own writing and his ow
 
 ## Changes
 
-This page will be updated if anything about the site changes. Last updated 2 December 2026.
+This page will be updated if anything about the site changes. Last updated 4 December 2026.
