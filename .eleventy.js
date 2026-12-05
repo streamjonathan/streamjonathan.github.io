@@ -138,6 +138,158 @@ module.exports = function (eleventyConfig) {
   );
 
   // ---------------------------------------------------------------------------
+  // Browse panel (side tab): every published post, grouped by category and
+  // by language, rendered into the header panel at build time. No
+  // client-side fetch, no tracking — the lists are plain links in the
+  // page, hidden until the reader opens the panel.
+  //
+  // Categories are DERIVED, not hand-tagged: posts carry no category
+  // front matter. Parable / Jesus-teaching posts carry `pillar:` (the
+  // 2026-11-24 series); the rest go through a small curated map for the
+  // clear cases, then keyword rules on the slug, and anything left
+  // falls under Life. To move a post, add its base slug (the English
+  // slug, without any -xx language suffix) to BROWSE_CATEGORIES.
+  // Languages come from the slug suffix (-ja, -es, -fr, -eu …), checked
+  // against the post's own `translations:` list first when it has one.
+  // ---------------------------------------------------------------------------
+  const BROWSE_CATEGORY_ORDER = ["Faith in Jesus", "Music", "Books", "Life"];
+  const BROWSE_LANGUAGE_ORDER = ["en", "ja", "es", "fr", "eu"];
+  const BROWSE_LANGUAGE_NAMES = {
+    am: "Amharic", ar: "Arabic", bn: "Bengali", zh: "Chinese",
+    en: "English", eu: "Basque", fr: "French", de: "German",
+    hi: "Hindi", id: "Indonesian", ja: "Japanese", ko: "Korean",
+    mr: "Marathi", pt: "Portuguese", pa: "Punjabi", ru: "Russian",
+    es: "Spanish", te: "Telugu", tr: "Turkish", ur: "Urdu",
+    vi: "Vietnamese",
+  };
+  // Slugs whose trailing -xx looks like a language code but is part of
+  // the English title. "Before Abraham Was, I Am" (John 8:58) ends in
+  // "-am" — that is "I am", not Amharic.
+  const BROWSE_LANGUAGE_FALSE_POSITIVES = {
+    "before-abraham-was-i-am": true,
+  };
+  const BROWSE_CATEGORIES = {
+    // Faith in Jesus — the clear cases the keyword rules miss.
+    "he-ran-to-him": "Faith in Jesus",
+    "the-older-brother": "Faith in Jesus",
+    "discovering-the-maker": "Faith in Jesus",
+    "parallel-worlds": "Faith in Jesus",
+    "not-allegory-exactly": "Faith in Jesus",
+    "how-a-stable-holds-more-than-we-could-ever-imagine": "Faith in Jesus",
+    "to-believe-in-the-one-he-has-sent": "Faith in Jesus",
+    // Music — song and artist posts the keyword rules miss.
+    "do-you-believe-in-life-after-love": "Music",
+    "keeping-score": "Music",
+    "mary-beth-dawson": "Music",
+    "grace-graber": "Music",
+    // Books — a book or poem post the keyword rules miss.
+    "the-man-from-snowy-river": "Books",
+    "have-you-read-these-books-by-c-s-lewis": "Books",
+  };
+  const BROWSE_FAITH_WORDS = [
+    "jesus", "god", "faith", "prayer", "bible", "gospel", "parable",
+    "christ", "church", "psalm", "prodigal", "sermon", "lord",
+    "holy", "spirit", "scripture", "theology", "narnia", "lewis",
+    "aslan", "centurion", "shepherd", "zacchaeus", "grace",
+    "forgiveness", "eternity", "heaven", "disciple",
+  ];
+  const BROWSE_MUSIC_WORDS = [
+    "music", "song", "singer", "band", "album", "playlist",
+    "piano", "guitar", "concert", "spotify", "soundcloud",
+    "hiromi", "timbreroots", "sonreal", "cher", "sleepy-sound",
+  ];
+  const BROWSE_BOOK_WORDS = [
+    "book", "novel", "reading", "red-rising", "sunrise", "reaping",
+    "twain", "tolkien", "author", "poem", "poetry",
+  ];
+  function browseBaseSlug(slug) {
+    // Strip a trailing language code, if the slug carries one.
+    const m = String(slug || "").match(/-([a-z]{2})$/);
+    if (m && BROWSE_LANGUAGE_NAMES[m[1]] && !BROWSE_LANGUAGE_FALSE_POSITIVES[slug]) {
+      return String(slug).slice(0, -(m[1].length + 1));
+    }
+    return String(slug || "");
+  }
+  function browseCategory(post) {
+    const d = post.data || {};
+    // Parable / Jesus-teaching posts carry a pillar number.
+    if (d.pillar) return "Faith in Jesus";
+    const base = browseBaseSlug(d.slug || "").toLowerCase();
+    if (BROWSE_CATEGORIES[base]) return BROWSE_CATEGORIES[base];
+    if (BROWSE_FAITH_WORDS.some((w) => base.includes(w))) return "Faith in Jesus";
+    if (BROWSE_MUSIC_WORDS.some((w) => base.includes(w))) return "Music";
+    if (BROWSE_BOOK_WORDS.some((w) => base.includes(w))) return "Books";
+    return "Life";
+  }
+  function browseLanguage(post) {
+    const d = post.data || {};
+    // The post's own translations list names its language exactly:
+    // find this post's URL in the list.
+    if (Array.isArray(d.translations)) {
+      const mine = d.translations.find((t) => t.url === post.url);
+      if (mine && BROWSE_LANGUAGE_NAMES[mine.lang]) return mine.lang;
+    }
+    const slug = String(d.slug || "");
+    const m = slug.match(/-([a-z]{2})$/);
+    if (m && BROWSE_LANGUAGE_NAMES[m[1]] && !BROWSE_LANGUAGE_FALSE_POSITIVES[slug]) {
+      return m[1];
+    }
+    return "en";
+  }
+  function browseGroups(api, keyFn, nameFn, orderFn) {
+    const posts = api
+      .getFilteredByGlob("content/posts/*.md")
+      .filter((post) => !post.data.draft)
+      .map((post) => ({
+        title: post.data.title,
+        url: post.url,
+        date: post.date,
+        group: keyFn(post),
+      }))
+      .sort((a, b) => {
+        const d = new Date(b.date) - new Date(a.date);
+        return d !== 0 ? d : String(a.title).localeCompare(String(b.title));
+      });
+    const byGroup = {};
+    posts.forEach((p) => {
+      (byGroup[p.group] = byGroup[p.group] || []).push({
+        title: p.title,
+        url: p.url,
+        date: p.date,
+      });
+    });
+    return Object.keys(byGroup)
+      .sort(orderFn)
+      .map((key) => ({ name: nameFn(key), code: key, posts: byGroup[key] }));
+  }
+  eleventyConfig.addCollection("browseByCategory", (api) =>
+    browseGroups(
+      api,
+      browseCategory,
+      (key) => key,
+      (a, b) =>
+        BROWSE_CATEGORY_ORDER.indexOf(a) - BROWSE_CATEGORY_ORDER.indexOf(b)
+    )
+  );
+  eleventyConfig.addCollection("browseByLanguage", (api) =>
+    browseGroups(
+      api,
+      browseLanguage,
+      (code) => BROWSE_LANGUAGE_NAMES[code] || code,
+      (a, b) => {
+        const ia = BROWSE_LANGUAGE_ORDER.indexOf(a);
+        const ib = BROWSE_LANGUAGE_ORDER.indexOf(b);
+        if (ia !== -1 && ib !== -1) return ia - ib;
+        if (ia !== -1) return -1;
+        if (ib !== -1) return 1;
+        return (BROWSE_LANGUAGE_NAMES[a] || a).localeCompare(
+          BROWSE_LANGUAGE_NAMES[b] || b
+        );
+      }
+    )
+  );
+
+  // ---------------------------------------------------------------------------
   // Transform 1: YouTube links and iframes become tap-to-load facades.
   // No third-party script or iframe loads until the reader taps play; the
   // iframe then comes from youtube-nocookie.com. A tiny inline click handler

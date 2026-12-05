@@ -167,6 +167,64 @@ img { display: block; }
 .contact-dropdown--footer .contact-dropdown__body { top: auto; right: auto; bottom: calc(100% + 0.5rem); left: 0; }
 .contact-dropdown--footer .contact-dropdown__chevron { transform: rotate(180deg); }
 .contact-dropdown--footer[open] .contact-dropdown__chevron { transform: rotate(0deg); }
+/* Browse: the side panel with every post by category and by language.
+   Opens from the "Browse" button in the header. Slides in from the
+   right on larger screens, full-screen overlay on phones. The lists
+   are plain links, rendered at build time — nothing to fetch. */
+#browse-open {
+  border: 1px solid var(--link); border-radius: 0.75rem;
+  background: var(--field-bg); color: var(--text);
+  font: 600 0.95rem system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 0.5rem 0.75rem; min-height: 2.75rem; cursor: pointer;
+  box-shadow: var(--glow-soft);
+}
+#browse-open:hover, #browse-open:focus-visible { box-shadow: var(--glow-strong); }
+#browse-overlay {
+  position: fixed; inset: 0; z-index: 60;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex; justify-content: flex-end;
+}
+#browse-overlay[hidden] { display: none; }
+.browse-panel {
+  width: min(26rem, 100vw); height: 100vh; height: 100dvh; overflow-y: auto;
+  background: var(--bg); color: var(--text);
+  border-left: 1px solid var(--link);
+  padding: 1rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  animation: browse-slide-in .25s ease;
+}
+@keyframes browse-slide-in { from { transform: translateX(100%); } to { transform: translateX(0); } }
+.browse-panel__head {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+}
+.browse-panel__head h2 { margin: 0; }
+#browse-close {
+  border: 0; background: none; color: var(--muted);
+  font: 1.5rem/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-width: 2.75rem; min-height: 2.75rem; cursor: pointer;
+}
+.browse-panel__note { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 0; }
+.browse-panel h3 { margin-top: 1.5rem; }
+.browse-group { margin: 0.5rem 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.browse-group summary {
+  font-family: "Fraunces", Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-weight: 600; font-size: 1.1rem; cursor: pointer;
+  padding: 0.6rem 0; list-style: none;
+}
+.browse-group summary::-webkit-details-marker { display: none; }
+.browse-group summary::before { content: "▸ "; color: var(--link); }
+.browse-group[open] summary::before { content: "▾ "; }
+.browse-group__count { color: var(--muted); font-size: 0.95rem; }
+.browse-group ul { margin: 0 0 0.5rem; padding-left: 1.25rem; list-style: none; }
+.browse-group li { margin: 0; }
+.browse-group li a {
+  display: block; padding: 0.45rem 0; text-decoration: none;
+  font-family: "Newsreader", Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-size: 1.0625rem;
+}
+.browse-group li a:hover { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) {
+  .browse-panel { animation: none; }
+}
 main ul { padding-left: 1.25rem; }
 main li { margin: 0.4rem 0; }
 main li a { padding: 0.15rem 0; }
