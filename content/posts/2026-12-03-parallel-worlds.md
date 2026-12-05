@@ -17,7 +17,7 @@ What struck me was the scale of it. The numbers are so large they stop meaning m
 
 *Webb's First Deep Field, galaxy cluster SMACS 0723. Image: NASA, ESA, CSA, STScI. [See it on NASA's site](https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image/).*
 
-Kaku himself is not a Christian. He calls himself an agnostic. But even he writes about the order in the universe, and about a mind behind it. Readers in Japan have noticed the same thing in his later book, The God Equation — that the physicists who study the universe most closely keep finding a design that points past itself.
+Kaku himself says he is not a Christian — he calls himself an agnostic. And then he writes a whole book that keeps pointing at a Maker. He keeps coming back to the order in the universe, and a mind behind it, and it reads like a gentle nudge: come and look. From what he says, he certainly encourages me toward faith in an all wonderful God — seen, in my opinion, best as Jesus. Paul puts it this way: <span class="scripture-inline">"For in him all things were created... all things have been created through him and for him. He is before all things, and in him all things hold together."</span> (Colossians 1:16-17, NIV)
 
 I found something else in Japan too. A Japanese Christian site, [konkyo.org](http://www.konkyo.org/Nihongo/11%e3%82%ad%e3%83%aa%e3%82%b9%e3%83%88%e6%95%99%e3%81%ae%e5%93%b2%e5%ad%a6), takes the multiverse head on. It says that even if our universe is one of many, the whole multiverse would still need a beginning — and a beginning needs a cause. Other universes cannot be seen or tested. In the end, it says, you believe in a designer, or you believe in chance without evidence. Either way, you believe.
 
@@ -26,10 +26,6 @@ That is where my mind kept going back to Jesus.
 John writes:
 
 <blockquote class="scripture">"In the beginning was the Word, and the Word was with God, and the Word was God... Through him all things were made; without him nothing was made that has been made." — John 1:1, 3 (NIV)</blockquote>
-
-Paul writes the same thing about Jesus:
-
-<blockquote class="scripture">"For in him all things were created... all things have been created through him and for him. He is before all things, and in him all things hold together." — Colossians 1:16-17 (NIV)</blockquote>
 
 If there are other worlds, that does not make this one smaller. It makes the Maker bigger. Here is the heart of it: the Maker did not stay far away. He stepped into this world, into our history, as Jesus. He came to find us here.
 
