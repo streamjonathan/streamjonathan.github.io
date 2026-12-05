@@ -37,6 +37,8 @@ That is how the story ends. Jesus never tells us whether the older brother went 
 
 Maybe that is the point. You can be lost in a far country, and you can be lost at home, doing everything right and keeping count of it. The father goes out to both. The question is the same for both sons: will you come in?
 
+We are both brothers in many ways. There are days we are the younger son, walking away. And there are days we are the older one, staying home, doing everything right, and keeping count. Jesus told the story about two sons, but he was talking about one heart — ours.
+
 Which brother do you recognise in yourself?
 
 If you're reading this, would you mind taking a moment to say hello to Jonathan?
