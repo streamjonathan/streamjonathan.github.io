@@ -277,6 +277,39 @@ document.addEventListener("click", function (e) {
   });
 })();
 
+// Browse panel: the "Browse" button in the header opens a slide-in
+// panel with every post by category and by language. It shuts on the
+// close button, a tap on the dimmed area outside the panel, or Escape.
+// The lists are rendered into the page at build time, so the panel
+// works with no network and no tracking. Focus goes to the close
+// button on open and back to the Browse button on close.
+(function () {
+  var openBtn = document.getElementById("browse-open");
+  var overlay = document.getElementById("browse-overlay");
+  if (!openBtn || !overlay) return;
+  var closeBtn = document.getElementById("browse-close");
+  var lastFocus = null;
+  function open() {
+    lastFocus = document.activeElement;
+    overlay.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (closeBtn) closeBtn.focus();
+  }
+  function close() {
+    overlay.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  openBtn.addEventListener("click", open);
+  if (closeBtn) closeBtn.addEventListener("click", close);
+  overlay.addEventListener("click", function (e) {
+    if (e.target === overlay) close();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !overlay.hidden) close();
+  });
+})();
+
 // Glowing dropdowns (Connect on the homepage, Contact in the header, Comments under articles):
 // a tap outside, or Escape, shuts an open one. The panels themselves
 // are plain <details>, so they open and shut with no JavaScript at all.
