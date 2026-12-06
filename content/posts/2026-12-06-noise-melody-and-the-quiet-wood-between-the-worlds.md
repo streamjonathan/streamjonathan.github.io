@@ -49,6 +49,24 @@ This is NOT a prediction if I will, or if you will, like the movie. I'm just hap
 
 *Greta Gerwig on set, by the camera. Credit: Netflix, behind the scenes on Narnia: The Magician's Nephew.*
 
+<img src="/images/narnia-bts-jadis-digory-horseback.webp" alt="Jadis and Digory on horseback, behind the scenes on Narnia: The Magician's Nephew" loading="lazy">
+
+*Jadis and Digory on horseback, behind the scenes.*
+
+<img src="/images/narnia-bts-digory-mother-bus.jpeg" alt="Digory with his mother by a red bus, behind the scenes on Narnia: The Magician's Nephew" loading="lazy">
+
+*Digory with his mother by a red bus, behind the scenes.*
+
+<img src="/images/narnia-bts-rubble-street.jpeg" alt="Digory, Uncle Andrew and Polly in the rubble street, behind the scenes on Narnia: The Magician's Nephew" loading="lazy">
+
+*Digory, Uncle Andrew and Polly in the rubble street, behind the scenes.*
+
+<img src="/images/narnia-bts-polly-digory-running.png" alt="Polly and Digory running through the rubble street, behind the scenes on Narnia: The Magician's Nephew" loading="lazy">
+
+*Polly and Digory running through the rubble street, behind the scenes.*
+
+*Photos: Netflix, via Collider's Winter Preview — see the original at [tbreak](https://tbreak.com/narnia-magicians-nephew-digory-polly-behind-the-scenes/).*
+
 <p class="dc-gold">I'm not sure if The Magician's Nephew, the Greta Gerwig version, will even try to capture some of these themes that are deeply there, intertwined with what C.S. Lewis was all about. The Space Trilogy, Perelandra — the Wood between the Worlds is a place where you can go into.</p>
 
 <p class="dc-silver">In The Magician's Nephew, Digory and Polly find a wood between one world and the next. Pools of still water. Trees overhead. Light coming down green and soft. The quietest place in all the books.</p>
