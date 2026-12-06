@@ -23,6 +23,8 @@ Press play and listen along. The first stanza repeats, so you can learn it too.
 
 *Listen on loop — first stanza, 10 times through.*
 
+The sound keeps playing even after you close this page. Stop it from your phone's player.
+
 ### The first stanza
 
 > There was movement at the station, for the word had passed around
