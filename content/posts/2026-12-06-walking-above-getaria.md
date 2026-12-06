@@ -3,15 +3,13 @@ title: "Walking above Getaria"
 date: 2026-12-06
 slug: walking-above-getaria
 draft: false
-description: "Sunday 6 December. I started in Getaria and headed up the trail, aiming for over 5 kilometres an hour."
+description: "Sunday 6 December, up the trail, aiming for over 5 kilometres an hour."
 shareImage: /images/walk-getaria-above.jpg
 ---
 
-Sunday 6 December. I started in Getaria and headed up the trail, aiming for over 5 kilometres an hour.
+<p class="dc-gold">Sunday 6 December, up the trail, aiming for over 5 kilometres an hour. Past the geese, thinking of the ducks instead, the ducks are always pondering. Then past the sheep, the cows bellowing, the horses, the dogs out on the trail.</p>
 
 <img src="/images/walk-01-geese.gif" alt="Animated map — geese" loading="lazy">
-
-<p class="dc-silver">Walking past the geese. Thinking of the ducks instead. The ducks are always pondering.</p>
 
 <blockquote class="scripture">
 "My sheep listen to my voice; I know them, and they follow me."
@@ -20,15 +18,15 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-02-geese-ducks.gif" alt="Animated map — geese and ducks" loading="lazy">
 
-<p class="dc-bronze">Then it strikes me. The geese can be pondering as well. So geese and ducks pondering together.</p>
+<p class="dc-silver">Then it strikes me. The geese can be pondering as well. So geese and ducks pondering together.</p>
 
 <img src="/images/walk-03-horses.gif" alt="Animated map — horses" loading="lazy">
 
-<p class="dc-gold">10:43. The cows are bellowing. And now the horses. Beautiful.</p>
+<p class="dc-bronze">10:43. Beautiful.</p>
 
 <img src="/images/walk-04-vines-selfie.gif" alt="Animated map — selfie among the vines" loading="lazy">
 
-<p class="dc-silver">10:44. On the trail, smiling. The vines are turning yellow.</p>
+<p class="dc-gold">10:44. On the trail, smiling. The vines are turning yellow.</p>
 
 <img src="/images/walk-05-vines-selfie-2.gif" alt="Animated map — selfie among the vines" loading="lazy">
 
@@ -40,19 +38,19 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-07-coast-selfie.gif" alt="Animated map — selfie with the coast behind" loading="lazy">
 
-<p class="dc-bronze">10:57. Up high now. The coast behind me.</p>
+<p class="dc-silver">10:57. Up high now. The coast behind me.</p>
 
 <img src="/images/walk-08-sea-view.gif" alt="Animated map — sea, fields and houses below" loading="lazy">
 
-<p class="dc-gold">10:57. The sea, the fields, the houses below. All of it from up here.</p>
+<p class="dc-bronze">10:57. The sea, the fields, the houses below. All of it from up here.</p>
 
 <img src="/images/walk-09-getaria-above.gif" alt="Animated map — Getaria below" loading="lazy">
 
-<p class="dc-silver">11:02. Getaria below, and San Antón rising out of the sea.</p>
+<p class="dc-gold">11:02. Getaria below, San Antón rising out of the sea.</p>
 
 <img src="/images/walk-10-panorama.gif" alt="Animated map — the whole coast" loading="lazy">
 
-<p class="dc-bronze">11:02. The whole coast from up here. Getaria small in the distance.</p>
+<p class="dc-silver">The whole coast from up here.</p>
 
 <img src="/images/walk-11-woods-selfie.gif" alt="Animated map — selfie on a wooded trail" loading="lazy">
 
@@ -60,7 +58,7 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-12-panting.gif" alt="Animated map — panting along the trail" loading="lazy">
 
-<p class="dc-gold">As I pant along walking, trying to keep up with the pace I set on the Strava app — anyway, none of that really matters, except that I'm out of breath and describing the landscape in my mind, placing this in audio notes here, so you're reading what I'm saying as I pant along.</p>
+<p class="dc-bronze">As I pant along walking, trying to keep up with the pace I set on the Strava app — anyway, none of that really matters, except that I'm out of breath and describing the landscape in my mind, placing this in audio notes here, so you're reading what I'm saying as I pant along.</p>
 
 <blockquote class="scripture">
 "Come to me, all you who are weary and burdened, and I will give you rest."
@@ -69,7 +67,7 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-13-ocean.gif" alt="Animated map — the vastness of the ocean" loading="lazy">
 
-<p class="dc-silver">I'm looking at the vastness of the ocean and it really doesn't look like it's going to end. It reminds me of the love of Jesus that doesn't seem to ever want to give up on me, on you, on anybody.</p>
+<p class="dc-gold">I'm looking at the vastness of the ocean and it really doesn't look like it's going to end. It reminds me of the love of Jesus that doesn't seem to ever want to give up on me, on you, on anybody.</p>
 
 <blockquote class="scripture">
 "Give thanks to the LORD, for he is good. His love endures forever."
@@ -78,7 +76,7 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-14-slippery-joggers.gif" alt="Animated map — slippery joggers, the clear path" loading="lazy">
 
-<p class="dc-bronze">I try not to slip on my slippery joggers. And I look down, and I think life sometimes is a bit like that. We're looking down, with hazards. Yet mostly it's good to just look up where I'm going, keep on going straight ahead, find the clear path. And it might sound overly philosophical, dumb to say, yet life is looking at the clearest path. That path is not my own ideas, or even someone else's plan for the best way to live, the newest idea, the most fulfilling satisfaction of filling up oneself. It's a person. It's Jesus, and he brings everyone along. I can't help but think that he's just full of life, the fullness of beauty, the fullness of a celebration. My heart bursts with that hope, with that joy. And still I look down. I look back up. Life is a bit like that.</p>
+<p class="dc-silver">I try not to slip on my slippery joggers. I look down, and life sometimes is a bit like that, looking down with hazards. Yet mostly it's good to just look up where I'm going, keep on going straight ahead, find the clear path. That path is not my own ideas, or someone else's plan for the best way to live. It's a person. It's Jesus, and he brings everyone along. He's just full of life, the fullness of beauty, the fullness of a celebration. My heart bursts with that hope, with that joy. And still I look down. I look back up. Life is a bit like that.</p>
 
 <blockquote class="scripture">
 "Your word is a lamp for my feet, a light on my path."
@@ -92,7 +90,7 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-15-pace.gif" alt="Animated map — pace above the set limit" loading="lazy">
 
-<p class="dc-gold">I noticed that my pace is above the set limit and I'm thankful for that. Also aware that it's taken me over a year to even get back to this level of fitness. And no one really cares, except, you know, those that do care. Yet the point isn't really to make people care about me. It's to see how I can love and care and look out for others. This is a constant reminder of the way Jesus pushes my heart to look outward.</p>
+<p class="dc-bronze">I noticed that my pace is above the set limit and I'm thankful for that. Also aware that it's taken me over a year to even get back to this level of fitness. And no one really cares, except, you know, those that do care. Yet the point isn't really to make people care about me. It's to see how I can love and care and look out for others. This is a constant reminder of the way Jesus pushes my heart to look outward.</p>
 
 <blockquote class="other-words">
 "Look for yourself, and you will find in the long run only hatred, loneliness, despair, rage, ruin, and decay. But look for Christ and you will find Him, and with Him everything else thrown in."
@@ -101,7 +99,7 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-16-jog-starts.gif" alt="Animated map — the jog starts" loading="lazy">
 
-<p class="dc-silver">At this point I started to jog, and let's make something special about this part. I'm writing something as I'm jogging, which is probably a silly idea. Probably okay though, because I'm looking at where I'm going and not looking at the phone, and I like that about being able to talk and speak. And I know that my voice maybe will be read and maybe other people can relate. I find the Christian life, the following Jesus life, incredibly challenging, and I mean that in the most best loving way. I think it is meant to be challenging. It's the way of dying to self and finding eternity in Christ in us, the living Christ.</p>
+<p class="dc-gold">At this point I started to jog, and let's make something special about this part. I'm voice writing as I'm jogging, which is probably a silly idea. Probably okay though, because I'm looking at where I'm going and not looking at the phone, and I like that about being able to talk and speak. And I know that my voice maybe will be read and maybe other people can relate. I find the Christian life, the following Jesus life, incredibly challenging, and I mean that in the most best loving way. I think it is meant to be challenging. It's the way of dying to self and finding eternity in Christ in us, the living Christ.</p>
 
 <blockquote class="scripture">
 "Whoever wants to be my disciple must deny themselves and take up their cross daily and follow me."
@@ -130,7 +128,7 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-17-lookout-stars.gif" alt="Animated map — the lookout, stars" loading="lazy">
 
-<p class="dc-bronze">This is a lookout. Our family drove up here many years ago, I think it was around this time of year, and we looked up at the stars. It was a beautiful picnic evening dinner, looking at the stars.</p>
+<p class="dc-silver">This is a lookout. Our family drove up here many years ago, I think it was around this time of year, and we looked up at the stars. It was a beautiful picnic evening dinner, looking at the stars.</p>
 
 <blockquote class="other-words">
 "I believe in Christianity as I believe that the sun has risen, not only because I see it, but because by it I see everything else."
@@ -143,7 +141,7 @@ Sunday 6 December. I started in Getaria and headed up the trail, aiming for over
 
 <img src="/images/walk-19-strava-totals.gif" alt="Animated map — Strava totals" loading="lazy">
 
-<p class="dc-gold">11:49. Bit of a walk. 6.0 kilometres, 247 metres up, 11:04 a kilometre — above the aim of over 5 an hour.</p>
+<p class="dc-bronze">11:49. Bit of a walk. 6.0 kilometres, 247 metres up, 11:04 a kilometre, above the aim of over 5 an hour.</p>
 
 <p><em>[TO BE FILLED IN WHEN THE WALK ENDS: what I was thinking about at the end.]</em></p>
 
