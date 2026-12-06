@@ -143,7 +143,12 @@ shareImage: /images/walk-getaria-above.jpg
 
 <p class="dc-bronze">11:49. Bit of a walk. 6.0 kilometres, 247 metres up, 11:04 a kilometre, above the aim of over 5 an hour.</p>
 
-<p><em>[TO BE FILLED IN WHEN THE WALK ENDS: what I was thinking about at the end.]</em></p>
+<p class="dc-gold">It is fun to live in a place this beautiful. And it gives me the chance to set my mind on heavenly moments. Jesus is going to make all things new.</p>
+
+<blockquote class="scripture">
+"I am making everything new!"
+— <a href="https://www.biblegateway.com/passage/?search=Revelation%2021%3A5&version=NIV">Revelation 21:5, NIV</a>
+</blockquote>
 
 **Keep reading:** [The Good Shepherd](/2026/12/02/the-good-shepherd/) · [Who Is My Neighbour?](/2026/12/06/who-is-my-neighbour/) · [The Parables of Jesus, in Plain Words](/2026/12/04/the-parables-of-jesus/)
 
