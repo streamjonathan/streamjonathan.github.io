@@ -25,6 +25,7 @@ These three sit together in Luke 15. Jesus told them all on the same day, to the
 - [The Lost Sheep: He Leaves the Ninety-Nine](/2026/11/24/the-lost-sheep/) — He leaves the ninety-nine and goes after the one that is lost. (Luke 15:3-7)
 - [The Lost Coin: She Sweeps the Whole House](/2026/11/24/the-lost-coin/) — She lights a lamp, sweeps the house, and searches until she finds it. (Luke 15:8-10)
 - [The Prodigal Son](/2026/11/24/the-prodigal-son/) — While he was still far off, his father saw him, ran to him, and kissed him. (Luke 15:11-32)
+- [The Older Brother: He Stayed Home — and Was Lost Too](/2026/12/05/the-older-brother/) — He stayed home and did everything right — and he would not come in to the party. (Luke 15:25-32)
 
 ## How the kingdom grows
 
@@ -39,6 +40,7 @@ Small beginnings. A seed, a pinch of yeast, a field with something buried in it.
 ## Mercy, and who counts as a neighbour
 
 - [The Good Samaritan](/2026/11/24/the-good-samaritan/) — A priest passes by. A Levite passes by. Then a Samaritan stops. (Luke 10:25-37)
+- [Who Is My Neighbour?](/2026/12/06/who-is-my-neighbour/) — He asked who his neighbour was. Jesus answered with a story — and turned the question around. (Luke 10:25-37)
 - [The Unforgiving Servant](/2026/11/24/the-unforgiving-servant/) — A king forgives a debt that could never be repaid — and the forgiven man will not forgive a small one. (Matthew 18:21-35)
 - [The Pharisee and the Tax Collector](/2026/11/24/the-pharisee-and-the-tax-collector/) — One man thanks God he is not like other men. The other will not even lift his eyes to heaven. (Luke 18:9-14)
 - [The Workers in the Vineyard](/2026/11/24/the-workers-in-the-vineyard/) — The men hired at five in the evening were paid the same as the men who worked all day. (Matthew 20:1-16)
