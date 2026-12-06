@@ -11,8 +11,6 @@ shareImage: /images/ayako-miura-cover.jpg
 
 <img src="/images/ayako-miura-cover.jpg" alt="The cover of The Wind Is Howling by Ayako Miura, showing Ayako Miura's portrait" loading="lazy">
 
-*My own copy, photographed at home.*
-
 This is my own copy, photographed at home. It is a Hodder Christian paperback, with a foreword by Michael Griffiths. The book is the autobiography of Ayako Miura, a Japanese novelist. It tells how she became a Christian. It is only 190 pages, and it is one of the most honest books I have read.
 
 <p class="dc-silver">Ayako Miura was born in Asahikawa, in Hokkaido, in 1922. She became a teacher at seventeen. During the war she taught her pupils to give their lives for the emperor. Then Japan was defeated, and she saw that what she had taught them was wrong. She left teaching. She had no faith left in anything. She called herself a nihilist, and she tried to take her own life.</p>
