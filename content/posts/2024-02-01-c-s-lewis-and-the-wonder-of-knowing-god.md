@@ -8,7 +8,7 @@ source_video: https://www.youtube.com/watch?v=6lj8L5rfrT4
 source_transcript: transcripts/6lj8L5rfrT4.md
 ---
 
-There is a verse from Paul I keep coming back to. He said, I decided while I was with you, I would forget everything except Jesus Christ. And the amazing part is that while he has forgotten everything, he has actually found everything.
+There is a verse from Paul I hold on to. He said, I decided while I was with you, I would forget everything except Jesus Christ. And the amazing part is that while he has forgotten everything, he has actually found everything.
 
 No eye has seen, no ear has heard, and no mind has imagined what God has prepared for those who love him. I made this video mostly to remind myself of that truth.
 

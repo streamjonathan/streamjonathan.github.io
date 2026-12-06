@@ -58,7 +58,7 @@ The stars began to appear and as they did, Sebastian and the Regentess pointed a
 
 “My friends, as the stars kindly inform me, those that speak with light and warmth, it seems that not only has the Regentess gallantly gained back her mental functioning from the encounter with that flower which we shall now call “memory poison”, but she has also returned to her home planet, that which birthed you all.  We are, my friends, as Clara shall now confirm…”
 
-“On Earth!  Somewhere in the Canadian Rockies. It is coming back to me now what happened and why I felt a need to set that escape portal at the back of our gathering.  So, relax around this earthly fire, and I will try my best to tell you what I think has happened to us until this point, leaving the future to decide what shall happen to us tomorrow.”
+“On Earth!  Somewhere in the Canadian Rockies. I remember now what happened and why I felt a need to set that escape portal at the back of our gathering.  So, relax around this earthly fire, and I will try my best to tell you what I think has happened to us until this point, leaving the future to decide what shall happen to us tomorrow.”
 
 They all gazed, amazed, and laughed at their good fortune, listening intently and gathering information as their story became complete.
 

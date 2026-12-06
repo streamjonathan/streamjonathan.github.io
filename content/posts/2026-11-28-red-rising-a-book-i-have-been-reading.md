@@ -42,7 +42,7 @@ Here is Pierce Brown talking about the books himself.
 
 [Watch it here](https://www.youtube.com/watch?v=s6zAxI7VDQ0)
 
-The part I keep coming back to is at 14:12. Someone asks him: is true revolution possible without becoming what you were trying to destroy? He says if he had an answer for that question, he would not be writing the series. At 4:55 he talks about where Darrow came from: Darrow was a vessel for himself, after he had come out of school and was working dead-end jobs, with no way to feel empowered. That is the question I keep asking too — how would people who are suffering under power lead?
+The part I keep thinking about is at 14:12. Someone asks him: is true revolution possible without becoming what you were trying to destroy? He says if he had an answer for that question, he would not be writing the series. At 4:55 he talks about where Darrow came from: Darrow was a vessel for himself, after he had come out of school and was working dead-end jobs, with no way to feel empowered. That is the question I keep asking too — how would people who are suffering under power lead?
 
 [Watch it here](https://www.youtube.com/watch?v=bkZzLnFdbbc)
 

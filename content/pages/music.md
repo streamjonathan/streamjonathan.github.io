@@ -1,11 +1,11 @@
 ---
 title: "Music"
 slug: music
-description: "Songs about Jesus, and the musicians who sing them — playlists, articles and the music I keep coming back to."
+description: "Songs about Jesus, and the musicians who sing them — playlists, articles and the music I return to."
 shareImage: /images/friedrich-wanderer-sea-of-fog.jpg
 ---
 
-A song I keep coming back to.
+A song I keep thinking about.
 
 ## Sometimes I Dream About Dragons — Vandelux
 
@@ -73,7 +73,7 @@ Words: Vandelux's daughter, as told to her dad. Music: Vandelux (Evan White). Vi
 I put some playlists together on Spotify. They are public, so you can follow them there and listen any time.
 
 - **[Narnia — Music from the Wardrobe](https://open.spotify.com/playlist/6WwsHGJmgaUb7Obzd7iZvX)** — Music from the BBC series and the films, and songs inspired by Narnia and C.S. Lewis.
-- **[90s Christian — Songs about Jesus](https://open.spotify.com/playlist/1VO3gG2nDGx7AOUVTF7fXO)** — The 90s songs about Jesus I keep coming back to — dc Talk, Jars of Clay, Rich Mullins, Amy Grant and more.
+- **[90s Christian — Songs about Jesus](https://open.spotify.com/playlist/1VO3gG2nDGx7AOUVTF7fXO)** — The 90s songs about Jesus I return to — dc Talk, Jars of Clay, Rich Mullins, Amy Grant and more.
 - **[90s Christian — Wider](https://open.spotify.com/playlist/2yXauyIEtOej9if9WAMxHA)** — A wider net: more artists and styles from the 90s, still Jesus-centred.
 - **[Christmas — Songs about Jesus](https://open.spotify.com/playlist/2ygr8YGnqC37zHbs44yKag)** — Christmas songs about Jesus, not Santa.
 - **[Rich Mullins — Best of Rich Mullins](https://open.spotify.com/playlist/2l8uXYHWn2OytafAfcbOEX)** — His best songs, from "Awesome God" to "The Color Green".
@@ -83,7 +83,7 @@ I put some playlists together on Spotify. They are public, so you can follow the
 
 ### Timbreroots and Eve
 
-There is a song I keep coming back to this week. It is called "Reconcile", by Timbreroots and Eve. It is gentle, and it is about healing. They sang it on a mountain at 4am as the sun came up.
+There is a song I keep thinking about this week. It is called "Reconcile", by Timbreroots and Eve. It is gentle, and it is about healing. They sang it on a mountain at 4am as the sun came up.
 
 [Read about "Reconcile"](/2026/11/27/reconcile-timbreroots-and-eve/)
 

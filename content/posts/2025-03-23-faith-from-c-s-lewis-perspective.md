@@ -8,7 +8,7 @@ source_video: https://www.youtube.com/watch?v=UxgZNuYSxh4
 source_transcript: transcripts/UxgZNuYSxh4.md
 ---
 
-I keep coming back to this passage from C. S. Lewis, from The Weight of Glory. I read it out loud in this video because I wanted to sit with it, and I wanted to share it with you.
+I hold on to this passage from C. S. Lewis, from The Weight of Glory. I read it out loud in this video because I wanted to sit with it, and I wanted to share it with you.
 
 Lewis writes that it is a serious thing to live in a society of possible gods and goddesses. That the dullest, most uninteresting person you can talk to may one day be a creature which, if you saw it now, you would be strongly tempted to worship, or else a horror and a corruption such as you now meet, if at all, only in a nightmare.
 

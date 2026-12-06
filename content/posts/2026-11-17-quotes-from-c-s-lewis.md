@@ -7,7 +7,7 @@ original_url: https://jonamccallum.substack.com/p/quotes-from-c-s-lewis
 shareImage: /images/quotes-from-c-s-lewis.jpg
 ---
 
-I keep coming back to these books by C. S. Lewis. They are really helpful pieces of literature that continue to change the way I approach life — the kind I read slowly and think about for a long time after. Here are a few lines that have stayed with me.
+I return to these books by C. S. Lewis. They are really helpful pieces of literature that continue to change the way I approach life — the kind I read slowly and think about for a long time after. Here are a few lines that have stayed with me.
 
 ## Out of the Silent Planet
 
