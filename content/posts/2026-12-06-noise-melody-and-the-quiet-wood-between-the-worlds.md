@@ -11,7 +11,7 @@ shareImage: /images/gerwig-screwtape-tribute.jpg
 
 <div class="video-narrow">
 
-https://www.youtube.com/watch?v=ZdzlX_3o24E
+[Watch the Short — Noise, Melody, and the Quiet Wood Between the Worlds](https://youtube.com/shorts/ZdzlX_3o24E)
 
 </div>
 
