@@ -23,6 +23,8 @@ Press play and listen along. The first line repeats, so you can learn it too.
 
 *Listen on loop — first line, 10 times through.*
 
+The sound keeps playing even after you close this page. Stop it from your phone's player.
+
 > Will you look at us by the river!
 
 — Tim Winton, Cloudstreet (1991), first line. The book is in copyright, so only the first line is quoted here.
