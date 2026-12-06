@@ -72,6 +72,11 @@ Words: Vandelux's daughter, as told to her dad. Music: Vandelux (Evan White). Vi
 
 I put some playlists together on Spotify. They are public, so you can follow them there and listen any time.
 
+This is what I am playing right now — Japanese worship, songs about Jesus in Japanese.
+
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/28ddY1zAPrlK3W3LHCs5vx?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+- **[Japanese Worship — Songs about Jesus in Japanese](https://open.spotify.com/playlist/28ddY1zAPrlK3W3LHCs5vx)** — Songs about Jesus in Japanese — bilingual worship from Lifehouse Worship, Tokyo.
 - **[Narnia — Music from the Wardrobe](https://open.spotify.com/playlist/6WwsHGJmgaUb7Obzd7iZvX)** — Music from the BBC series and the films, and songs inspired by Narnia and C.S. Lewis.
 - **[90s Christian — Songs about Jesus](https://open.spotify.com/playlist/1VO3gG2nDGx7AOUVTF7fXO)** — The 90s songs about Jesus I keep coming back to — dc Talk, Jars of Clay, Rich Mullins, Amy Grant and more.
 - **[90s Christian — Wider](https://open.spotify.com/playlist/2yXauyIEtOej9if9WAMxHA)** — A wider net: more artists and styles from the 90s, still Jesus-centred.
