@@ -630,6 +630,18 @@ button[type="submit"] {
   margin: 0 0 1.5rem;
 }
 .get-involved h2 { margin-top: 0; }
+.get-involved__summary {
+  font-family: "Fraunces", Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  margin: 0;
+  cursor: pointer;
+  list-style: none;
+}
+.get-involved__summary::-webkit-details-marker { display: none; }
+.get-involved__summary::before { content: "▸ "; color: var(--link); }
+.get-involved__details[open] .get-involved__summary::before { content: "▾ "; }
 .get-involved__cards { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.75rem; }
 .get-involved__card {
   flex: 1 1 16rem;
