@@ -87,6 +87,22 @@ There is a song I keep coming back to this week. It is called "Reconcile", by Ti
 
 [Read about "Reconcile"](/2026/11/27/reconcile-timbreroots-and-eve/)
 
+### Chu Kosaka
+
+I only recently started listening to Chu Kosaka, and I keep thinking about his voice. He was one of the people who helped shape Japanese rock in the late 1960s and then went on to make one of the records people still point to when they talk about city pop, his 1975 album HORO. The title track has this gentle wandering feel to it, a song that seems to be looking for home, and once you hear it you understand why people still listen to it, fifty years on.
+
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1stsr649GXyN57Pke9E9nk?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+*Start with ほうろう (HORO) — [Chu Kosaka on Spotify](https://open.spotify.com/artist/4czBLtKKNzTc6E4cXDYJuA).*
+
+Chu was born in Tokyo in 1948 and started out in a band called The Floral before forming Apryl Fool with Haruomi Hosono, who later went on to Yellow Magic Orchestra. He sang in the Japanese production of Hair, and his first solo album came out in 1971. HORO followed in 1975, recorded with the Tin Pan Alley musicians, and it is the one to start with if you have never heard him. The playing is warm and unhurried, and his singing sits right in the middle of it, never pushing, just telling the song the way it wants to be told.
+
+What I did not know until I started reading about him is where his life went next. In the 1990s he turned toward gospel music and became a pastor, and he kept singing and writing worship songs right up until he passed away in April 2022, at the age of 73. There is something steady about that, a musician who spent his whole life singing, first about wandering and then about faith, and never really stopped. His later gospel albums sit on Spotify next to HORO, and hearing them side by side feels like listening to one long story in two parts.
+
+If you are new to Japanese music, Chu Kosaka is a nice place to begin. Start with ほうろう, then try しらけちまうぜ and ボンボヤージ波止場, and if you want to hear where the road led him, look for his gospel recordings too. I think you will find a voice worth spending time with.
+
+Sources: [Chu Kosaka, Wikipedia](https://en.wikipedia.org/wiki/Chu_Kosaka); [Qobuz, "When Yellow Magic Orchestra Shaped City Pop"](https://www.qobuz.com/ie-en/magazine/story/2024/10/21/when-yellow-magic-orchestra-shaped-city-pop/); [Pollstar, "Chu Kosaka Dies At 73"](https://news.pollstar.com/2022/05/06/asia-news-korean-outdoor-masking-eased-download-fest-returns-chu-kosaka-dies/)
+
 ## Playlists on Spotify
 
 Here are a few of the playlists I have put together — follow them on Spotify and they will keep growing. You can also [follow me on Spotify](https://open.spotify.com/user/125807565).
