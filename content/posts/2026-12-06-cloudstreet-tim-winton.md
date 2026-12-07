@@ -19,8 +19,6 @@ Press play and listen along. The opening paragraph, read aloud.
 
 <audio controls preload="none" src="/audio/cloudstreet-opening-paragraph.mp3"></audio>
 
-[Download the audio](/audio/cloudstreet-opening-paragraph.mp3)
-
 *The opening paragraph, read aloud once.*
 
 The sound keeps playing even after you close this page. Stop it from your phone's player.

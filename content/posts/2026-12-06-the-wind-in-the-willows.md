@@ -19,8 +19,6 @@ Press play and listen along. The passage below is read aloud.
 
 <audio controls preload="none" src="/audio/wind-in-the-willows-river-passage.mp3"></audio>
 
-[Download the audio](/audio/wind-in-the-willows-river-passage.mp3)
-
 *The River passage, read aloud — Mole meets the River.*
 
 The sound keeps playing even after you close this page. Stop it from your phone's player.

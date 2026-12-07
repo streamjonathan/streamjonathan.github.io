@@ -23,8 +23,6 @@ translations:
 
 <audio controls loop preload="none" src="/audio/man-from-snowy-river-stanza-1-loop.mp3"></audio>
 
-[Download the audio](/audio/man-from-snowy-river-stanza-1-loop.mp3)
-
 *くり返し聞くことができます — 最初の連、10回。*
 
 ### 最初の連

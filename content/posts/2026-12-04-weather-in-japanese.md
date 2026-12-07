@@ -10,13 +10,13 @@ Five ways to say what the sky is doing, in Japanese. I am learning a little ever
 
 ## Listen and repeat
 
-Hana Bobby, saying the weather in Japanese. Press play, listen, repeat slowly. Each clip loops, so you can hear a phrase again and again, and you can download any clip to keep it.
+Hana Bobby, saying the weather in Japanese. Press play, listen, repeat slowly. Each clip loops, so you can hear a phrase again and again.
 
-- **今日は晴れです。** (Kyou wa hare desu.) — It's sunny today. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-sunny.mp3"></audio> <a href="/audio/japanese-lessons/weather-sunny.mp3" download>Download</a> — said by Hana Bobby
-- **雨が降ります。** (Ame ga furimasu.) — It's raining. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-raining.mp3"></audio> <a href="/audio/japanese-lessons/weather-raining.mp3" download>Download</a> — said by Hana Bobby
-- **風が吹きます。** (Kaze ga fukimasu.) — It's windy. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-windy.mp3"></audio> <a href="/audio/japanese-lessons/weather-windy.mp3" download>Download</a> — said by Hana Bobby
-- **暑いです。** (Atsui desu.) — It's hot. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-hot.mp3"></audio> <a href="/audio/japanese-lessons/weather-hot.mp3" download>Download</a> — said by Hana Bobby
-- **寒いです。** (Samui desu.) — It's cold. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-cold.mp3"></audio> <a href="/audio/japanese-lessons/weather-cold.mp3" download>Download</a> — said by Hana Bobby
+- **今日は晴れです。** (Kyou wa hare desu.) — It's sunny today. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-sunny.mp3"></audio> — said by Hana Bobby
+- **雨が降ります。** (Ame ga furimasu.) — It's raining. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-raining.mp3"></audio> — said by Hana Bobby
+- **風が吹きます。** (Kaze ga fukimasu.) — It's windy. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-windy.mp3"></audio> — said by Hana Bobby
+- **暑いです。** (Atsui desu.) — It's hot. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-hot.mp3"></audio> — said by Hana Bobby
+- **寒いです。** (Samui desu.) — It's cold. — <audio controls loop preload="none" src="/audio/japanese-lessons/weather-cold.mp3"></audio> — said by Hana Bobby
 
 ## Keep reading
 
