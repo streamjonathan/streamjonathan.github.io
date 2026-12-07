@@ -13,6 +13,9 @@ pageScript: /js/family-tree.js?v=3
 <article class="person{% if p.key %} person--key{% endif %}" data-person="{{ id }}"{% if step is defined %} data-step="{{ step }}"{% endif %}>
   {% if p.photo %}
   <img class="person__photo-img" src="{{ p.photo }}" alt="" loading="lazy">
+  {% if p.photoCaption %}
+  <p class="family-tree__caption"><span class="lang-fr">{{ p.photoCaption.fr }}</span><span class="lang-en">{{ p.photoCaption.en }}</span> <a href="https://commons.wikimedia.org/wiki/File:Afterglow_in_the_Tautira_Valley_Henry_Adams_1891.jpg">Wikimedia Commons</a></p>
+  {% endif %}
   {% else %}
   <div class="person__photo" aria-hidden="true"></div>
   {% endif %}

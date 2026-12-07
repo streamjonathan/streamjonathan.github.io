@@ -494,7 +494,12 @@
       "parents": [
         "john-hunter",
         "mary-armstrong"
-      ]
+      ],
+      "photo": "/images/tautira-afterglow-1891.jpg",
+      "photoCaption": {
+        "en": "Afterglow in the Tautira Valley, Henry Adams, 1891, public domain, via",
+        "fr": "Afterglow in the Tautira Valley, Henry Adams, 1891, domaine public, via"
+      }
     },
     "john-hunter": {
       "detail": [
@@ -764,7 +769,12 @@
       "parents": [
         "robert-flanagan",
         "ann-marsh"
-      ]
+      ],
+      "photo": "/images/tautira-afterglow-1891.jpg",
+      "photoCaption": {
+        "en": "Afterglow in the Tautira Valley, Henry Adams, 1891, public domain, via",
+        "fr": "Afterglow in the Tautira Valley, Henry Adams, 1891, domaine public, via"
+      }
     },
     "suzannah-junior": {
       "detail": [
