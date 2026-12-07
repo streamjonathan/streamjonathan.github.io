@@ -32,6 +32,7 @@ These three sit together in Luke 15. Jesus told them all on the same day, to the
 Small beginnings. A seed, a pinch of yeast, a field with something buried in it.
 
 - [The Sower](/2026/11/24/the-sower/) — Some seed falls on the path, some on rock, some among thorns — but some falls on good soil, and grows a hundredfold. (Matthew 13:3-9)
+- [What Kind of Soil Am I?](/2026/12/07/what-kind-of-soil-am-i/) — Jesus explained the parable himself. Four soils, four ways of hearing the same word. (Matthew 13:18-23)
 - [The Mustard Seed](/2026/11/24/the-mustard-seed/) — The smallest of all seeds grows into a tree big enough for the birds to nest in. (Matthew 13:31-32)
 - [The Wheat and the Tares](/2026/11/24/the-wheat-and-the-tares/) — An enemy sowed weeds among the wheat — and the master said, let both grow together until the harvest. (Matthew 13:24-30)
 - [The Hidden Treasure](/2026/11/24/the-hidden-treasure/) — A man found treasure hidden in a field — and in his joy he sold everything he had and bought that field. (Matthew 13:44)
