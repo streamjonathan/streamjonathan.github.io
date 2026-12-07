@@ -19,8 +19,6 @@ Press play and listen along. The first stanza repeats, so you can learn it too.
 
 <audio controls loop preload="none" src="/audio/man-from-snowy-river-stanza-1-loop.mp3"></audio>
 
-[Download the audio](/audio/man-from-snowy-river-stanza-1-loop.mp3)
-
 *Listen on loop — first stanza, 10 times through.*
 
 The sound keeps playing even after you close this page. Stop it from your phone's player.
