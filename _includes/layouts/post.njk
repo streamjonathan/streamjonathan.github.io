@@ -2,6 +2,10 @@
 layout: layouts/base.njk
 ---
 <article>
+  {% if audio %}
+  <p>Listen to this article</p>
+  <audio controls preload="none" src="{{ audio }}"></audio>
+  {% endif %}
   <h1>{{ title }}</h1>
   {% if page.date %}
   <p class="meta"><time datetime="{{ page.date.toISOString() }}">{{ page.date.toISOString().slice(0, 10) }}</time></p>
