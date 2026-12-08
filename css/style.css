@@ -912,3 +912,8 @@ button[type="submit"] {
 .social-circles { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0.5rem 0 1rem; padding: 0; list-style: none; }
 .social-circles a { display: inline-flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; border-radius: 50%; border: 1.5px solid var(--link); color: var(--link); text-decoration: none; font: 600 0.95rem Fraunces, Georgia, serif; }
 .social-circles a:hover, .social-circles a:focus-visible { background: var(--link); color: var(--bg); }
+
+/* Small photos floated beside the text (walk posts). */
+.photo-side { float: right; clear: right; width: 15rem; max-width: 45%; margin: .25rem 0 1rem 1.25rem; }
+.photo-side picture { display: block; }
+@media (max-width: 40rem) { .photo-side { float: none; clear: none; width: 100%; max-width: 100%; margin: 0 0 1rem; } }
