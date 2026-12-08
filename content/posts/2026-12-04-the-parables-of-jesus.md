@@ -35,7 +35,9 @@ Small beginnings. A seed, a pinch of yeast, a field with something buried in it.
 - [What Kind of Soil Am I?](/2026/12/07/what-kind-of-soil-am-i/) — Jesus explained the parable himself. Four soils, four ways of hearing the same word. (Matthew 13:18-23)
 - [The Mustard Seed](/2026/11/24/the-mustard-seed/) — The smallest of all seeds grows into a tree big enough for the birds to nest in. (Matthew 13:31-32)
 - [A Little Leaven](/2026/12/07/a-little-leaven/) — A pinch of yeast, worked through sixty pounds of flour until the whole dough has risen. (Matthew 13:33)
+- [The Growing Seed](/2026/12/08/the-growing-seed/) — A man scatters seed on the ground — and night and day, whether he sleeps or gets up, the seed grows, though he does not know how. (Mark 4:26-29)
 - [The Wheat and the Tares](/2026/11/24/the-wheat-and-the-tares/) — An enemy sowed weeds among the wheat — and the master said, let both grow together until the harvest. (Matthew 13:24-30)
+- [The Net](/2026/12/08/the-net/) — A net let down into the lake catches all kinds of fish — and the sorting comes at the end, on the shore. (Matthew 13:47-50)
 - [The Hidden Treasure](/2026/11/24/the-hidden-treasure/) — A man found treasure hidden in a field — and in his joy he sold everything he had and bought that field. (Matthew 13:44)
 - [The Pearl of Great Price](/2026/11/24/the-pearl-of-great-price/) — A merchant searching for fine pearls found one of great value — and sold all that he had and bought it. (Matthew 13:45-46)
 
