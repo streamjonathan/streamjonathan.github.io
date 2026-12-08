@@ -5,6 +5,7 @@ slug: chilly-morning-by-the-sea-in-biarritz
 draft: false
 description: "Chilly morning by the sea in Biarritz — old stone warm in the winter sun, palm leaves stirring above it."
 shareImage: /images/biarritz-bellevue-coast.jpg
+audio: /audio/chilly-morning-by-the-sea-in-biarritz.mp3
 ---
 
 <p class="dc-gold">Chilly morning by the sea in Biarritz. The old stone stands warm in the winter sun, and the palm leaves stir above it.</p>
