@@ -5,6 +5,7 @@ slug: chilly-morning-by-the-sea-in-biarritz-ja
 draft: false
 description: "ビアリッツの海辺、寒い朝 — 冬の太陽に古い石は温かく、棕櫚の葉がその上で揺れている。"
 shareImage: /images/biarritz-bellevue-coast.jpg
+audio: /audio/chilly-morning-by-the-sea-in-biarritz-ja.mp3
 ---
 
 <p class="dc-gold">ビアリッツの海辺、寒い朝。冬の太陽に古い石は温かく、棕櫚の葉がその上で揺れている。</p>
