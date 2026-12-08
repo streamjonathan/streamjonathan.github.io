@@ -5,6 +5,7 @@ slug: chilly-morning-by-the-sea-in-biarritz-fr
 draft: false
 description: "Matin frais au bord de la mer à Biarritz — la vieille pierre est chaude sous le soleil d'hiver, et les feuilles des palmiers bougent au-dessus."
 shareImage: /images/biarritz-bellevue-coast.jpg
+audio: /audio/chilly-morning-by-the-sea-in-biarritz-fr.mp3
 ---
 
 <p class="dc-gold">Matin frais au bord de la mer à Biarritz. La vieille pierre est chaude sous le soleil d'hiver, et les feuilles des palmiers bougent au-dessus.</p>
