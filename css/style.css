@@ -264,6 +264,14 @@ blockquote { border-left: 3px solid var(--link); margin-left: 0; padding-left: 1
 .post-body > p.dc-gold::first-letter { color: var(--link); }
 .post-body > p.dc-silver::first-letter { color: #b9b9b9; }
 .post-body > p.dc-bronze::first-letter { color: #b08d57; }
+/* Spoiler warning lines never get a drop cap. */
+.post-body > p.no-dropcap::first-letter {
+  font-size: inherit; float: none; line-height: inherit;
+  padding-right: 0; padding-top: 0;
+  font-family: inherit;
+  font-weight: inherit;
+  color: inherit;
+}
 /* Colour code: Jesus's words gold, Jonathan's comments silver, other people's words bronze. */
 .jesus-words { color: var(--link); }
 .other-words { color: #b08d57; }

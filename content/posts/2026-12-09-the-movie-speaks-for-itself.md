@@ -7,9 +7,9 @@ shareImage: /images/narnia-the-movie-speaks-for-itself-jadis.jpg
 description: "Emma Mackey, who plays Jadis in Greta Gerwig's Narnia, says the film speaks for itself — and Gerwig's deal covers at least two films."
 ---
 
-I'm afraid I may be giving a spoiler, read at your own caution.
+<p class="no-dropcap">(I'm afraid I may be giving a spoiler, read at your own caution.)</p>
 
-Emma Mackey plays Jadis, the White Witch, in Greta Gerwig's Narnia: The Magician's Nephew. British Vogue asked her about what comes next.
+<p class="dc-gold">Emma Mackey plays Jadis, the White Witch, in Greta Gerwig's Narnia: The Magician's Nephew. British Vogue asked her about what comes next.</p>
 
 <div class="photo-side"><img src="/images/narnia-the-movie-speaks-for-itself-jadis.jpg" alt="Emma Mackey as Jadis, the White Witch, in Narnia: The Magician's Nephew" loading="lazy"></div>
 
