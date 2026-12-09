@@ -5,6 +5,7 @@ slug: afternoon-at-the-old-port-in-biarritz
 draft: false
 description: "Afternoon at the old port in Biarritz — the old port lies quiet under a grey sky, the palace on the hill, the church above the fishermen's houses."
 shareImage: /images/biarritz-port-vieux-panorama.jpg
+audio: /audio/afternoon-at-the-old-port-in-biarritz.mp3
 ---
 
 <p class="dc-gold">Afternoon at the old port in Biarritz. The old port lies quiet under a grey sky, the palace on the hill, the church above the fishermen's houses.</p>
