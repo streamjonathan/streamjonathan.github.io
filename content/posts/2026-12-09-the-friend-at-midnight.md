@@ -21,20 +21,16 @@ Jesus told this one right after he taught his disciples to pray. They had asked 
 — Luke 11:5-8 (NIV)
 </blockquote>
 
-The man inside does not get up because he is a good friend. He gets up because the knocking does not stop. "Shameless audacity" — that is the phrase Jesus uses. The man at the door has no shame about asking again.
-
-And Jesus is not saying God is like the man in bed, reluctant and tired. He is saying the opposite. If even a tired friend at midnight gets up when the knocking will not stop — how much more will your Father give to those who ask him?
-
-That is the line he draws straight from the story to prayer:
+The man inside does not get up because he is a good friend. He gets up because the knocking does not stop. And Jesus is not saying God is like the man in bed, reluctant and tired. He is saying the opposite. If even a tired friend at midnight gets up when the knocking will not stop — how much more will your Father give to those who ask him?
 
 <blockquote class="scripture">
 "So I say to you: Ask and it will be given to you; seek and you will find; knock and the door will be opened to you. For everyone who asks receives; the one who seeks finds; and to the one who knocks, the door will be opened."
 — Luke 11:9-10 (NIV)
 </blockquote>
 
-Ask, seek, knock. Each word a little bolder than the one before it. The friend at the door did all three, and the door opened.
+Ask, seek, knock. The friend at the door did all three, and the door opened.
 
-What have you stopped asking for? And what would it look like to knock once more tonight?
+What have you stopped asking for?
 
 All the parables are gathered in [The Parables of Jesus, in Plain Words](/2026/12/04/the-parables-of-jesus/).
 
