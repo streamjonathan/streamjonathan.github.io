@@ -34,17 +34,27 @@ def main():
     if dry_run:
         print("Dry run — no API calls made.")
         return 0
-    result = call("POST", f"/accounts/{ACCOUNT_ID}/ai/run/{EMBED_MODEL}",
-                  body={"text": [c["text"] for c in chunks]})
-    vectors = result["result"]["data"]
-    assert len(vectors) == len(chunks), f"expected {len(chunks)} embeddings, got {len(vectors)}"
-    payload = {"vectors": [
-        {"id": c["id"], "values": v, "metadata": {**c.get("metadata", {}), "text": c["text"]}}
-        for c, v in zip(chunks, vectors)
-    ]}
-    inserted = call("POST", f"/accounts/{ACCOUNT_ID}/vectorize/v2/indexes/{INDEX_NAME}/insert",
-                    body=payload)
-    print(json.dumps(inserted, indent=2)[:800])
+    # bge-m3 has a 60k-token context window; 230 chunks at once is ~96k
+    # tokens and fails with HTTP 413. Embed in small batches of 20, like
+    # the .mjs version, and insert in batches of 100. (50-chunk batches
+    # also failed: the API's token estimate for one 50-chunk batch came
+    # back at 90k tokens, far above the words in it, so keep batches small.)
+    embedded = 0
+    for i in range(0, len(chunks), 20):
+        batch = chunks[i:i + 20]
+        result = call("POST", f"/accounts/{ACCOUNT_ID}/ai/run/{EMBED_MODEL}",
+                      body={"text": [c["text"] for c in batch]})
+        vectors = result["result"]["data"]
+        assert len(vectors) == len(batch), f"expected {len(batch)} embeddings, got {len(vectors)}"
+        payload = {"vectors": [
+            {"id": c["id"], "values": v, "metadata": {**c.get("metadata", {}), "text": c["text"]}}
+            for c, v in zip(batch, vectors)
+        ]}
+        for k in range(0, len(payload["vectors"]), 100):
+            call("POST", f"/accounts/{ACCOUNT_ID}/vectorize/v2/indexes/{INDEX_NAME}/insert",
+                 body={"vectors": payload["vectors"][k:k + 100]})
+        embedded += len(batch)
+        print(f"embedded + inserted {embedded}/{len(chunks)}")
     print(f"Done. {len(chunks)} chunks live in the \"{INDEX_NAME}\" index.")
     return 0
 
