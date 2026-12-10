@@ -41,6 +41,11 @@ id = "7ce6df1904044c79b5e797731f5bfe4b"
 # site-ai/ai-gateway-guardrails.md. Replace with the real gateway id at
 # deploy time; if left empty the Worker calls Workers AI directly.
 AI_GATEWAY_ID = "jonathanmccallum-site-ai"
+# Admin + notification addresses (plain-text vars on the deployed Worker,
+# both mccallumhome@gmail.com). ADMIN_EMAIL is the site owner for comment
+# approval; NOTIFY_EMAIL is where new-comment emails go via Resend.
+ADMIN_EMAIL = "mccallumhome@gmail.com"
+NOTIFY_EMAIL = "mccallumhome@gmail.com"
 # Models (Workers AI, free tier). Chat model first, embeddings second.
 CHAT_MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8-fast"
 EMBED_MODEL = "@cf/baai/bge-m3"

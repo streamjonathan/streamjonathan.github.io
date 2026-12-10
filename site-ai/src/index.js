@@ -183,9 +183,17 @@ function answerIsSafe(draft, sources) {
   if (!draft || typeof draft !== "string") return false;
   if (draft.length > 1200) return false;
   if (PII_PATTERNS.some((re) => re.test(draft))) return false;
-  const cites = sources.some(
-    (s) => draft.includes(s.title) || draft.includes(s.url)
-  );
+  // The model cites the post's main title; titles often carry a subtitle
+  // (", by …" / ": …" / " — …"), so match on the part before the
+  // separator too. Without this a good answer citing "The Man from Snowy
+  // River" failed because the stored title is "The Man from Snowy River,
+  // by Banjo Paterson", and the visitor saw a refusal instead of the
+  // answer. (Fixed 2026-12-10.)
+  const cites = sources.some((s) => {
+    if (draft.includes(s.title) || draft.includes(s.url)) return true;
+    const main = s.title.split(/[:,—–]/)[0].trim();
+    return main.length > 10 && draft.includes(main);
+  });
   if (!cites) return false;
   return true;
 }
