@@ -48,7 +48,7 @@ eleventyExcludeFromCollections: true
   <ul class="featured-row" data-auto-carousel>
   {% set shown = 0 %}
   {% for post in newestPosts %}
-    {% if post.url != latest.url and shown < 9 %}
+    {% if post.url != latest.url and post.data.shareImage and shown < 9 %}
     {% set shown = shown + 1 %}
     <li class="featured-card">
       <a class="featured-card__link" href="{{ post.url }}">
