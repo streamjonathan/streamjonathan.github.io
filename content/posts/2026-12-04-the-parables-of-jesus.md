@@ -49,8 +49,10 @@ Small beginnings. A seed, a pinch of yeast, a field with something buried in it.
 - [The Unforgiving Servant](/2026/11/24/the-unforgiving-servant/) — A king forgives a debt that could never be repaid — and the forgiven man will not forgive a small one. (Matthew 18:21-35)
 - [The Two Debtors](/2026/12/10/the-two-debtors/) — Two men owed money to the same lender. Neither could pay — and he forgave them both. (Luke 7:41-43)
 - [The Pharisee and the Tax Collector](/2026/11/24/the-pharisee-and-the-tax-collector/) — One man thanks God he is not like other men. The other will not even lift his eyes to heaven. (Luke 18:9-14)
+- [The Speck and the Plank](/2026/12/11/the-speck-and-the-plank/) — A man tries to take a speck out of his brother's eye, while a plank is in his own. Jesus asks about the order. (Matthew 7:3-5)
 - [The Workers in the Vineyard](/2026/11/24/the-workers-in-the-vineyard/) — The men hired at five in the evening were paid the same as the men who worked all day. (Matthew 20:1-16)
 - [The Great Banquet](/2026/11/24/the-great-banquet/) — A man gave a great banquet and invited many — but one by one, they all made excuses. (Luke 14:15-24)
+- [Counting the Cost](/2026/12/11/counting-the-cost/) — A man building a tower sits down first and estimates the cost. Jesus says following him costs everything. (Luke 14:28-33)
 
 ## Money, and what we do with it
 
