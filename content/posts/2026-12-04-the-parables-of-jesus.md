@@ -43,6 +43,7 @@ Small beginnings. A seed, a pinch of yeast, a field with something buried in it.
 - [The Pearl of Great Price](/2026/11/24/the-pearl-of-great-price/) — A merchant searching for fine pearls found one of great value — and sold all that he had and bought it. (Matthew 13:45-46)
 - [New Wine, New Wineskins](/2026/12/12/new-wine-new-wineskins/) — No one pours new wine into old wineskins. Jesus is not a patch on an old life. (Matthew 9:16-17)
 - [Look at the Birds](/2026/12/12/look-at-the-birds/) — They do not sow or reap or store away in barns, and yet your heavenly Father feeds them. (Matthew 6:26-27)
+- [Seek First the Kingdom](/2026/12/13/seek-first-the-kingdom/) — Do not worry about tomorrow. Seek first his kingdom, and the rest will be given as well. (Matthew 6:31-34)
 
 ## Mercy, and who counts as a neighbour
 
