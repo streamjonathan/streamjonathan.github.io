@@ -43,6 +43,7 @@ Small beginnings. A seed, a pinch of yeast, a field with something buried in it.
 - [The Pearl of Great Price](/2026/11/24/the-pearl-of-great-price/) — A merchant searching for fine pearls found one of great value — and sold all that he had and bought it. (Matthew 13:45-46)
 - [New Wine, New Wineskins](/2026/12/12/new-wine-new-wineskins/) — No one pours new wine into old wineskins. Jesus is not a patch on an old life. (Matthew 9:16-17)
 - [Look at the Birds](/2026/12/12/look-at-the-birds/) — They do not sow or reap or store away in barns, and yet your heavenly Father feeds them. (Matthew 6:26-27)
+- [Consider the Lilies](/2026/12/13/consider-the-lilies/) — They do not labor or spin, and not even Solomon was dressed like one of these. (Matthew 6:28-30)
 - [Seek First the Kingdom](/2026/12/13/seek-first-the-kingdom/) — Do not worry about tomorrow. Seek first his kingdom, and the rest will be given as well. (Matthew 6:31-34)
 
 ## Mercy, and who counts as a neighbour
@@ -52,6 +53,7 @@ Small beginnings. A seed, a pinch of yeast, a field with something buried in it.
 - [The Unforgiving Servant](/2026/11/24/the-unforgiving-servant/) — A king forgives a debt that could never be repaid — and the forgiven man will not forgive a small one. (Matthew 18:21-35)
 - [The Two Debtors](/2026/12/10/the-two-debtors/) — Two men owed money to the same lender. Neither could pay — and he forgave them both. (Luke 7:41-43)
 - [The Pharisee and the Tax Collector](/2026/11/24/the-pharisee-and-the-tax-collector/) — One man thanks God he is not like other men. The other will not even lift his eyes to heaven. (Luke 18:9-14)
+- [Do Not Judge](/2026/12/14/do-not-judge/) — Do not judge, or you too will be judged. With the measure you use, it will be measured to you. (Matthew 7:1-2)
 - [The Speck and the Plank](/2026/12/11/the-speck-and-the-plank/) — A man tries to take a speck out of his brother's eye, while a plank is in his own. Jesus asks about the order. (Matthew 7:3-5)
 - [The Narrow Gate](/2026/12/14/the-narrow-gate/) — Small is the gate and narrow the road that leads to life. Jesus still says enter. (Matthew 7:13-14)
 - [The Workers in the Vineyard](/2026/11/24/the-workers-in-the-vineyard/) — The men hired at five in the evening were paid the same as the men who worked all day. (Matthew 20:1-16)
