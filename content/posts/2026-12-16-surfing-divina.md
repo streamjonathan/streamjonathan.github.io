@@ -1,5 +1,5 @@
 ---
-title: "Surfing Divina, Walking Divina, Running Divina (Sometimes Running — If You Can Keep Up. I Can't), and Even Driving Divina"
+title: "Surfing Divina: Praying with Eyes Open"
 date: 2026-12-16
 slug: surfing-divina
 draft: false
