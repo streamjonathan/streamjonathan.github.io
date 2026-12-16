@@ -11,7 +11,7 @@ audio: /audio/that-new-narnia-movie.mp3
 
 <p class="no-dropcap">Spoiler warning: this talks about the coming film and the books.</p>
 
-I ask if the new Magician's Nephew film will disappoint. I hope it stays true to C. S. Lewis. Lewis is with God now, not worried about the film. Jesus still uses stories, art and film. This film may start a talk with a friend about what the story is really about.
+<p class="dc-gold">I ask if the new Magician's Nephew film will disappoint. I hope it stays true to C. S. Lewis. Lewis is with God now, not worried about the film. Jesus still uses stories, art and film. This film may start a talk with a friend about what the story is really about.</p>
 
 <div class="video-narrow">
 
