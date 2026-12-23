@@ -925,3 +925,17 @@ button[type="submit"] {
 .photo-side { float: right; clear: right; width: 15rem; max-width: 45%; margin: .25rem 0 1rem 1.25rem; }
 .photo-side picture { display: block; }
 @media (max-width: 40rem) { .photo-side { float: none; clear: none; width: 100%; max-width: 100%; margin: 0 0 1rem; } }
+
+/* Batch 1 (approved 2026-12-23): large-screen / smart-TV navigation.
+   Wider layout, larger type, and a focus outline visible at TV distance.
+   Additive only — nothing removed. */
+@media (min-width: 80rem) {
+  html { font-size: 125%; }
+  body { max-width: 72rem; }
+  :focus-visible { outline: 4px solid var(--link); outline-offset: 4px; }
+  a, button, summary, input, textarea, select { scroll-margin: 6rem; }
+}
+@media (min-width: 120rem) {
+  html { font-size: 150%; }
+  body { max-width: 80rem; }
+}
