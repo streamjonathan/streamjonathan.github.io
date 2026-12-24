@@ -1,0 +1,28 @@
+/* Mobile dropdown fix: keep Contact (and Browse) inside the viewport */
+@media (max-width: 640px) {
+  .contact-dropdown__body {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    top: 7.5rem;
+    width: auto;
+    max-width: calc(100vw - 24px);
+    box-sizing: border-box;
+    max-height: calc(100dvh - 9rem);
+    overflow: auto;
+  }
+  .contact-dropdown--footer .contact-dropdown__body {
+    top: auto;
+    bottom: 12px;
+  }
+  #browse-overlay { padding: 12px; box-sizing: border-box; }
+  .browse-panel {
+    width: 100%;
+    max-width: calc(100vw - 24px);
+    height: auto;
+    max-height: calc(100dvh - 24px);
+    box-sizing: border-box;
+    border: 1px solid var(--link);
+    border-radius: 0.75rem;
+  }
+}

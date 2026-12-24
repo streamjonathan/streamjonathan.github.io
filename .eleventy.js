@@ -101,6 +101,8 @@ module.exports = function (eleventyConfig) {
   // Cloudflare Pages reads these from the build output root.
   eleventyConfig.addPassthroughCopy("_headers");
   eleventyConfig.addPassthroughCopy("_redirects");
+  eleventyConfig.addPassthroughCopy("_worker.js");
+  eleventyConfig.addPassthroughCopy("_routes.json");
 
   // The recovered homepage.md only lists recent posts (all held as drafts, so
   // its links would be dead). The real homepage is index.njk at the root.
@@ -123,6 +125,7 @@ module.exports = function (eleventyConfig) {
   // static site build.
   eleventyConfig.ignores.add("site-ai/**");
   eleventyConfig.ignores.add("scripts/**");
+  eleventyConfig.ignores.add("persisted-assets/**");
 
   // Collections.
   eleventyConfig.addCollection("pages", (api) =>
